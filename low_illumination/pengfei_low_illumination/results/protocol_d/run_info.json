@@ -1,0 +1,17 @@
+{
+  "tesseract": "tesseract 5.3.4",
+  "traineddata_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "checkpoint_sha256": "a4395acb874f320375d9704997cef874eaaaaa26a1777ceb29a92b70f74c3612",
+  "tesseract_args": [
+    "-l",
+    "eng",
+    "--oem",
+    "1",
+    "--psm",
+    "7",
+    "-c",
+    "tessedit_char_whitelist=0123456789"
+  ],
+  "failures": [],
+  "n_items": 560
+}

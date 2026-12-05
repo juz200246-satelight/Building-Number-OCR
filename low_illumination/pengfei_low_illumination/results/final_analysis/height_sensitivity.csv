@@ -1,0 +1,6 @@
+height_px,n,failures,raw_correct,raw_acc_pct,raw_blank,clahe_correct,clahe_acc_pct,clahe_blank,zerodce_correct,zerodce_acc_pct,zerodce_blank
+64,62,0,45,72.6,9,45,72.6,7,47,75.8,9
+96,62,0,42,67.7,14,38,61.3,17,40,64.5,13
+128,62,0,42,67.7,14,33,53.2,22,44,71.0,13
+192,62,0,39,62.9,17,27,43.5,29,37,59.7,20
+256,62,1,35,56.5,22,21,33.9,33,30,48.4,26

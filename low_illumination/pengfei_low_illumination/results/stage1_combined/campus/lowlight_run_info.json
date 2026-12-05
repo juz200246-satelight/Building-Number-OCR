@@ -1,0 +1,14 @@
+{
+  "method": "Zero-DCE (original, pretrained Epoch99.pth), full resolution, no other processing",
+  "checkpoint_sha256": "a4395acb874f320375d9704997cef874eaaaaa26a1777ceb29a92b70f74c3612",
+  "device": "cpu",
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu",
+  "campus": {
+    "inputs": 61,
+    "outputs_png": 61,
+    "fallback": 0,
+    "count_match": true,
+    "seconds": 6913.0
+  }
+}

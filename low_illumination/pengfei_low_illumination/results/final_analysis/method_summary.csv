@@ -1,0 +1,4 @@
+method,n,correct,accuracy_pct,wilson95_lo_pct,wilson95_hi_pct,delta_vs_raw_pp,delta_boot95_lo_pp,delta_boot95_hi_pp,char_edits,gt_digits,CER_pct,CER_nonblank_pct,n_nonblank,n_correct,n_wrong_digits,n_length_error,n_blank
+raw,62,42,67.7,55.4,78.0,0.0,,,66,238,27.7,6.0,48,42,2,4,14
+clahe,62,33,53.2,41.0,65.1,-14.5,-27.4,-1.6,102,238,42.9,10.5,40,33,2,5,22
+zerodce,62,44,71.0,58.7,80.8,3.2,-4.8,12.9,59,238,24.8,4.3,49,44,2,3,13

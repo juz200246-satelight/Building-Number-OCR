@@ -1,0 +1,4 @@
+A,B,A_wrong_B_right,A_right_B_wrong,discordant,both_right,both_wrong,mcnemar_exact_p,holm_adjusted_p
+raw,clahe,4,13,17,29,16,0.049,0.098
+raw,zerodce,5,3,8,39,15,0.7266,0.7266
+clahe,zerodce,14,3,17,30,15,0.0127,0.0381
