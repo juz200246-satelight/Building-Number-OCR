@@ -1,0 +1,134 @@
+{
+  "selection_rule": "max dev accuracy; tie -> smaller stretch, then simpler config",
+  "grid": {
+    "classical_adapted": [
+      {
+        "kind": "lines",
+        "variant": "r1",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      {
+        "kind": "lines",
+        "variant": "r1",
+        "stretch": 1.25,
+        "margin": 0.15
+      },
+      {
+        "kind": "lines",
+        "variant": "r1",
+        "stretch": 1.5,
+        "margin": 0.15
+      },
+      {
+        "kind": "lines",
+        "variant": "r1f",
+        "out_mode": "comps",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      {
+        "kind": "lines",
+        "variant": "r1f",
+        "out_mode": "comps",
+        "stretch": 1.25,
+        "margin": 0.15
+      },
+      {
+        "kind": "lines",
+        "variant": "r1f",
+        "out_mode": "comps",
+        "stretch": 1.5,
+        "margin": 0.15
+      },
+      {
+        "kind": "aspect",
+        "target_aspect": 0.6
+      },
+      {
+        "kind": "aspect",
+        "target_aspect": 0.7
+      }
+    ],
+    "ai_adapted": [
+      {
+        "det": "box",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      {
+        "det": "box",
+        "stretch": 1.25,
+        "margin": 0.15
+      },
+      {
+        "det": "box",
+        "stretch": 1.5,
+        "margin": 0.15
+      },
+      {
+        "det": "poly",
+        "out_mode": "quad",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      {
+        "det": "poly",
+        "out_mode": "quad",
+        "stretch": 1.5,
+        "margin": 0.15
+      },
+      {
+        "det": "poly",
+        "out_mode": "full",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      {
+        "det": "poly",
+        "out_mode": "full",
+        "stretch": 1.5,
+        "margin": 0.15
+      }
+    ]
+  },
+  "chosen": {
+    "svhn/classical_adapted": {
+      "cfg": {
+        "kind": "lines",
+        "variant": "r1f",
+        "out_mode": "comps",
+        "stretch": 1.25,
+        "margin": 0.15
+      },
+      "dev_accuracy": "29.00% (29/100)"
+    },
+    "svhn/ai_adapted": {
+      "cfg": {
+        "det": "poly",
+        "out_mode": "full",
+        "stretch": 1.5,
+        "margin": 0.15
+      },
+      "dev_accuracy": "25.00% (25/100)"
+    },
+    "campus/classical_adapted": {
+      "cfg": {
+        "kind": "lines",
+        "variant": "r1f",
+        "out_mode": "comps",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      "dev_accuracy": "30.00% (6/20)"
+    },
+    "campus/ai_adapted": {
+      "cfg": {
+        "det": "box",
+        "stretch": 1.0,
+        "margin": 0.15
+      },
+      "dev_accuracy": "25.00% (5/20)"
+    }
+  }
+}
