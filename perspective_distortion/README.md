@@ -1,7 +1,5 @@
 # Perspective Distortion
 
-Perspective rectification experiments for Junpeng Zhao’s building-number OCR work in the UCSD ECE 253 “Group Apple” project.
-
 ## Purpose
 
 This folder compares classical, AI-based, UVDoc, and oracle methods for restoring perspective-distorted building-number images. The experiments use team-wide SVHN and campus splits, a fixed OCR protocol, and an oracle only available for synthetic SVHN perspective data.
