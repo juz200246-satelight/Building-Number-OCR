@@ -1,0 +1,4 @@
+method,n,correct,accuracy,blank_outputs,failures,fixed_raw_errors,new_errors_vs_raw,delta_pp
+raw,62,45,0.7258,9,0,,,0.0
+clahe,62,45,0.7258,7,0,3,3,0.0
+zerodce,62,47,0.7581,9,0,4,2,3.23
