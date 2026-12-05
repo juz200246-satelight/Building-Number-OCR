@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.pyc
+*.pt
+*.pth
+*.onnx
+model_cache*/
+experiment_outputs/
+runs/
+ocr_inputs/
+restored/
+.validation/

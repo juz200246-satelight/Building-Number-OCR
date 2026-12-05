@@ -1,0 +1,32 @@
+{
+  "protocol_name": "D_gray_h128_psm7_no_border",
+  "protocol": {
+    "language": "eng",
+    "oem": 1,
+    "psm": 7,
+    "whitelist": "0123456789",
+    "color": "GRAY",
+    "height": 128,
+    "width": "max(1, round(width*128/height))",
+    "downsampling": "INTER_AREA",
+    "upsampling": "INTER_CUBIC",
+    "same_height": "no_resampling",
+    "border": 0,
+    "border_value": 255,
+    "normalization": "remove_whitespace_only",
+    "timeout_seconds": 30,
+    "retries": 1
+  },
+  "recorded_environment": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "OpenCV": "4.14.0",
+    "NumPy": "2.4.6",
+    "Pillow": "11.3.0",
+    "tesseract_command": "/usr/bin/tesseract",
+    "tesseract_version": "tesseract 5.3.4\n leptonica-1.82.0\n  libgif 5.2.1 : libjpeg 8d (libjpeg-turbo 2.1.5) : libpng 1.6.43 : libtiff 4.5.1 : zlib 1.3 : libwebp 1.3.2 : libopenjp2 2.5.0\n Found AVX512BW\n Found AVX512F\n Found AVX2\n Found AVX\n Found FMA\n Found SSE4.1\n Found OpenMP 201511\n Found libarchive 3.7.2 zlib/1.3 liblzma/5.4.5 bz2lib/1.0.8 liblz4/1.9.4 libzstd/1.5.5\n Found libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10",
+    "tesseract_binary_sha256": "9f831cab7525c3dab04af41bda35182af7ea1df9dceeaaa2f3bf207ac45c06a5",
+    "traineddata_path": "/usr/share/tesseract-ocr/5/tessdata/eng.traineddata",
+    "traineddata_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  }
+}
