@@ -14,16 +14,6 @@ accuracy come from preprocessing alone. Each artifact is studied separately, and
 best method for each artifact is then chained into one combined pipeline for images
 that contain all three artifacts.
 
-## Team
-
-| Member | Artifact | Folder |
-|---|---|---|
-| Pengfei Zhu | Low illumination | `low_illumination/` |
-| Gaileng Chen | Motion blur | `motion_blur/` |
-| Junpeng Zhao | Perspective distortion, combined pipeline | `perspective_distortion/`, `combined_3_artifacts/` |
-
-Each folder has its own README with code, setup, and results.
-
 ## Datasets
 
 ![Examples of each condition](assets/data_examples.png)
