@@ -1,0 +1,12 @@
+dataset,method,cfg,I->C,C->I,C->C,I->I,net,mcnemar_p
+svhn,classical_initial,-,2,0,47,350,2,0.5
+svhn,ai_initial,-,7,2,45,345,5,0.1797
+svhn,classical_adapted,r1f_comps_s1.25,41,21,26,311,20,0.0151
+svhn,ai_adapted,poly_full_s1.50,66,13,34,286,53,0.0
+svhn,ai_uvdoc,-,41,18,29,311,23,0.0038
+svhn,oracle,-,82,8,39,270,74,0.0
+campus,classical_initial,-,0,0,6,35,0,1.0
+campus,ai_initial,-,2,2,4,33,0,1.0
+campus,classical_adapted,r1f_comps_s1.00,9,3,3,26,6,0.146
+campus,ai_adapted,box_quad_s1.00,2,4,2,33,-2,0.6875
+campus,ai_uvdoc,-,4,5,1,31,-1,1.0
