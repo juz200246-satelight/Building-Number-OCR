@@ -1,0 +1,44 @@
+{
+  "rule": "max DEV accuracy after Stage 3; tie -> simpler branch",
+  "chosen": {
+    "svhn": "cnn",
+    "campus": "bypass"
+  },
+  "dev": [
+    {
+      "dataset": "svhn",
+      "branch": "bypass",
+      "accuracy_str": "1.00% (1/100)"
+    },
+    {
+      "dataset": "svhn",
+      "branch": "wiener",
+      "accuracy_str": "0.00% (0/100)"
+    },
+    {
+      "dataset": "svhn",
+      "branch": "cnn",
+      "accuracy_str": "7.00% (7/100)"
+    },
+    {
+      "dataset": "campus",
+      "branch": "bypass",
+      "accuracy_str": "5.00% (1/20)"
+    },
+    {
+      "dataset": "campus",
+      "branch": "wiener_forced",
+      "accuracy_str": "5.00% (1/20)"
+    },
+    {
+      "dataset": "campus",
+      "branch": "wiener_fallback",
+      "accuracy_str": "5.00% (1/20)"
+    },
+    {
+      "dataset": "campus",
+      "branch": "cnn",
+      "accuracy_str": "5.00% (1/20)"
+    }
+  ]
+}

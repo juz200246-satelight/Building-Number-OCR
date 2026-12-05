@@ -1,0 +1,15 @@
+dataset,stage,branch,chosen,I->C,C->I,net,mcnemar_p_vs_raw
+svhn,stage1,-,True,6,6,0,1.0
+svhn,stage3,bypass,False,9,9,0,1.0
+svhn,stage2,cnn,True,24,7,17,0.0033
+svhn,stage3,cnn,True,18,4,14,0.0043
+svhn,stage2,wiener,False,2,13,-11,0.0074
+svhn,stage3,wiener,False,2,15,-13,0.0023
+campus,stage1,-,True,2,2,0,1.0
+campus,stage3,bypass,True,2,2,0,1.0
+campus,stage2,cnn,False,2,2,0,1.0
+campus,stage3,cnn,False,2,2,0,1.0
+campus,stage2,wiener_fallback,False,2,2,0,1.0
+campus,stage3,wiener_fallback,False,2,2,0,1.0
+campus,stage2,wiener_forced,False,2,2,0,1.0
+campus,stage3,wiener_forced,False,1,2,-1,1.0
