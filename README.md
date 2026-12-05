@@ -26,6 +26,11 @@ Each folder has its own README with code, setup, and results.
 
 ## Datasets
 
+![Examples of each condition](assets/data_examples.png)
+
+*Top: an SVHN crop with its synthetic variants. Bottom: campus building number 4270
+under each capture condition.*
+
 **SVHN synthetic set.** 499 number crops from the training split of the Street View
 House Numbers (SVHN) dataset, each with five conditions: reference, low illumination,
 motion blur, perspective, and all three combined. A strong-perspective set of the same
