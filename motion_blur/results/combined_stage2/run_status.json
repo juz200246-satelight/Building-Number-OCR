@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "predictions": 1741,
+  "unresolved_errors": 0,
+  "handoff_records": 1741,
+  "restored_pngs": 1181,
+  "branch_counts": {
+    "('campus', 'bypass')": 61,
+    "('campus', 'cnn')": 61,
+    "('campus', 'wiener_fallback')": 61,
+    "('campus', 'wiener_forced')": 61,
+    "('svhn', 'bypass')": 499,
+    "('svhn', 'cnn')": 499,
+    "('svhn', 'wiener')": 499
+  },
+  "completed_utc": "2026-12-02T02:37:36.255215+00:00",
+  "full_hybrid_evaluated": false,
+  "default_branch_selected": false
+}

@@ -1,0 +1,17 @@
+{
+  "shared_combined_folder": "https://drive.google.com/drive/folders/18vjHKgipzpImBmkdNXXO-aYLbpEC4227",
+  "shared_svhn_split": "https://drive.google.com/file/d/1c1QBI-WGmMxJ04cUzFOhbEZoylmjdtJi/view",
+  "shared_campus_split": "https://drive.google.com/file/d/1zPKPklifxu2GyvbYofHq425cb4obqODD/view",
+  "actual_shared_mount": "/content/drive/.shortcut-targets-by-id/18vjHKgipzpImBmkdNXXO-aYLbpEC4227/combined",
+  "labels": "logs/label_split_mapping.csv; SVHN audited digitStruct labels, campus prior ROI v2 pairs.csv joined by pair_id",
+  "filename_numbers_are_not_GT": true,
+  "input_cohort": {
+    "svhn": 499,
+    "campus": 61
+  },
+  "extra_SVHN_upload_copies_preserved": 16,
+  "stage1_earlier_reused_inputs": [
+    "137a.png",
+    "149a.png"
+  ]
+}

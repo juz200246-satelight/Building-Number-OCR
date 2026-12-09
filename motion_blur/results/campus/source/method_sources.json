@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Heflin et al., Single Image Deblurring for a Real-Time Face Recognition System, IECON2010, Section II-A/C",
+    "url": "https://www.wjscheirer.com/papers/wjs_iecon2010_deblurring.pdf",
+    "use": "2D cepstrum negative peaks at blur extent. This is our single-candidate baseline, NOT their full multi-candidate/recognition-selection algorithm."
+  },
+  {
+    "title": "Ji and Liu, Motion Blur Identification from Image Gradients, CVPR2008, Section2.2/2.3",
+    "url": "https://iacl.ece.jhu.edu/proceedings/cvpr2008/papers/197.pdf",
+    "use": "Limits of uniform linear motion and cepstral identification under noise/nonuniform motion; their gradient-Radon method is not implemented."
+  },
+  {
+    "title": "OpenCV Motion Deblur Filter tutorial",
+    "url": "https://docs.opencv.org/4.13.0/d1/dfd/tutorial_motion_deblur_filter.html",
+    "use": "Linear PSF length/direction model; tutorial manually chosen parameters are NOT an automatic estimator and are not copied."
+  }
+]

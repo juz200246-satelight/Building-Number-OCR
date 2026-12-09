@@ -1,0 +1,6 @@
+K,N,completed,execution_errors,complete,confirmed_correct,correct,accuracy_percent,total_gt_characters,corpus_cer,normal_empty_count,empty_percent,sum_edit_distance,selection_scope
+0.001,300,300,0,True,66,66,22.0,648,0.6898148148148148,163,54.333333333333336,447,only K_selection across all three kernels
+0.003,300,300,0,True,82,82,27.333333333333332,648,0.6342592592592593,145,48.333333333333336,411,only K_selection across all three kernels
+0.01,300,300,0,True,93,93,31.0,648,0.5709876543209876,121,40.333333333333336,370,only K_selection across all three kernels
+0.03,300,300,0,True,87,87,29.0,648,0.6049382716049383,139,46.333333333333336,392,only K_selection across all three kernels
+0.1,300,300,0,True,78,78,26.0,648,0.6481481481481481,144,48.0,420,only K_selection across all three kernels

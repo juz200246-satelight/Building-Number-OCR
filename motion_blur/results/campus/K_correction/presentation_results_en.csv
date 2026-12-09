@@ -1,0 +1,7 @@
+Method,Correct / N,Exact-match accuracy,CER,Repaired / Damaged vs. Blur
+Reference D (separate photo),31/41,75.61%,0.1824,19 / 1
+Blur D,13/41,31.71%,0.4780,0 / 0
+DeepDeblur D,12/41,29.27%,0.5409,1 / 2
+"Wiener, original K=0.1",15/41,36.59%,0.4843,2 / 0
+"Wiener, corrected K=0.1",15/41,36.59%,0.4843,2 / 0
+Corrected K=0.1 + reliability fallback,13/41,31.71%,0.4780,0 / 0

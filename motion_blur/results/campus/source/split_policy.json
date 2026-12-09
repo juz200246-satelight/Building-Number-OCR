@@ -1,0 +1,11 @@
+{
+  "seed": 253,
+  "unit": "pair_id",
+  "created_before_estimator_design_UTC": "2026-11-26T23:07:07Z",
+  "location_fields": "all61 unverified; no duplicated GT/source IDs in supplied pairs",
+  "limitation": "same documented door/source must be grouped; cannot guarantee different pairs are different buildings",
+  "development": 20,
+  "adaptation_holdout": 41,
+  "independent_test": false,
+  "OCR_outcome_used": false
+}

@@ -1,0 +1,27 @@
+{
+  "purpose": "Interpret preserved historical paths; does not rewrite evidence or download external assets.",
+  "roots": {
+    "experiment_outputs": {
+      "historical": "/content/drive/MyDrive/ECE253dataset/experiment_outputs",
+      "portable": "${ECE253_EXPERIMENT_OUTPUTS}",
+      "external": true
+    },
+    "combined": {
+      "historical": "/content/drive/MyDrive/ECE253dataset/combined",
+      "portable": "${ECE253_COMBINED}",
+      "external": true
+    }
+  },
+  "combined_rename": {
+    "from": "stage2_deblur_20261202T021916_987934Z_979dbc",
+    "to": "stage2_deblur_20261202T021916_FINAL_HANDOFF",
+    "authoritative_record": "combined_stage2/path_relocation.json"
+  },
+  "campus_psfs": {
+    "historical_run": "campus_estimated_wiener_20261126T230632Z_253",
+    "original_relative": "estimates/<pair_id>/psf.npy",
+    "archive_relative": "campus/source/psfs/<pair_id>/psf.npy"
+  },
+  "source_inventory": "verification/archive_files.csv",
+  "note": "Environment-variable placeholders are documentation only. Remote Colab cannot read local Windows paths. All original CSV/JSON path strings remain unchanged."
+}

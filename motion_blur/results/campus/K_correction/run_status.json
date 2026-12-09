@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "pairs": 61,
+  "comparison_prediction_rows": 366,
+  "development_K_rows": 80,
+  "selected_K": 0.1,
+  "new_restorations": 0,
+  "new_OCR_calls": 0,
+  "reason": "Corrected selection is K=.1; same input/kernel/core/environment/D. All results reused.",
+  "unresolved_execution_errors": 0,
+  "previously_inspected_holdout": true
+}

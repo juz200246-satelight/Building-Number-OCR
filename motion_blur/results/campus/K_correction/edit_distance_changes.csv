@@ -1,0 +1,245 @@
+split,control,sample_id,ground_truth,control_prediction,corrected_prediction,pair_complete,control_edit_distance,corrected_edit_distance,edit_distance_delta,became_exact,lost_exact,still_wrong_more_character_errors
+development,Blur D,pair_216056546fba49ec,3183,3183,3183,True,0,0,0,False,False,False
+development,Blur D,pair_2193b57db29345aa,3000,3000,000,True,0,1,1,False,True,False
+development,Blur D,pair_4208a058e67097e9,151,,,True,3,3,0,False,False,False
+development,Blur D,pair_4337cb45fa5d1ff3,3969,3969,3968,True,0,1,1,False,True,False
+development,Blur D,pair_4456b33fff97e87b,4067,,,True,4,4,0,False,False,False
+development,Blur D,pair_4d272d0b817e4a3a,3967,,,True,4,4,0,False,False,False
+development,Blur D,pair_4e11f9a5c72ace57,544,544,44,True,0,1,1,False,True,False
+development,Blur D,pair_5307394d945a25c0,180,0,0,True,2,2,0,False,False,False
+development,Blur D,pair_72d578bf8635cb4f,9219,9219,,True,0,4,4,False,True,False
+development,Blur D,pair_7ed4f4f8036ee331,9217,,,True,4,4,0,False,False,False
+development,Blur D,pair_7f079812cae8a0ff,2990,,,True,4,4,0,False,False,False
+development,Blur D,pair_a3c74f4cbed0de1f,137,,,True,3,3,0,False,False,False
+development,Blur D,pair_a45c2b37f0b26ceb,9736,6,,True,3,4,1,False,False,True
+development,Blur D,pair_a6ccb4b441b3429f,9342,,,True,4,4,0,False,False,False
+development,Blur D,pair_aa242b97d435e80c,153,,,True,3,3,0,False,False,False
+development,Blur D,pair_b0ab4aabf35d79dd,9605,2505,,True,2,4,2,False,False,True
+development,Blur D,pair_b77d8c773a5a98de,9475,22,3,True,4,4,0,False,False,False
+development,Blur D,pair_bb29240e519943d9,9525,9525,9525,True,0,0,0,False,False,False
+development,Blur D,pair_bd6b30d67a8c84ed,9300,,9300,True,4,0,-4,True,False,False
+development,Blur D,pair_fc7f30cbcc939ced,4130,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_216056546fba49ec,3183,3183,3183,True,0,0,0,False,False,False
+development,Wiener: original K=0.1,pair_2193b57db29345aa,3000,000,000,True,1,1,0,False,False,False
+development,Wiener: original K=0.1,pair_4208a058e67097e9,151,,,True,3,3,0,False,False,False
+development,Wiener: original K=0.1,pair_4337cb45fa5d1ff3,3969,3968,3968,True,1,1,0,False,False,False
+development,Wiener: original K=0.1,pair_4456b33fff97e87b,4067,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_4d272d0b817e4a3a,3967,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_4e11f9a5c72ace57,544,44,44,True,1,1,0,False,False,False
+development,Wiener: original K=0.1,pair_5307394d945a25c0,180,0,0,True,2,2,0,False,False,False
+development,Wiener: original K=0.1,pair_72d578bf8635cb4f,9219,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_7ed4f4f8036ee331,9217,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_7f079812cae8a0ff,2990,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_a3c74f4cbed0de1f,137,,,True,3,3,0,False,False,False
+development,Wiener: original K=0.1,pair_a45c2b37f0b26ceb,9736,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_a6ccb4b441b3429f,9342,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_aa242b97d435e80c,153,,,True,3,3,0,False,False,False
+development,Wiener: original K=0.1,pair_b0ab4aabf35d79dd,9605,,,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_b77d8c773a5a98de,9475,3,3,True,4,4,0,False,False,False
+development,Wiener: original K=0.1,pair_bb29240e519943d9,9525,9525,9525,True,0,0,0,False,False,False
+development,Wiener: original K=0.1,pair_bd6b30d67a8c84ed,9300,9300,9300,True,0,0,0,False,False,False
+development,Wiener: original K=0.1,pair_fc7f30cbcc939ced,4130,,,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_0814cd530e1e86dc,9444,9444,9444,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_1515c48b0743bc1d,149,149,149,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_19924889040a1b47,3927,3327,3327,True,1,1,0,False,False,False
+adaptation_holdout,Blur D,pair_204cfb21eb3d8b32,2120,,0,True,4,3,-1,False,False,False
+adaptation_holdout,Blur D,pair_29d6559b0979e781,9165,9165,9165,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_2f537c7f515b3929,4180,2,2,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_2fd92cd841cc11df,9201,,,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_3da0fc155238f352,9259,9259,9259,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_3e6769418af6d89e,9245,9245,9245,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_41bc354515591837,3234,,,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_46b026797756dbc8,3135,35,,True,2,4,2,False,False,True
+adaptation_holdout,Blur D,pair_4fe521d51a856f1b,9625,,,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_537b750f7d0b6a3c,3857,3357,35,True,1,2,1,False,False,True
+adaptation_holdout,Blur D,pair_541049ca8169653b,9352,9352,9352,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_5ef735571897fce1,9340,9540,9340,True,1,0,-1,True,False,False
+adaptation_holdout,Blur D,pair_60774094ef418867,374,374,374,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_62325bfe4c41597d,4220,,4,True,4,3,-1,False,False,False
+adaptation_holdout,Blur D,pair_6729fb3e75154f9b,9540,9640,9640,True,1,1,0,False,False,False
+adaptation_holdout,Blur D,pair_6e81bd9bccbfeea5,4155,,,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_70ac733a42dd52f2,3224,3224,3224,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_73cda0234047811e,3855,3455,3655,True,1,1,0,False,False,False
+adaptation_holdout,Blur D,pair_7a46b141352dfb48,9249,9249,9249,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_7fbec10ef9e511d8,4059,4059,4059,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_816293484f4cd87f,9435,9435,9435,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_82a9528a3818f725,4175,475,4175,True,1,0,-1,True,False,False
+adaptation_holdout,Blur D,pair_83d405d720dfbcfe,9495,,45,True,4,2,-2,False,False,False
+adaptation_holdout,Blur D,pair_8ebb71e461d13add,3010,3010,3010,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_904507687dad21ca,4150,4150,4150,True,0,0,0,False,False,False
+adaptation_holdout,Blur D,pair_aaa56ff001a29bfb,9221,9771,,True,2,4,2,False,False,True
+adaptation_holdout,Blur D,pair_b4f3de357dcb0fbf,152,,,True,3,3,0,False,False,False
+adaptation_holdout,Blur D,pair_bc26de4b45b9f2e1,4270,,2,True,4,3,-1,False,False,False
+adaptation_holdout,Blur D,pair_caa1b1eb91c97cbf,4197,437,437,True,2,2,0,False,False,False
+adaptation_holdout,Blur D,pair_ccc08e93c6e1744b,9257,57,,True,2,4,2,False,False,True
+adaptation_holdout,Blur D,pair_d7e36ee0e71c9734,9479,,,True,4,4,0,False,False,False
+adaptation_holdout,Blur D,pair_d910e165b872e634,4225,,414,True,4,3,-1,False,False,False
+adaptation_holdout,Blur D,pair_df17bd91ad34cb75,409,,,True,3,3,0,False,False,False
+adaptation_holdout,Blur D,pair_e137597c3e0807f6,3867,,4667,True,4,2,-2,False,False,False
+adaptation_holdout,Blur D,pair_f1b92d5429c3635a,2122,222,222,True,1,1,0,False,False,False
+adaptation_holdout,Blur D,pair_f4062a9c2c2847d1,9330,3330,,True,1,4,3,False,False,True
+adaptation_holdout,Blur D,pair_f648824b389a8aad,965,,,True,3,3,0,False,False,False
+adaptation_holdout,Blur D,pair_fbf2fef6b69002a1,4250,58,,True,3,4,1,False,False,True
+adaptation_holdout,Wiener: original K=0.1,pair_0814cd530e1e86dc,9444,9444,9444,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_1515c48b0743bc1d,149,149,149,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_19924889040a1b47,3927,3327,3327,True,1,1,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_204cfb21eb3d8b32,2120,0,0,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_29d6559b0979e781,9165,9165,9165,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_2f537c7f515b3929,4180,2,2,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_2fd92cd841cc11df,9201,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_3da0fc155238f352,9259,9259,9259,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_3e6769418af6d89e,9245,9245,9245,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_41bc354515591837,3234,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_46b026797756dbc8,3135,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_4fe521d51a856f1b,9625,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_537b750f7d0b6a3c,3857,35,35,True,2,2,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_541049ca8169653b,9352,9352,9352,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_5ef735571897fce1,9340,9340,9340,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_60774094ef418867,374,374,374,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_62325bfe4c41597d,4220,4,4,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_6729fb3e75154f9b,9540,9640,9640,True,1,1,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_6e81bd9bccbfeea5,4155,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_70ac733a42dd52f2,3224,3224,3224,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_73cda0234047811e,3855,3655,3655,True,1,1,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_7a46b141352dfb48,9249,9249,9249,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_7fbec10ef9e511d8,4059,4059,4059,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_816293484f4cd87f,9435,9435,9435,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_82a9528a3818f725,4175,4175,4175,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_83d405d720dfbcfe,9495,45,45,True,2,2,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_8ebb71e461d13add,3010,3010,3010,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_904507687dad21ca,4150,4150,4150,True,0,0,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_aaa56ff001a29bfb,9221,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_b4f3de357dcb0fbf,152,,,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_bc26de4b45b9f2e1,4270,2,2,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_caa1b1eb91c97cbf,4197,437,437,True,2,2,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_ccc08e93c6e1744b,9257,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_d7e36ee0e71c9734,9479,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_d910e165b872e634,4225,414,414,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_df17bd91ad34cb75,409,,,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_e137597c3e0807f6,3867,4667,4667,True,2,2,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_f1b92d5429c3635a,2122,222,222,True,1,1,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_f4062a9c2c2847d1,9330,,,True,4,4,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_f648824b389a8aad,965,,,True,3,3,0,False,False,False
+adaptation_holdout,Wiener: original K=0.1,pair_fbf2fef6b69002a1,4250,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_0814cd530e1e86dc,9444,9444,9444,True,0,0,0,False,False,False
+all_61,Blur D,pair_1515c48b0743bc1d,149,149,149,True,0,0,0,False,False,False
+all_61,Blur D,pair_19924889040a1b47,3927,3327,3327,True,1,1,0,False,False,False
+all_61,Blur D,pair_204cfb21eb3d8b32,2120,,0,True,4,3,-1,False,False,False
+all_61,Blur D,pair_216056546fba49ec,3183,3183,3183,True,0,0,0,False,False,False
+all_61,Blur D,pair_2193b57db29345aa,3000,3000,000,True,0,1,1,False,True,False
+all_61,Blur D,pair_29d6559b0979e781,9165,9165,9165,True,0,0,0,False,False,False
+all_61,Blur D,pair_2f537c7f515b3929,4180,2,2,True,4,4,0,False,False,False
+all_61,Blur D,pair_2fd92cd841cc11df,9201,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_3da0fc155238f352,9259,9259,9259,True,0,0,0,False,False,False
+all_61,Blur D,pair_3e6769418af6d89e,9245,9245,9245,True,0,0,0,False,False,False
+all_61,Blur D,pair_41bc354515591837,3234,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_4208a058e67097e9,151,,,True,3,3,0,False,False,False
+all_61,Blur D,pair_4337cb45fa5d1ff3,3969,3969,3968,True,0,1,1,False,True,False
+all_61,Blur D,pair_4456b33fff97e87b,4067,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_46b026797756dbc8,3135,35,,True,2,4,2,False,False,True
+all_61,Blur D,pair_4d272d0b817e4a3a,3967,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_4e11f9a5c72ace57,544,544,44,True,0,1,1,False,True,False
+all_61,Blur D,pair_4fe521d51a856f1b,9625,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_5307394d945a25c0,180,0,0,True,2,2,0,False,False,False
+all_61,Blur D,pair_537b750f7d0b6a3c,3857,3357,35,True,1,2,1,False,False,True
+all_61,Blur D,pair_541049ca8169653b,9352,9352,9352,True,0,0,0,False,False,False
+all_61,Blur D,pair_5ef735571897fce1,9340,9540,9340,True,1,0,-1,True,False,False
+all_61,Blur D,pair_60774094ef418867,374,374,374,True,0,0,0,False,False,False
+all_61,Blur D,pair_62325bfe4c41597d,4220,,4,True,4,3,-1,False,False,False
+all_61,Blur D,pair_6729fb3e75154f9b,9540,9640,9640,True,1,1,0,False,False,False
+all_61,Blur D,pair_6e81bd9bccbfeea5,4155,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_70ac733a42dd52f2,3224,3224,3224,True,0,0,0,False,False,False
+all_61,Blur D,pair_72d578bf8635cb4f,9219,9219,,True,0,4,4,False,True,False
+all_61,Blur D,pair_73cda0234047811e,3855,3455,3655,True,1,1,0,False,False,False
+all_61,Blur D,pair_7a46b141352dfb48,9249,9249,9249,True,0,0,0,False,False,False
+all_61,Blur D,pair_7ed4f4f8036ee331,9217,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_7f079812cae8a0ff,2990,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_7fbec10ef9e511d8,4059,4059,4059,True,0,0,0,False,False,False
+all_61,Blur D,pair_816293484f4cd87f,9435,9435,9435,True,0,0,0,False,False,False
+all_61,Blur D,pair_82a9528a3818f725,4175,475,4175,True,1,0,-1,True,False,False
+all_61,Blur D,pair_83d405d720dfbcfe,9495,,45,True,4,2,-2,False,False,False
+all_61,Blur D,pair_8ebb71e461d13add,3010,3010,3010,True,0,0,0,False,False,False
+all_61,Blur D,pair_904507687dad21ca,4150,4150,4150,True,0,0,0,False,False,False
+all_61,Blur D,pair_a3c74f4cbed0de1f,137,,,True,3,3,0,False,False,False
+all_61,Blur D,pair_a45c2b37f0b26ceb,9736,6,,True,3,4,1,False,False,True
+all_61,Blur D,pair_a6ccb4b441b3429f,9342,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_aa242b97d435e80c,153,,,True,3,3,0,False,False,False
+all_61,Blur D,pair_aaa56ff001a29bfb,9221,9771,,True,2,4,2,False,False,True
+all_61,Blur D,pair_b0ab4aabf35d79dd,9605,2505,,True,2,4,2,False,False,True
+all_61,Blur D,pair_b4f3de357dcb0fbf,152,,,True,3,3,0,False,False,False
+all_61,Blur D,pair_b77d8c773a5a98de,9475,22,3,True,4,4,0,False,False,False
+all_61,Blur D,pair_bb29240e519943d9,9525,9525,9525,True,0,0,0,False,False,False
+all_61,Blur D,pair_bc26de4b45b9f2e1,4270,,2,True,4,3,-1,False,False,False
+all_61,Blur D,pair_bd6b30d67a8c84ed,9300,,9300,True,4,0,-4,True,False,False
+all_61,Blur D,pair_caa1b1eb91c97cbf,4197,437,437,True,2,2,0,False,False,False
+all_61,Blur D,pair_ccc08e93c6e1744b,9257,57,,True,2,4,2,False,False,True
+all_61,Blur D,pair_d7e36ee0e71c9734,9479,,,True,4,4,0,False,False,False
+all_61,Blur D,pair_d910e165b872e634,4225,,414,True,4,3,-1,False,False,False
+all_61,Blur D,pair_df17bd91ad34cb75,409,,,True,3,3,0,False,False,False
+all_61,Blur D,pair_e137597c3e0807f6,3867,,4667,True,4,2,-2,False,False,False
+all_61,Blur D,pair_f1b92d5429c3635a,2122,222,222,True,1,1,0,False,False,False
+all_61,Blur D,pair_f4062a9c2c2847d1,9330,3330,,True,1,4,3,False,False,True
+all_61,Blur D,pair_f648824b389a8aad,965,,,True,3,3,0,False,False,False
+all_61,Blur D,pair_fbf2fef6b69002a1,4250,58,,True,3,4,1,False,False,True
+all_61,Blur D,pair_fc7f30cbcc939ced,4130,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_0814cd530e1e86dc,9444,9444,9444,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_1515c48b0743bc1d,149,149,149,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_19924889040a1b47,3927,3327,3327,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_204cfb21eb3d8b32,2120,0,0,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_216056546fba49ec,3183,3183,3183,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_2193b57db29345aa,3000,000,000,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_29d6559b0979e781,9165,9165,9165,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_2f537c7f515b3929,4180,2,2,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_2fd92cd841cc11df,9201,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_3da0fc155238f352,9259,9259,9259,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_3e6769418af6d89e,9245,9245,9245,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_41bc354515591837,3234,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_4208a058e67097e9,151,,,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_4337cb45fa5d1ff3,3969,3968,3968,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_4456b33fff97e87b,4067,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_46b026797756dbc8,3135,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_4d272d0b817e4a3a,3967,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_4e11f9a5c72ace57,544,44,44,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_4fe521d51a856f1b,9625,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_5307394d945a25c0,180,0,0,True,2,2,0,False,False,False
+all_61,Wiener: original K=0.1,pair_537b750f7d0b6a3c,3857,35,35,True,2,2,0,False,False,False
+all_61,Wiener: original K=0.1,pair_541049ca8169653b,9352,9352,9352,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_5ef735571897fce1,9340,9340,9340,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_60774094ef418867,374,374,374,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_62325bfe4c41597d,4220,4,4,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_6729fb3e75154f9b,9540,9640,9640,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_6e81bd9bccbfeea5,4155,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_70ac733a42dd52f2,3224,3224,3224,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_72d578bf8635cb4f,9219,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_73cda0234047811e,3855,3655,3655,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_7a46b141352dfb48,9249,9249,9249,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_7ed4f4f8036ee331,9217,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_7f079812cae8a0ff,2990,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_7fbec10ef9e511d8,4059,4059,4059,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_816293484f4cd87f,9435,9435,9435,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_82a9528a3818f725,4175,4175,4175,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_83d405d720dfbcfe,9495,45,45,True,2,2,0,False,False,False
+all_61,Wiener: original K=0.1,pair_8ebb71e461d13add,3010,3010,3010,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_904507687dad21ca,4150,4150,4150,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_a3c74f4cbed0de1f,137,,,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_a45c2b37f0b26ceb,9736,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_a6ccb4b441b3429f,9342,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_aa242b97d435e80c,153,,,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_aaa56ff001a29bfb,9221,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_b0ab4aabf35d79dd,9605,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_b4f3de357dcb0fbf,152,,,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_b77d8c773a5a98de,9475,3,3,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_bb29240e519943d9,9525,9525,9525,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_bc26de4b45b9f2e1,4270,2,2,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_bd6b30d67a8c84ed,9300,9300,9300,True,0,0,0,False,False,False
+all_61,Wiener: original K=0.1,pair_caa1b1eb91c97cbf,4197,437,437,True,2,2,0,False,False,False
+all_61,Wiener: original K=0.1,pair_ccc08e93c6e1744b,9257,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_d7e36ee0e71c9734,9479,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_d910e165b872e634,4225,414,414,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_df17bd91ad34cb75,409,,,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_e137597c3e0807f6,3867,4667,4667,True,2,2,0,False,False,False
+all_61,Wiener: original K=0.1,pair_f1b92d5429c3635a,2122,222,222,True,1,1,0,False,False,False
+all_61,Wiener: original K=0.1,pair_f4062a9c2c2847d1,9330,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_f648824b389a8aad,965,,,True,3,3,0,False,False,False
+all_61,Wiener: original K=0.1,pair_fbf2fef6b69002a1,4250,,,True,4,4,0,False,False,False
+all_61,Wiener: original K=0.1,pair_fc7f30cbcc939ced,4130,,,True,4,4,0,False,False,False

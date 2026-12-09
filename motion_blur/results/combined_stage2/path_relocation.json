@@ -1,0 +1,27 @@
+{
+  "folder_renames": [
+    {
+      "fileId": "13mEgx1q3ujSRBe-KswOcie2M_vO_LeyM",
+      "old": "stage2_deblur_20261202T021916_987934Z_979dbc",
+      "name": "stage2_deblur_20261202T021916_FINAL_HANDOFF"
+    },
+    {
+      "fileId": "1ozrkjPZwN5OADP8d19fvNm_EvAnZlmBV",
+      "old": "stage2_deblur_20261202T021123_026530Z_f87065",
+      "name": "stage2_deblur_20261202T021123_ARCHIVE_INTERRUPTED_CHECK"
+    },
+    {
+      "fileId": "18xrXm6CcaDGqCwkpOZQ3PNBR7idVQbe8",
+      "old": "stage2_deblur_20261202T020642_362466Z_ea2268",
+      "name": "stage2_deblur_20261202T020642_ARCHIVE_INPUT_COUNT_CHECK"
+    }
+  ],
+  "handoff_rows": 1741,
+  "updated_columns": [
+    "kernel_path",
+    "output_path",
+    "path_relative_to_combined"
+  ],
+  "policy": "Only handoff paths and explanatory reports updated. Frozen config, cache, prediction logs and executed notebook outputs retain historical run paths. Resolve those paths using folder_renames. Image bytes, predictions and metrics unchanged.",
+  "new_restoration_or_ocr_calls": 0
+}

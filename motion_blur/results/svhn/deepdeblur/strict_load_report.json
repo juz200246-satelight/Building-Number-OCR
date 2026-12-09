@@ -1,0 +1,9 @@
+{
+  "strict": true,
+  "wrappers_removed": [
+    "G"
+  ],
+  "state_entries": 244,
+  "parameter_count": 11721321,
+  "device": "cuda"
+}

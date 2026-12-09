@@ -1,0 +1,37 @@
+校园估计核Wiener：有限K选择修正
+
+旧选择以带回退输出为依据，开发20张全回退，各K输出等于Blur，因此旧K=.1只是平局规则结果。
+本次改用开发组强制恢复：选择K=0.1，依据lower corpus CER。未重新估核、改阈值、OCR、split、padding或量化。
+
+开发组完整比较：
+K=0.003: 2/20, accuracy=10.00%, CER=0.8667, empty=16, repaired/damaged vs Blur=1/5
+K=0.01: 3/20, accuracy=15.00%, CER=0.7867, empty=14, repaired/damaged vs Blur=1/4
+K=0.03: 3/20, accuracy=15.00%, CER=0.7600, empty=12, repaired/damaged vs Blur=0/3
+K=0.1: 3/20, accuracy=15.00%, CER=0.7200, empty=12, repaired/damaged vs Blur=1/4
+
+开发Blur为6/20。全部候选是否低于Blur：True。同正确数候选为[0.01, 0.03, 0.1]，正确数及CER仍同分候选为[0.1]。
+41对：修正Wiener 15/41 (36.59%)，Blur 13/41 (31.71%)，变化+4.88个百分点；相对Blur修复2、损坏0。
+新K相对旧K修复/损坏：0/0。相同K时结果完全复用，不重复恢复和OCR。
+完整回退方案 13/41，回退40/41 (97.56%)。原阈值仍造成大范围回退。
+
+准确率上升但CER从0.4780变为0.4843。总编辑距离净增加1，分母为159个GT字符。完全正确变多，并未抵消其他错误串的字符损失。
+成为完整正确的样本：
+pair_5ef735571897fce1: GT=9340, 9540 -> 9340; edits 1->0
+pair_82a9528a3818f725: GT=4175, 475 -> 4175; edits 1->0
+仍错误且字符错误增多的样本（按增量排序）：
+pair_f4062a9c2c2847d1: GT=9330, 3330 -> <EMPTY>; edits 1->4
+pair_46b026797756dbc8: GT=3135, 35 -> <EMPTY>; edits 2->4
+pair_aaa56ff001a29bfb: GT=9221, 9771 -> <EMPTY>; edits 2->4
+pair_ccc08e93c6e1744b: GT=9257, 57 -> <EMPTY>; edits 2->4
+pair_537b750f7d0b6a3c: GT=3857, 3357 -> 35; edits 1->2
+pair_fbf2fef6b69002a1: GT=4250, 58 -> <EMPTY>; edits 3->4
+
+分组结果：
+development: Reference D 17/20, CER=0.0800, empty=0, fallback=0; Blur D 6/20, CER=0.6400, empty=10, fallback=0; DeepDeblur D 3/20, CER=0.6133, empty=8, fallback=0; Wiener: original K=0.1 3/20, CER=0.7200, empty=12, fallback=0; Wiener: corrected K 3/20, CER=0.7200, empty=12, fallback=0; Corrected K + reliability fallback 6/20, CER=0.6400, empty=10, fallback=20
+adaptation_holdout: Reference D 31/41, CER=0.1824, empty=4, fallback=0; Blur D 13/41, CER=0.4780, empty=14, fallback=0; DeepDeblur D 12/41, CER=0.5409, empty=15, fallback=0; Wiener: original K=0.1 15/41, CER=0.4843, empty=13, fallback=0; Wiener: corrected K 15/41, CER=0.4843, empty=13, fallback=0; Corrected K + reliability fallback 13/41, CER=0.4780, empty=14, fallback=40
+all_61: Reference D 48/61, CER=0.1496, empty=4, fallback=0; Blur D 19/61, CER=0.5299, empty=24, fallback=0; DeepDeblur D 15/61, CER=0.5641, empty=23, fallback=0; Wiener: original K=0.1 18/61, CER=0.5598, empty=25, fallback=0; Wiener: corrected K 18/61, CER=0.5598, empty=25, fallback=0; Corrected K + reliability fallback 19/61, CER=0.5299, empty=24, fallback=60
+
+本轮修正了选择依据，但若仍选K=.1，就没有创造新的OCR收益。候选范围有限且各K开发准确率均低于Blur，不代表找到普遍最优K。
+可保留为固定的集成实验候选，但不建议自动设为默认恢复：回退覆盖很高，强制恢复的CER/开发表现与留出exact-match并不一致。本轮不启动artifacts集成。
+41对此前已查看，本轮是修正选择流程后的探索性分析，不是独立或从未查看的测试。全61对包含20个选择样本，不作为主泛化结论。
+本分析只描述保存的预测与编辑距离，不推断新的图像层面因果。历史目录和旧notebook均保持不变。到此结束，不再调K、阈值、估计器或OCR，不换模型、不训练。

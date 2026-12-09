@@ -1,0 +1,13 @@
+{
+  "data_range": 1.0,
+  "color": "RGB float64 [0,1], no luminance conversion",
+  "PSNR": "MSE over all RGB elements; per-image PSNR, then arithmetic mean",
+  "SSIM": {
+    "channel_axis": -1,
+    "win_size": 7,
+    "gaussian_weights": false,
+    "use_sample_covariance": false
+  },
+  "reference": "received pixel-aligned Original crop, not guaranteed pristine",
+  "campus_metrics": false
+}

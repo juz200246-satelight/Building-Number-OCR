@@ -1,0 +1,18 @@
+{
+  "scope": "Entire final archive; numeric .npy files excluded from text scan",
+  "files_total": 187,
+  "text_files_scanned": 122,
+  "checks": [
+    "private_key",
+    "token_value",
+    "known_token",
+    "signed_url",
+    "personal_home_path",
+    "email"
+  ],
+  "findings": [],
+  "redacted_copies": [],
+  "history_modified": false,
+  "drive_permissions_changed": false,
+  "limitations": "Pattern-based check; remote /content/drive/MyDrive project paths and ordinary source/Drive links intentionally preserved."
+}

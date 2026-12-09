@@ -6,6 +6,24 @@ The notebooks are the executable entry points. `code/` contains the correspondin
 implementation sources for review; some orchestration files are embedded into a
 shared notebook namespace and are not standalone command-line programs.
 
+## Verify Reported Results
+
+TA verification uses archived per-image predictions and Python's standard library;
+no GPU, Tesseract, model weights, or original images are required. From the repository root:
+
+```bash
+cd motion_blur/results
+python -B verification/verify_metrics.py
+```
+
+See the [archive index](results/ARCHIVE_INDEX.md) for final CSVs and historical
+sources. Within `results/`, `svhn/` contains individual synthetic-blur comparisons;
+`campus/` contains the corrected estimated-kernel Wiener comparison and 61 actual
+candidate PSFs; `combined_stage2/` contains Stage 2 evidence and handoff records;
+`verification/` contains the standalone verifier, split snapshots, and audit results.
+The verifier recomputes counts, exact-match accuracy, corpus CER, paired fixed/broken
+counts, Campus K selection, and split differences without rerunning experiments.
+
 ## Start here
 
 | Notebook | Scope |
@@ -25,6 +43,9 @@ preserved. They should not be rerun merely to use a completed downstream experim
 Diagnostic A/B/C/D labels are experiment-specific; use the full protocol name below.
 
 ## Running with VS Code and Colab
+
+The following steps rerun experiments from external image data; they are not
+needed to verify the archived metrics above.
 
 1. Keep the notebook locally in VS Code and select a remote Google Colab kernel.
    Use a GPU runtime for DeepDeblur and Combined Stage 2.
@@ -63,8 +84,16 @@ Original crop list; actual images are supplied separately on Drive. Corpus CER i
 total Levenshtein edits / total GT characters. Execution failures remain explicit
 and are not normal empty predictions or silently removed samples.
 
-SVHN uses the saved 100/399 split; campus uses the saved 20/41 split. The SVHN
-cohort is from training data and was previously used for OCR diagnosis. The campus
+Individual SVHN's historical 100/399 split exactly matches
+[`perspective_distortion/csv/svhn_split.csv`](../perspective_distortion/csv/svhn_split.csv),
+including every source ID and assignment. Individual Campus uses a historical
+20/41 split with the same sample set as Perspective, but 20 building numbers have
+different assignments. See the archived [split comparison](results/verification/split_comparison.csv).
+Combined Stage 2 uses Individual Motion Blur's Campus split; final Combined
+Stage 3 uses the Perspective split. Stage 2 standalone statistics must therefore
+not be presented as final Combined evaluation results.
+
+The SVHN cohort is from training data and was previously used for OCR diagnosis. The campus
 holdout was also inspected before the limited K correction. These are development
 and adaptation-holdout analyses, not untouched independent or official test results.
 
@@ -86,10 +115,18 @@ and adaptation-holdout analyses, not untouched independent or official test resu
   padding to multiples of four, exact crop. Fixed 512/64 tiling only after full-image
   CUDA OOM. Strict checkpoint loading; no training or fine-tuning.
 
-Model architecture/checkpoints remain with the official upstream project and are
-not redistributed here. Dataset images, recovery images, caches, and raw notebook
-outputs are excluded. Use the notebook's official weight preparation/cache settings.
+## Results and external assets
 
-See [Stage 2 handoff instructions](../combined_3_artifacts/STAGE2_MOTION_README.md)
+Final per-image predictions, summaries, input manifests, splits, parameter
+configurations, environment fingerprints, and kernel records are archived in
+`results/`, including all 61 actual Campus candidate PSFs. Original and restored
+images, model weights, and complete historical run directories remain in the
+external data workspace; caches and raw notebook outputs are not included here.
+See the [archive index](results/ARCHIVE_INDEX.md) for data access and model provenance,
+and use the notebook's official weight preparation/cache settings for inference.
+Validating saved predictions does not require these assets; reproducing the
+image-to-OCR experiments does.
+
+See the [Combined pipeline README](../combined_3_artifacts/README.md)
 for the combined pipeline, whose generation boundary and nonlinear intervening
 operations differ from the independent synthetic experiment.

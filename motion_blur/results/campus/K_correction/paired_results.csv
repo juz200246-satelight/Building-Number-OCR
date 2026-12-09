@@ -1,0 +1,855 @@
+sample_id,comparison,ground_truth,reference_prediction,comparison_prediction,pair_complete,reference_status,comparison_status,repaired,damaged,empty_to_correct,empty_to_wrong,correct_to_empty,split,method,control
+pair_216056546fba49ec,Reference D vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_2193b57db29345aa,Reference D vs Blur,3000,3000,3000,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_4208a058e67097e9,Reference D vs Blur,151,,151,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_4337cb45fa5d1ff3,Reference D vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_4456b33fff97e87b,Reference D vs Blur,4067,,4067,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_4d272d0b817e4a3a,Reference D vs Blur,3967,,3967,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_4e11f9a5c72ace57,Reference D vs Blur,544,544,544,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_5307394d945a25c0,Reference D vs Blur,180,0,180,True,ok,ok,True,False,False,False,False,development,Reference D,Blur D
+pair_72d578bf8635cb4f,Reference D vs Blur,9219,9219,9219,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_7ed4f4f8036ee331,Reference D vs Blur,9217,,9217,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_7f079812cae8a0ff,Reference D vs Blur,2990,,2990,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_a3c74f4cbed0de1f,Reference D vs Blur,137,,137,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_a45c2b37f0b26ceb,Reference D vs Blur,9736,6,19736,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_a6ccb4b441b3429f,Reference D vs Blur,9342,,9342,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_aa242b97d435e80c,Reference D vs Blur,153,,153,True,ok,ok,True,False,True,False,False,development,Reference D,Blur D
+pair_b0ab4aabf35d79dd,Reference D vs Blur,9605,2505,9605,True,ok,ok,True,False,False,False,False,development,Reference D,Blur D
+pair_b77d8c773a5a98de,Reference D vs Blur,9475,22,9475,True,ok,ok,True,False,False,False,False,development,Reference D,Blur D
+pair_bb29240e519943d9,Reference D vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,Reference D,Blur D
+pair_bd6b30d67a8c84ed,Reference D vs Blur,9300,,9,True,ok,ok,False,False,False,True,False,development,Reference D,Blur D
+pair_fc7f30cbcc939ced,Reference D vs Blur,4130,,43030,True,ok,ok,False,False,False,True,False,development,Reference D,Blur D
+pair_216056546fba49ec,Blur D vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_2193b57db29345aa,Blur D vs Blur,3000,3000,3000,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_4208a058e67097e9,Blur D vs Blur,151,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_4337cb45fa5d1ff3,Blur D vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_4456b33fff97e87b,Blur D vs Blur,4067,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_4d272d0b817e4a3a,Blur D vs Blur,3967,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_4e11f9a5c72ace57,Blur D vs Blur,544,544,544,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_5307394d945a25c0,Blur D vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_72d578bf8635cb4f,Blur D vs Blur,9219,9219,9219,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_7ed4f4f8036ee331,Blur D vs Blur,9217,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_7f079812cae8a0ff,Blur D vs Blur,2990,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_a3c74f4cbed0de1f,Blur D vs Blur,137,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_a45c2b37f0b26ceb,Blur D vs Blur,9736,6,6,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_a6ccb4b441b3429f,Blur D vs Blur,9342,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_aa242b97d435e80c,Blur D vs Blur,153,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_b0ab4aabf35d79dd,Blur D vs Blur,9605,2505,2505,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_b77d8c773a5a98de,Blur D vs Blur,9475,22,22,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_bb29240e519943d9,Blur D vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_bd6b30d67a8c84ed,Blur D vs Blur,9300,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_fc7f30cbcc939ced,Blur D vs Blur,4130,,,True,ok,ok,False,False,False,False,False,development,Blur D,Blur D
+pair_216056546fba49ec,DeepDeblur D vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_2193b57db29345aa,DeepDeblur D vs Blur,3000,3000,30005,True,ok,ok,False,True,False,False,False,development,DeepDeblur D,Blur D
+pair_4208a058e67097e9,DeepDeblur D vs Blur,151,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_4337cb45fa5d1ff3,DeepDeblur D vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_4456b33fff97e87b,DeepDeblur D vs Blur,4067,,47,True,ok,ok,False,False,False,True,False,development,DeepDeblur D,Blur D
+pair_4d272d0b817e4a3a,DeepDeblur D vs Blur,3967,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_4e11f9a5c72ace57,DeepDeblur D vs Blur,544,544,44,True,ok,ok,False,True,False,False,False,development,DeepDeblur D,Blur D
+pair_5307394d945a25c0,DeepDeblur D vs Blur,180,0,10,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_72d578bf8635cb4f,DeepDeblur D vs Blur,9219,9219,9719,True,ok,ok,False,True,False,False,False,development,DeepDeblur D,Blur D
+pair_7ed4f4f8036ee331,DeepDeblur D vs Blur,9217,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_7f079812cae8a0ff,DeepDeblur D vs Blur,2990,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_a3c74f4cbed0de1f,DeepDeblur D vs Blur,137,,7,True,ok,ok,False,False,False,True,False,development,DeepDeblur D,Blur D
+pair_a45c2b37f0b26ceb,DeepDeblur D vs Blur,9736,6,975,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_a6ccb4b441b3429f,DeepDeblur D vs Blur,9342,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_aa242b97d435e80c,DeepDeblur D vs Blur,153,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_b0ab4aabf35d79dd,DeepDeblur D vs Blur,9605,2505,2505,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_b77d8c773a5a98de,DeepDeblur D vs Blur,9475,22,2,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_bb29240e519943d9,DeepDeblur D vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_bd6b30d67a8c84ed,DeepDeblur D vs Blur,9300,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_fc7f30cbcc939ced,DeepDeblur D vs Blur,4130,,,True,ok,ok,False,False,False,False,False,development,DeepDeblur D,Blur D
+pair_216056546fba49ec,Wiener: original K=0.1 vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_2193b57db29345aa,Wiener: original K=0.1 vs Blur,3000,3000,000,True,ok,ok,False,True,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_4208a058e67097e9,Wiener: original K=0.1 vs Blur,151,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_4337cb45fa5d1ff3,Wiener: original K=0.1 vs Blur,3969,3969,3968,True,ok,ok,False,True,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_4456b33fff97e87b,Wiener: original K=0.1 vs Blur,4067,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_4d272d0b817e4a3a,Wiener: original K=0.1 vs Blur,3967,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_4e11f9a5c72ace57,Wiener: original K=0.1 vs Blur,544,544,44,True,ok,ok,False,True,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_5307394d945a25c0,Wiener: original K=0.1 vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_72d578bf8635cb4f,Wiener: original K=0.1 vs Blur,9219,9219,,True,ok,ok,False,True,False,False,True,development,Wiener: original K=0.1,Blur D
+pair_7ed4f4f8036ee331,Wiener: original K=0.1 vs Blur,9217,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_7f079812cae8a0ff,Wiener: original K=0.1 vs Blur,2990,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_a3c74f4cbed0de1f,Wiener: original K=0.1 vs Blur,137,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_a45c2b37f0b26ceb,Wiener: original K=0.1 vs Blur,9736,6,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_a6ccb4b441b3429f,Wiener: original K=0.1 vs Blur,9342,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_aa242b97d435e80c,Wiener: original K=0.1 vs Blur,153,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_b0ab4aabf35d79dd,Wiener: original K=0.1 vs Blur,9605,2505,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_b77d8c773a5a98de,Wiener: original K=0.1 vs Blur,9475,22,3,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_bb29240e519943d9,Wiener: original K=0.1 vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_bd6b30d67a8c84ed,Wiener: original K=0.1 vs Blur,9300,,9300,True,ok,ok,True,False,True,False,False,development,Wiener: original K=0.1,Blur D
+pair_fc7f30cbcc939ced,Wiener: original K=0.1 vs Blur,4130,,,True,ok,ok,False,False,False,False,False,development,Wiener: original K=0.1,Blur D
+pair_216056546fba49ec,Wiener: corrected K vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_2193b57db29345aa,Wiener: corrected K vs Blur,3000,3000,000,True,ok,ok,False,True,False,False,False,development,Wiener: corrected K,Blur D
+pair_4208a058e67097e9,Wiener: corrected K vs Blur,151,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_4337cb45fa5d1ff3,Wiener: corrected K vs Blur,3969,3969,3968,True,ok,ok,False,True,False,False,False,development,Wiener: corrected K,Blur D
+pair_4456b33fff97e87b,Wiener: corrected K vs Blur,4067,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_4d272d0b817e4a3a,Wiener: corrected K vs Blur,3967,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_4e11f9a5c72ace57,Wiener: corrected K vs Blur,544,544,44,True,ok,ok,False,True,False,False,False,development,Wiener: corrected K,Blur D
+pair_5307394d945a25c0,Wiener: corrected K vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_72d578bf8635cb4f,Wiener: corrected K vs Blur,9219,9219,,True,ok,ok,False,True,False,False,True,development,Wiener: corrected K,Blur D
+pair_7ed4f4f8036ee331,Wiener: corrected K vs Blur,9217,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_7f079812cae8a0ff,Wiener: corrected K vs Blur,2990,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_a3c74f4cbed0de1f,Wiener: corrected K vs Blur,137,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_a45c2b37f0b26ceb,Wiener: corrected K vs Blur,9736,6,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_a6ccb4b441b3429f,Wiener: corrected K vs Blur,9342,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_aa242b97d435e80c,Wiener: corrected K vs Blur,153,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_b0ab4aabf35d79dd,Wiener: corrected K vs Blur,9605,2505,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_b77d8c773a5a98de,Wiener: corrected K vs Blur,9475,22,3,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_bb29240e519943d9,Wiener: corrected K vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_bd6b30d67a8c84ed,Wiener: corrected K vs Blur,9300,,9300,True,ok,ok,True,False,True,False,False,development,Wiener: corrected K,Blur D
+pair_fc7f30cbcc939ced,Wiener: corrected K vs Blur,4130,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Blur D
+pair_216056546fba49ec,Corrected K + reliability fallback vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_2193b57db29345aa,Corrected K + reliability fallback vs Blur,3000,3000,3000,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_4208a058e67097e9,Corrected K + reliability fallback vs Blur,151,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_4337cb45fa5d1ff3,Corrected K + reliability fallback vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_4456b33fff97e87b,Corrected K + reliability fallback vs Blur,4067,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_4d272d0b817e4a3a,Corrected K + reliability fallback vs Blur,3967,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_4e11f9a5c72ace57,Corrected K + reliability fallback vs Blur,544,544,544,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_5307394d945a25c0,Corrected K + reliability fallback vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_72d578bf8635cb4f,Corrected K + reliability fallback vs Blur,9219,9219,9219,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_7ed4f4f8036ee331,Corrected K + reliability fallback vs Blur,9217,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_7f079812cae8a0ff,Corrected K + reliability fallback vs Blur,2990,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_a3c74f4cbed0de1f,Corrected K + reliability fallback vs Blur,137,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_a45c2b37f0b26ceb,Corrected K + reliability fallback vs Blur,9736,6,6,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_a6ccb4b441b3429f,Corrected K + reliability fallback vs Blur,9342,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_aa242b97d435e80c,Corrected K + reliability fallback vs Blur,153,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_b0ab4aabf35d79dd,Corrected K + reliability fallback vs Blur,9605,2505,2505,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_b77d8c773a5a98de,Corrected K + reliability fallback vs Blur,9475,22,22,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_bb29240e519943d9,Corrected K + reliability fallback vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_bd6b30d67a8c84ed,Corrected K + reliability fallback vs Blur,9300,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_fc7f30cbcc939ced,Corrected K + reliability fallback vs Blur,4130,,,True,ok,ok,False,False,False,False,False,development,Corrected K + reliability fallback,Blur D
+pair_216056546fba49ec,Corrected K vs old K,3183,3183,3183,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_2193b57db29345aa,Corrected K vs old K,3000,000,000,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_4208a058e67097e9,Corrected K vs old K,151,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_4337cb45fa5d1ff3,Corrected K vs old K,3969,3968,3968,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_4456b33fff97e87b,Corrected K vs old K,4067,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_4d272d0b817e4a3a,Corrected K vs old K,3967,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_4e11f9a5c72ace57,Corrected K vs old K,544,44,44,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_5307394d945a25c0,Corrected K vs old K,180,0,0,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_72d578bf8635cb4f,Corrected K vs old K,9219,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_7ed4f4f8036ee331,Corrected K vs old K,9217,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_7f079812cae8a0ff,Corrected K vs old K,2990,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_a3c74f4cbed0de1f,Corrected K vs old K,137,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_a45c2b37f0b26ceb,Corrected K vs old K,9736,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_a6ccb4b441b3429f,Corrected K vs old K,9342,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_aa242b97d435e80c,Corrected K vs old K,153,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_b0ab4aabf35d79dd,Corrected K vs old K,9605,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_b77d8c773a5a98de,Corrected K vs old K,9475,3,3,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_bb29240e519943d9,Corrected K vs old K,9525,9525,9525,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_bd6b30d67a8c84ed,Corrected K vs old K,9300,9300,9300,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_fc7f30cbcc939ced,Corrected K vs old K,4130,,,True,ok,ok,False,False,False,False,False,development,Wiener: corrected K,Wiener: original K=0.1
+pair_0814cd530e1e86dc,Reference D vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_1515c48b0743bc1d,Reference D vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_19924889040a1b47,Reference D vs Blur,3927,3327,3927,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_204cfb21eb3d8b32,Reference D vs Blur,2120,,2120,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_29d6559b0979e781,Reference D vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_2f537c7f515b3929,Reference D vs Blur,4180,2,4180,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_2fd92cd841cc11df,Reference D vs Blur,9201,,9201,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_3da0fc155238f352,Reference D vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_3e6769418af6d89e,Reference D vs Blur,9245,9245,,True,ok,ok,False,True,False,False,True,adaptation_holdout,Reference D,Blur D
+pair_41bc354515591837,Reference D vs Blur,3234,,3234,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_46b026797756dbc8,Reference D vs Blur,3135,35,3135,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_4fe521d51a856f1b,Reference D vs Blur,9625,,625,True,ok,ok,False,False,False,True,False,adaptation_holdout,Reference D,Blur D
+pair_537b750f7d0b6a3c,Reference D vs Blur,3857,3357,385,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_541049ca8169653b,Reference D vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_5ef735571897fce1,Reference D vs Blur,9340,9540,74,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_60774094ef418867,Reference D vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_62325bfe4c41597d,Reference D vs Blur,4220,,9120,True,ok,ok,False,False,False,True,False,adaptation_holdout,Reference D,Blur D
+pair_6729fb3e75154f9b,Reference D vs Blur,9540,9640,9540,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_6e81bd9bccbfeea5,Reference D vs Blur,4155,,4155,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_70ac733a42dd52f2,Reference D vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_73cda0234047811e,Reference D vs Blur,3855,3455,3855,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_7a46b141352dfb48,Reference D vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_7fbec10ef9e511d8,Reference D vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_816293484f4cd87f,Reference D vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_82a9528a3818f725,Reference D vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_83d405d720dfbcfe,Reference D vs Blur,9495,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_8ebb71e461d13add,Reference D vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_904507687dad21ca,Reference D vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_aaa56ff001a29bfb,Reference D vs Blur,9221,9771,9221,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_b4f3de357dcb0fbf,Reference D vs Blur,152,,152,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_bc26de4b45b9f2e1,Reference D vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,adaptation_holdout,Reference D,Blur D
+pair_caa1b1eb91c97cbf,Reference D vs Blur,4197,437,4197,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_ccc08e93c6e1744b,Reference D vs Blur,9257,57,9257,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_d7e36ee0e71c9734,Reference D vs Blur,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_d910e165b872e634,Reference D vs Blur,4225,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_df17bd91ad34cb75,Reference D vs Blur,409,,409,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_e137597c3e0807f6,Reference D vs Blur,3867,,3867,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_f1b92d5429c3635a,Reference D vs Blur,2122,222,2122,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_f4062a9c2c2847d1,Reference D vs Blur,9330,3330,9330,True,ok,ok,True,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_f648824b389a8aad,Reference D vs Blur,965,,965,True,ok,ok,True,False,True,False,False,adaptation_holdout,Reference D,Blur D
+pair_fbf2fef6b69002a1,Reference D vs Blur,4250,58,4,True,ok,ok,False,False,False,False,False,adaptation_holdout,Reference D,Blur D
+pair_0814cd530e1e86dc,Blur D vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_1515c48b0743bc1d,Blur D vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_19924889040a1b47,Blur D vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_204cfb21eb3d8b32,Blur D vs Blur,2120,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_29d6559b0979e781,Blur D vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_2f537c7f515b3929,Blur D vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_2fd92cd841cc11df,Blur D vs Blur,9201,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_3da0fc155238f352,Blur D vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_3e6769418af6d89e,Blur D vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_41bc354515591837,Blur D vs Blur,3234,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_46b026797756dbc8,Blur D vs Blur,3135,35,35,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_4fe521d51a856f1b,Blur D vs Blur,9625,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_537b750f7d0b6a3c,Blur D vs Blur,3857,3357,3357,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_541049ca8169653b,Blur D vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_5ef735571897fce1,Blur D vs Blur,9340,9540,9540,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_60774094ef418867,Blur D vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_62325bfe4c41597d,Blur D vs Blur,4220,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_6729fb3e75154f9b,Blur D vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_6e81bd9bccbfeea5,Blur D vs Blur,4155,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_70ac733a42dd52f2,Blur D vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_73cda0234047811e,Blur D vs Blur,3855,3455,3455,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_7a46b141352dfb48,Blur D vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_7fbec10ef9e511d8,Blur D vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_816293484f4cd87f,Blur D vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_82a9528a3818f725,Blur D vs Blur,4175,475,475,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_83d405d720dfbcfe,Blur D vs Blur,9495,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_8ebb71e461d13add,Blur D vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_904507687dad21ca,Blur D vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_aaa56ff001a29bfb,Blur D vs Blur,9221,9771,9771,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_b4f3de357dcb0fbf,Blur D vs Blur,152,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_bc26de4b45b9f2e1,Blur D vs Blur,4270,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_caa1b1eb91c97cbf,Blur D vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_ccc08e93c6e1744b,Blur D vs Blur,9257,57,57,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_d7e36ee0e71c9734,Blur D vs Blur,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_d910e165b872e634,Blur D vs Blur,4225,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_df17bd91ad34cb75,Blur D vs Blur,409,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_e137597c3e0807f6,Blur D vs Blur,3867,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_f1b92d5429c3635a,Blur D vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_f4062a9c2c2847d1,Blur D vs Blur,9330,3330,3330,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_f648824b389a8aad,Blur D vs Blur,965,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_fbf2fef6b69002a1,Blur D vs Blur,4250,58,58,True,ok,ok,False,False,False,False,False,adaptation_holdout,Blur D,Blur D
+pair_0814cd530e1e86dc,DeepDeblur D vs Blur,9444,9444,5,True,ok,ok,False,True,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_1515c48b0743bc1d,DeepDeblur D vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_19924889040a1b47,DeepDeblur D vs Blur,3927,3327,7,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_204cfb21eb3d8b32,DeepDeblur D vs Blur,2120,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_29d6559b0979e781,DeepDeblur D vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_2f537c7f515b3929,DeepDeblur D vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_2fd92cd841cc11df,DeepDeblur D vs Blur,9201,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_3da0fc155238f352,DeepDeblur D vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_3e6769418af6d89e,DeepDeblur D vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_41bc354515591837,DeepDeblur D vs Blur,3234,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_46b026797756dbc8,DeepDeblur D vs Blur,3135,35,235,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_4fe521d51a856f1b,DeepDeblur D vs Blur,9625,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_537b750f7d0b6a3c,DeepDeblur D vs Blur,3857,3357,305,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_541049ca8169653b,DeepDeblur D vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_5ef735571897fce1,DeepDeblur D vs Blur,9340,9540,9540,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_60774094ef418867,DeepDeblur D vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_62325bfe4c41597d,DeepDeblur D vs Blur,4220,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_6729fb3e75154f9b,DeepDeblur D vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_6e81bd9bccbfeea5,DeepDeblur D vs Blur,4155,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_70ac733a42dd52f2,DeepDeblur D vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_73cda0234047811e,DeepDeblur D vs Blur,3855,3455,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_7a46b141352dfb48,DeepDeblur D vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_7fbec10ef9e511d8,DeepDeblur D vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_816293484f4cd87f,DeepDeblur D vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_82a9528a3818f725,DeepDeblur D vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_83d405d720dfbcfe,DeepDeblur D vs Blur,9495,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_8ebb71e461d13add,DeepDeblur D vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_904507687dad21ca,DeepDeblur D vs Blur,4150,4150,4130,True,ok,ok,False,True,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_aaa56ff001a29bfb,DeepDeblur D vs Blur,9221,9771,9271,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_b4f3de357dcb0fbf,DeepDeblur D vs Blur,152,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_bc26de4b45b9f2e1,DeepDeblur D vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_caa1b1eb91c97cbf,DeepDeblur D vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_ccc08e93c6e1744b,DeepDeblur D vs Blur,9257,57,57,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_d7e36ee0e71c9734,DeepDeblur D vs Blur,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_d910e165b872e634,DeepDeblur D vs Blur,4225,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_df17bd91ad34cb75,DeepDeblur D vs Blur,409,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_e137597c3e0807f6,DeepDeblur D vs Blur,3867,,36067,True,ok,ok,False,False,False,True,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_f1b92d5429c3635a,DeepDeblur D vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_f4062a9c2c2847d1,DeepDeblur D vs Blur,9330,3330,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_f648824b389a8aad,DeepDeblur D vs Blur,965,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_fbf2fef6b69002a1,DeepDeblur D vs Blur,4250,58,,True,ok,ok,False,False,False,False,False,adaptation_holdout,DeepDeblur D,Blur D
+pair_0814cd530e1e86dc,Wiener: original K=0.1 vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_1515c48b0743bc1d,Wiener: original K=0.1 vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_19924889040a1b47,Wiener: original K=0.1 vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_204cfb21eb3d8b32,Wiener: original K=0.1 vs Blur,2120,,0,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_29d6559b0979e781,Wiener: original K=0.1 vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_2f537c7f515b3929,Wiener: original K=0.1 vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_2fd92cd841cc11df,Wiener: original K=0.1 vs Blur,9201,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_3da0fc155238f352,Wiener: original K=0.1 vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_3e6769418af6d89e,Wiener: original K=0.1 vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_41bc354515591837,Wiener: original K=0.1 vs Blur,3234,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_46b026797756dbc8,Wiener: original K=0.1 vs Blur,3135,35,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_4fe521d51a856f1b,Wiener: original K=0.1 vs Blur,9625,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_537b750f7d0b6a3c,Wiener: original K=0.1 vs Blur,3857,3357,35,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_541049ca8169653b,Wiener: original K=0.1 vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_5ef735571897fce1,Wiener: original K=0.1 vs Blur,9340,9540,9340,True,ok,ok,True,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_60774094ef418867,Wiener: original K=0.1 vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_62325bfe4c41597d,Wiener: original K=0.1 vs Blur,4220,,4,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_6729fb3e75154f9b,Wiener: original K=0.1 vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_6e81bd9bccbfeea5,Wiener: original K=0.1 vs Blur,4155,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_70ac733a42dd52f2,Wiener: original K=0.1 vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_73cda0234047811e,Wiener: original K=0.1 vs Blur,3855,3455,3655,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_7a46b141352dfb48,Wiener: original K=0.1 vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_7fbec10ef9e511d8,Wiener: original K=0.1 vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_816293484f4cd87f,Wiener: original K=0.1 vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_82a9528a3818f725,Wiener: original K=0.1 vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_83d405d720dfbcfe,Wiener: original K=0.1 vs Blur,9495,,45,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_8ebb71e461d13add,Wiener: original K=0.1 vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_904507687dad21ca,Wiener: original K=0.1 vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_aaa56ff001a29bfb,Wiener: original K=0.1 vs Blur,9221,9771,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_b4f3de357dcb0fbf,Wiener: original K=0.1 vs Blur,152,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_bc26de4b45b9f2e1,Wiener: original K=0.1 vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_caa1b1eb91c97cbf,Wiener: original K=0.1 vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_ccc08e93c6e1744b,Wiener: original K=0.1 vs Blur,9257,57,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_d7e36ee0e71c9734,Wiener: original K=0.1 vs Blur,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_d910e165b872e634,Wiener: original K=0.1 vs Blur,4225,,414,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_df17bd91ad34cb75,Wiener: original K=0.1 vs Blur,409,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_e137597c3e0807f6,Wiener: original K=0.1 vs Blur,3867,,4667,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_f1b92d5429c3635a,Wiener: original K=0.1 vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_f4062a9c2c2847d1,Wiener: original K=0.1 vs Blur,9330,3330,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_f648824b389a8aad,Wiener: original K=0.1 vs Blur,965,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_fbf2fef6b69002a1,Wiener: original K=0.1 vs Blur,4250,58,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: original K=0.1,Blur D
+pair_0814cd530e1e86dc,Wiener: corrected K vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_1515c48b0743bc1d,Wiener: corrected K vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_19924889040a1b47,Wiener: corrected K vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_204cfb21eb3d8b32,Wiener: corrected K vs Blur,2120,,0,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_29d6559b0979e781,Wiener: corrected K vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_2f537c7f515b3929,Wiener: corrected K vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_2fd92cd841cc11df,Wiener: corrected K vs Blur,9201,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_3da0fc155238f352,Wiener: corrected K vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_3e6769418af6d89e,Wiener: corrected K vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_41bc354515591837,Wiener: corrected K vs Blur,3234,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_46b026797756dbc8,Wiener: corrected K vs Blur,3135,35,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_4fe521d51a856f1b,Wiener: corrected K vs Blur,9625,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_537b750f7d0b6a3c,Wiener: corrected K vs Blur,3857,3357,35,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_541049ca8169653b,Wiener: corrected K vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_5ef735571897fce1,Wiener: corrected K vs Blur,9340,9540,9340,True,ok,ok,True,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_60774094ef418867,Wiener: corrected K vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_62325bfe4c41597d,Wiener: corrected K vs Blur,4220,,4,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_6729fb3e75154f9b,Wiener: corrected K vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_6e81bd9bccbfeea5,Wiener: corrected K vs Blur,4155,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_70ac733a42dd52f2,Wiener: corrected K vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_73cda0234047811e,Wiener: corrected K vs Blur,3855,3455,3655,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_7a46b141352dfb48,Wiener: corrected K vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_7fbec10ef9e511d8,Wiener: corrected K vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_816293484f4cd87f,Wiener: corrected K vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_82a9528a3818f725,Wiener: corrected K vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_83d405d720dfbcfe,Wiener: corrected K vs Blur,9495,,45,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_8ebb71e461d13add,Wiener: corrected K vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_904507687dad21ca,Wiener: corrected K vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_aaa56ff001a29bfb,Wiener: corrected K vs Blur,9221,9771,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_b4f3de357dcb0fbf,Wiener: corrected K vs Blur,152,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_bc26de4b45b9f2e1,Wiener: corrected K vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_caa1b1eb91c97cbf,Wiener: corrected K vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_ccc08e93c6e1744b,Wiener: corrected K vs Blur,9257,57,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_d7e36ee0e71c9734,Wiener: corrected K vs Blur,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_d910e165b872e634,Wiener: corrected K vs Blur,4225,,414,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_df17bd91ad34cb75,Wiener: corrected K vs Blur,409,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_e137597c3e0807f6,Wiener: corrected K vs Blur,3867,,4667,True,ok,ok,False,False,False,True,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_f1b92d5429c3635a,Wiener: corrected K vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_f4062a9c2c2847d1,Wiener: corrected K vs Blur,9330,3330,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_f648824b389a8aad,Wiener: corrected K vs Blur,965,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_fbf2fef6b69002a1,Wiener: corrected K vs Blur,4250,58,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Blur D
+pair_0814cd530e1e86dc,Corrected K + reliability fallback vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_1515c48b0743bc1d,Corrected K + reliability fallback vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_19924889040a1b47,Corrected K + reliability fallback vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_204cfb21eb3d8b32,Corrected K + reliability fallback vs Blur,2120,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_29d6559b0979e781,Corrected K + reliability fallback vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_2f537c7f515b3929,Corrected K + reliability fallback vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_2fd92cd841cc11df,Corrected K + reliability fallback vs Blur,9201,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_3da0fc155238f352,Corrected K + reliability fallback vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_3e6769418af6d89e,Corrected K + reliability fallback vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_41bc354515591837,Corrected K + reliability fallback vs Blur,3234,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_46b026797756dbc8,Corrected K + reliability fallback vs Blur,3135,35,35,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_4fe521d51a856f1b,Corrected K + reliability fallback vs Blur,9625,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_537b750f7d0b6a3c,Corrected K + reliability fallback vs Blur,3857,3357,3357,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_541049ca8169653b,Corrected K + reliability fallback vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_5ef735571897fce1,Corrected K + reliability fallback vs Blur,9340,9540,9540,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_60774094ef418867,Corrected K + reliability fallback vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_62325bfe4c41597d,Corrected K + reliability fallback vs Blur,4220,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_6729fb3e75154f9b,Corrected K + reliability fallback vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_6e81bd9bccbfeea5,Corrected K + reliability fallback vs Blur,4155,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_70ac733a42dd52f2,Corrected K + reliability fallback vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_73cda0234047811e,Corrected K + reliability fallback vs Blur,3855,3455,3455,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_7a46b141352dfb48,Corrected K + reliability fallback vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_7fbec10ef9e511d8,Corrected K + reliability fallback vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_816293484f4cd87f,Corrected K + reliability fallback vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_82a9528a3818f725,Corrected K + reliability fallback vs Blur,4175,475,475,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_83d405d720dfbcfe,Corrected K + reliability fallback vs Blur,9495,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_8ebb71e461d13add,Corrected K + reliability fallback vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_904507687dad21ca,Corrected K + reliability fallback vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_aaa56ff001a29bfb,Corrected K + reliability fallback vs Blur,9221,9771,9771,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_b4f3de357dcb0fbf,Corrected K + reliability fallback vs Blur,152,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_bc26de4b45b9f2e1,Corrected K + reliability fallback vs Blur,4270,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_caa1b1eb91c97cbf,Corrected K + reliability fallback vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_ccc08e93c6e1744b,Corrected K + reliability fallback vs Blur,9257,57,57,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_d7e36ee0e71c9734,Corrected K + reliability fallback vs Blur,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_d910e165b872e634,Corrected K + reliability fallback vs Blur,4225,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_df17bd91ad34cb75,Corrected K + reliability fallback vs Blur,409,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_e137597c3e0807f6,Corrected K + reliability fallback vs Blur,3867,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_f1b92d5429c3635a,Corrected K + reliability fallback vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_f4062a9c2c2847d1,Corrected K + reliability fallback vs Blur,9330,3330,3330,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_f648824b389a8aad,Corrected K + reliability fallback vs Blur,965,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_fbf2fef6b69002a1,Corrected K + reliability fallback vs Blur,4250,58,58,True,ok,ok,False,False,False,False,False,adaptation_holdout,Corrected K + reliability fallback,Blur D
+pair_0814cd530e1e86dc,Corrected K vs old K,9444,9444,9444,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_1515c48b0743bc1d,Corrected K vs old K,149,149,149,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_19924889040a1b47,Corrected K vs old K,3927,3327,3327,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_204cfb21eb3d8b32,Corrected K vs old K,2120,0,0,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_29d6559b0979e781,Corrected K vs old K,9165,9165,9165,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_2f537c7f515b3929,Corrected K vs old K,4180,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_2fd92cd841cc11df,Corrected K vs old K,9201,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_3da0fc155238f352,Corrected K vs old K,9259,9259,9259,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_3e6769418af6d89e,Corrected K vs old K,9245,9245,9245,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_41bc354515591837,Corrected K vs old K,3234,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_46b026797756dbc8,Corrected K vs old K,3135,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_4fe521d51a856f1b,Corrected K vs old K,9625,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_537b750f7d0b6a3c,Corrected K vs old K,3857,35,35,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_541049ca8169653b,Corrected K vs old K,9352,9352,9352,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_5ef735571897fce1,Corrected K vs old K,9340,9340,9340,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_60774094ef418867,Corrected K vs old K,374,374,374,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_62325bfe4c41597d,Corrected K vs old K,4220,4,4,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_6729fb3e75154f9b,Corrected K vs old K,9540,9640,9640,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_6e81bd9bccbfeea5,Corrected K vs old K,4155,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_70ac733a42dd52f2,Corrected K vs old K,3224,3224,3224,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_73cda0234047811e,Corrected K vs old K,3855,3655,3655,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_7a46b141352dfb48,Corrected K vs old K,9249,9249,9249,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_7fbec10ef9e511d8,Corrected K vs old K,4059,4059,4059,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_816293484f4cd87f,Corrected K vs old K,9435,9435,9435,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_82a9528a3818f725,Corrected K vs old K,4175,4175,4175,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_83d405d720dfbcfe,Corrected K vs old K,9495,45,45,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_8ebb71e461d13add,Corrected K vs old K,3010,3010,3010,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_904507687dad21ca,Corrected K vs old K,4150,4150,4150,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_aaa56ff001a29bfb,Corrected K vs old K,9221,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_b4f3de357dcb0fbf,Corrected K vs old K,152,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_bc26de4b45b9f2e1,Corrected K vs old K,4270,2,2,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_caa1b1eb91c97cbf,Corrected K vs old K,4197,437,437,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_ccc08e93c6e1744b,Corrected K vs old K,9257,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_d7e36ee0e71c9734,Corrected K vs old K,9479,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_d910e165b872e634,Corrected K vs old K,4225,414,414,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_df17bd91ad34cb75,Corrected K vs old K,409,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_e137597c3e0807f6,Corrected K vs old K,3867,4667,4667,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_f1b92d5429c3635a,Corrected K vs old K,2122,222,222,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_f4062a9c2c2847d1,Corrected K vs old K,9330,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_f648824b389a8aad,Corrected K vs old K,965,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_fbf2fef6b69002a1,Corrected K vs old K,4250,,,True,ok,ok,False,False,False,False,False,adaptation_holdout,Wiener: corrected K,Wiener: original K=0.1
+pair_0814cd530e1e86dc,Reference D vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_1515c48b0743bc1d,Reference D vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_19924889040a1b47,Reference D vs Blur,3927,3327,3927,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_204cfb21eb3d8b32,Reference D vs Blur,2120,,2120,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_216056546fba49ec,Reference D vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_2193b57db29345aa,Reference D vs Blur,3000,3000,3000,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_29d6559b0979e781,Reference D vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_2f537c7f515b3929,Reference D vs Blur,4180,2,4180,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_2fd92cd841cc11df,Reference D vs Blur,9201,,9201,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_3da0fc155238f352,Reference D vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_3e6769418af6d89e,Reference D vs Blur,9245,9245,,True,ok,ok,False,True,False,False,True,all_61,Reference D,Blur D
+pair_41bc354515591837,Reference D vs Blur,3234,,3234,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_4208a058e67097e9,Reference D vs Blur,151,,151,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_4337cb45fa5d1ff3,Reference D vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_4456b33fff97e87b,Reference D vs Blur,4067,,4067,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_46b026797756dbc8,Reference D vs Blur,3135,35,3135,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_4d272d0b817e4a3a,Reference D vs Blur,3967,,3967,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_4e11f9a5c72ace57,Reference D vs Blur,544,544,544,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_4fe521d51a856f1b,Reference D vs Blur,9625,,625,True,ok,ok,False,False,False,True,False,all_61,Reference D,Blur D
+pair_5307394d945a25c0,Reference D vs Blur,180,0,180,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_537b750f7d0b6a3c,Reference D vs Blur,3857,3357,385,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_541049ca8169653b,Reference D vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_5ef735571897fce1,Reference D vs Blur,9340,9540,74,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_60774094ef418867,Reference D vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_62325bfe4c41597d,Reference D vs Blur,4220,,9120,True,ok,ok,False,False,False,True,False,all_61,Reference D,Blur D
+pair_6729fb3e75154f9b,Reference D vs Blur,9540,9640,9540,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_6e81bd9bccbfeea5,Reference D vs Blur,4155,,4155,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_70ac733a42dd52f2,Reference D vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_72d578bf8635cb4f,Reference D vs Blur,9219,9219,9219,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_73cda0234047811e,Reference D vs Blur,3855,3455,3855,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_7a46b141352dfb48,Reference D vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_7ed4f4f8036ee331,Reference D vs Blur,9217,,9217,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_7f079812cae8a0ff,Reference D vs Blur,2990,,2990,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_7fbec10ef9e511d8,Reference D vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_816293484f4cd87f,Reference D vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_82a9528a3818f725,Reference D vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_83d405d720dfbcfe,Reference D vs Blur,9495,,,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_8ebb71e461d13add,Reference D vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_904507687dad21ca,Reference D vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_a3c74f4cbed0de1f,Reference D vs Blur,137,,137,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_a45c2b37f0b26ceb,Reference D vs Blur,9736,6,19736,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_a6ccb4b441b3429f,Reference D vs Blur,9342,,9342,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_aa242b97d435e80c,Reference D vs Blur,153,,153,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_aaa56ff001a29bfb,Reference D vs Blur,9221,9771,9221,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_b0ab4aabf35d79dd,Reference D vs Blur,9605,2505,9605,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_b4f3de357dcb0fbf,Reference D vs Blur,152,,152,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_b77d8c773a5a98de,Reference D vs Blur,9475,22,9475,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_bb29240e519943d9,Reference D vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_bc26de4b45b9f2e1,Reference D vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,all_61,Reference D,Blur D
+pair_bd6b30d67a8c84ed,Reference D vs Blur,9300,,9,True,ok,ok,False,False,False,True,False,all_61,Reference D,Blur D
+pair_caa1b1eb91c97cbf,Reference D vs Blur,4197,437,4197,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_ccc08e93c6e1744b,Reference D vs Blur,9257,57,9257,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_d7e36ee0e71c9734,Reference D vs Blur,9479,,,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_d910e165b872e634,Reference D vs Blur,4225,,,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_df17bd91ad34cb75,Reference D vs Blur,409,,409,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_e137597c3e0807f6,Reference D vs Blur,3867,,3867,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_f1b92d5429c3635a,Reference D vs Blur,2122,222,2122,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_f4062a9c2c2847d1,Reference D vs Blur,9330,3330,9330,True,ok,ok,True,False,False,False,False,all_61,Reference D,Blur D
+pair_f648824b389a8aad,Reference D vs Blur,965,,965,True,ok,ok,True,False,True,False,False,all_61,Reference D,Blur D
+pair_fbf2fef6b69002a1,Reference D vs Blur,4250,58,4,True,ok,ok,False,False,False,False,False,all_61,Reference D,Blur D
+pair_fc7f30cbcc939ced,Reference D vs Blur,4130,,43030,True,ok,ok,False,False,False,True,False,all_61,Reference D,Blur D
+pair_0814cd530e1e86dc,Blur D vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_1515c48b0743bc1d,Blur D vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_19924889040a1b47,Blur D vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_204cfb21eb3d8b32,Blur D vs Blur,2120,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_216056546fba49ec,Blur D vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_2193b57db29345aa,Blur D vs Blur,3000,3000,3000,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_29d6559b0979e781,Blur D vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_2f537c7f515b3929,Blur D vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_2fd92cd841cc11df,Blur D vs Blur,9201,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_3da0fc155238f352,Blur D vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_3e6769418af6d89e,Blur D vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_41bc354515591837,Blur D vs Blur,3234,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_4208a058e67097e9,Blur D vs Blur,151,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_4337cb45fa5d1ff3,Blur D vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_4456b33fff97e87b,Blur D vs Blur,4067,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_46b026797756dbc8,Blur D vs Blur,3135,35,35,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_4d272d0b817e4a3a,Blur D vs Blur,3967,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_4e11f9a5c72ace57,Blur D vs Blur,544,544,544,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_4fe521d51a856f1b,Blur D vs Blur,9625,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_5307394d945a25c0,Blur D vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_537b750f7d0b6a3c,Blur D vs Blur,3857,3357,3357,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_541049ca8169653b,Blur D vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_5ef735571897fce1,Blur D vs Blur,9340,9540,9540,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_60774094ef418867,Blur D vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_62325bfe4c41597d,Blur D vs Blur,4220,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_6729fb3e75154f9b,Blur D vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_6e81bd9bccbfeea5,Blur D vs Blur,4155,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_70ac733a42dd52f2,Blur D vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_72d578bf8635cb4f,Blur D vs Blur,9219,9219,9219,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_73cda0234047811e,Blur D vs Blur,3855,3455,3455,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_7a46b141352dfb48,Blur D vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_7ed4f4f8036ee331,Blur D vs Blur,9217,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_7f079812cae8a0ff,Blur D vs Blur,2990,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_7fbec10ef9e511d8,Blur D vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_816293484f4cd87f,Blur D vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_82a9528a3818f725,Blur D vs Blur,4175,475,475,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_83d405d720dfbcfe,Blur D vs Blur,9495,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_8ebb71e461d13add,Blur D vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_904507687dad21ca,Blur D vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_a3c74f4cbed0de1f,Blur D vs Blur,137,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_a45c2b37f0b26ceb,Blur D vs Blur,9736,6,6,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_a6ccb4b441b3429f,Blur D vs Blur,9342,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_aa242b97d435e80c,Blur D vs Blur,153,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_aaa56ff001a29bfb,Blur D vs Blur,9221,9771,9771,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_b0ab4aabf35d79dd,Blur D vs Blur,9605,2505,2505,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_b4f3de357dcb0fbf,Blur D vs Blur,152,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_b77d8c773a5a98de,Blur D vs Blur,9475,22,22,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_bb29240e519943d9,Blur D vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_bc26de4b45b9f2e1,Blur D vs Blur,4270,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_bd6b30d67a8c84ed,Blur D vs Blur,9300,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_caa1b1eb91c97cbf,Blur D vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_ccc08e93c6e1744b,Blur D vs Blur,9257,57,57,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_d7e36ee0e71c9734,Blur D vs Blur,9479,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_d910e165b872e634,Blur D vs Blur,4225,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_df17bd91ad34cb75,Blur D vs Blur,409,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_e137597c3e0807f6,Blur D vs Blur,3867,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_f1b92d5429c3635a,Blur D vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_f4062a9c2c2847d1,Blur D vs Blur,9330,3330,3330,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_f648824b389a8aad,Blur D vs Blur,965,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_fbf2fef6b69002a1,Blur D vs Blur,4250,58,58,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_fc7f30cbcc939ced,Blur D vs Blur,4130,,,True,ok,ok,False,False,False,False,False,all_61,Blur D,Blur D
+pair_0814cd530e1e86dc,DeepDeblur D vs Blur,9444,9444,5,True,ok,ok,False,True,False,False,False,all_61,DeepDeblur D,Blur D
+pair_1515c48b0743bc1d,DeepDeblur D vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_19924889040a1b47,DeepDeblur D vs Blur,3927,3327,7,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_204cfb21eb3d8b32,DeepDeblur D vs Blur,2120,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_216056546fba49ec,DeepDeblur D vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_2193b57db29345aa,DeepDeblur D vs Blur,3000,3000,30005,True,ok,ok,False,True,False,False,False,all_61,DeepDeblur D,Blur D
+pair_29d6559b0979e781,DeepDeblur D vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_2f537c7f515b3929,DeepDeblur D vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_2fd92cd841cc11df,DeepDeblur D vs Blur,9201,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_3da0fc155238f352,DeepDeblur D vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_3e6769418af6d89e,DeepDeblur D vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_41bc354515591837,DeepDeblur D vs Blur,3234,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_4208a058e67097e9,DeepDeblur D vs Blur,151,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_4337cb45fa5d1ff3,DeepDeblur D vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_4456b33fff97e87b,DeepDeblur D vs Blur,4067,,47,True,ok,ok,False,False,False,True,False,all_61,DeepDeblur D,Blur D
+pair_46b026797756dbc8,DeepDeblur D vs Blur,3135,35,235,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_4d272d0b817e4a3a,DeepDeblur D vs Blur,3967,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_4e11f9a5c72ace57,DeepDeblur D vs Blur,544,544,44,True,ok,ok,False,True,False,False,False,all_61,DeepDeblur D,Blur D
+pair_4fe521d51a856f1b,DeepDeblur D vs Blur,9625,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_5307394d945a25c0,DeepDeblur D vs Blur,180,0,10,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_537b750f7d0b6a3c,DeepDeblur D vs Blur,3857,3357,305,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_541049ca8169653b,DeepDeblur D vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_5ef735571897fce1,DeepDeblur D vs Blur,9340,9540,9540,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_60774094ef418867,DeepDeblur D vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_62325bfe4c41597d,DeepDeblur D vs Blur,4220,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_6729fb3e75154f9b,DeepDeblur D vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_6e81bd9bccbfeea5,DeepDeblur D vs Blur,4155,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_70ac733a42dd52f2,DeepDeblur D vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_72d578bf8635cb4f,DeepDeblur D vs Blur,9219,9219,9719,True,ok,ok,False,True,False,False,False,all_61,DeepDeblur D,Blur D
+pair_73cda0234047811e,DeepDeblur D vs Blur,3855,3455,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_7a46b141352dfb48,DeepDeblur D vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_7ed4f4f8036ee331,DeepDeblur D vs Blur,9217,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_7f079812cae8a0ff,DeepDeblur D vs Blur,2990,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_7fbec10ef9e511d8,DeepDeblur D vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_816293484f4cd87f,DeepDeblur D vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_82a9528a3818f725,DeepDeblur D vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_83d405d720dfbcfe,DeepDeblur D vs Blur,9495,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_8ebb71e461d13add,DeepDeblur D vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_904507687dad21ca,DeepDeblur D vs Blur,4150,4150,4130,True,ok,ok,False,True,False,False,False,all_61,DeepDeblur D,Blur D
+pair_a3c74f4cbed0de1f,DeepDeblur D vs Blur,137,,7,True,ok,ok,False,False,False,True,False,all_61,DeepDeblur D,Blur D
+pair_a45c2b37f0b26ceb,DeepDeblur D vs Blur,9736,6,975,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_a6ccb4b441b3429f,DeepDeblur D vs Blur,9342,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_aa242b97d435e80c,DeepDeblur D vs Blur,153,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_aaa56ff001a29bfb,DeepDeblur D vs Blur,9221,9771,9271,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_b0ab4aabf35d79dd,DeepDeblur D vs Blur,9605,2505,2505,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_b4f3de357dcb0fbf,DeepDeblur D vs Blur,152,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_b77d8c773a5a98de,DeepDeblur D vs Blur,9475,22,2,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_bb29240e519943d9,DeepDeblur D vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_bc26de4b45b9f2e1,DeepDeblur D vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,all_61,DeepDeblur D,Blur D
+pair_bd6b30d67a8c84ed,DeepDeblur D vs Blur,9300,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_caa1b1eb91c97cbf,DeepDeblur D vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_ccc08e93c6e1744b,DeepDeblur D vs Blur,9257,57,57,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_d7e36ee0e71c9734,DeepDeblur D vs Blur,9479,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_d910e165b872e634,DeepDeblur D vs Blur,4225,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_df17bd91ad34cb75,DeepDeblur D vs Blur,409,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_e137597c3e0807f6,DeepDeblur D vs Blur,3867,,36067,True,ok,ok,False,False,False,True,False,all_61,DeepDeblur D,Blur D
+pair_f1b92d5429c3635a,DeepDeblur D vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_f4062a9c2c2847d1,DeepDeblur D vs Blur,9330,3330,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_f648824b389a8aad,DeepDeblur D vs Blur,965,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_fbf2fef6b69002a1,DeepDeblur D vs Blur,4250,58,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_fc7f30cbcc939ced,DeepDeblur D vs Blur,4130,,,True,ok,ok,False,False,False,False,False,all_61,DeepDeblur D,Blur D
+pair_0814cd530e1e86dc,Wiener: original K=0.1 vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_1515c48b0743bc1d,Wiener: original K=0.1 vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_19924889040a1b47,Wiener: original K=0.1 vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_204cfb21eb3d8b32,Wiener: original K=0.1 vs Blur,2120,,0,True,ok,ok,False,False,False,True,False,all_61,Wiener: original K=0.1,Blur D
+pair_216056546fba49ec,Wiener: original K=0.1 vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_2193b57db29345aa,Wiener: original K=0.1 vs Blur,3000,3000,000,True,ok,ok,False,True,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_29d6559b0979e781,Wiener: original K=0.1 vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_2f537c7f515b3929,Wiener: original K=0.1 vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_2fd92cd841cc11df,Wiener: original K=0.1 vs Blur,9201,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_3da0fc155238f352,Wiener: original K=0.1 vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_3e6769418af6d89e,Wiener: original K=0.1 vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_41bc354515591837,Wiener: original K=0.1 vs Blur,3234,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_4208a058e67097e9,Wiener: original K=0.1 vs Blur,151,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_4337cb45fa5d1ff3,Wiener: original K=0.1 vs Blur,3969,3969,3968,True,ok,ok,False,True,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_4456b33fff97e87b,Wiener: original K=0.1 vs Blur,4067,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_46b026797756dbc8,Wiener: original K=0.1 vs Blur,3135,35,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_4d272d0b817e4a3a,Wiener: original K=0.1 vs Blur,3967,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_4e11f9a5c72ace57,Wiener: original K=0.1 vs Blur,544,544,44,True,ok,ok,False,True,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_4fe521d51a856f1b,Wiener: original K=0.1 vs Blur,9625,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_5307394d945a25c0,Wiener: original K=0.1 vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_537b750f7d0b6a3c,Wiener: original K=0.1 vs Blur,3857,3357,35,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_541049ca8169653b,Wiener: original K=0.1 vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_5ef735571897fce1,Wiener: original K=0.1 vs Blur,9340,9540,9340,True,ok,ok,True,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_60774094ef418867,Wiener: original K=0.1 vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_62325bfe4c41597d,Wiener: original K=0.1 vs Blur,4220,,4,True,ok,ok,False,False,False,True,False,all_61,Wiener: original K=0.1,Blur D
+pair_6729fb3e75154f9b,Wiener: original K=0.1 vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_6e81bd9bccbfeea5,Wiener: original K=0.1 vs Blur,4155,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_70ac733a42dd52f2,Wiener: original K=0.1 vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_72d578bf8635cb4f,Wiener: original K=0.1 vs Blur,9219,9219,,True,ok,ok,False,True,False,False,True,all_61,Wiener: original K=0.1,Blur D
+pair_73cda0234047811e,Wiener: original K=0.1 vs Blur,3855,3455,3655,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_7a46b141352dfb48,Wiener: original K=0.1 vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_7ed4f4f8036ee331,Wiener: original K=0.1 vs Blur,9217,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_7f079812cae8a0ff,Wiener: original K=0.1 vs Blur,2990,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_7fbec10ef9e511d8,Wiener: original K=0.1 vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_816293484f4cd87f,Wiener: original K=0.1 vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_82a9528a3818f725,Wiener: original K=0.1 vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_83d405d720dfbcfe,Wiener: original K=0.1 vs Blur,9495,,45,True,ok,ok,False,False,False,True,False,all_61,Wiener: original K=0.1,Blur D
+pair_8ebb71e461d13add,Wiener: original K=0.1 vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_904507687dad21ca,Wiener: original K=0.1 vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_a3c74f4cbed0de1f,Wiener: original K=0.1 vs Blur,137,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_a45c2b37f0b26ceb,Wiener: original K=0.1 vs Blur,9736,6,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_a6ccb4b441b3429f,Wiener: original K=0.1 vs Blur,9342,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_aa242b97d435e80c,Wiener: original K=0.1 vs Blur,153,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_aaa56ff001a29bfb,Wiener: original K=0.1 vs Blur,9221,9771,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_b0ab4aabf35d79dd,Wiener: original K=0.1 vs Blur,9605,2505,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_b4f3de357dcb0fbf,Wiener: original K=0.1 vs Blur,152,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_b77d8c773a5a98de,Wiener: original K=0.1 vs Blur,9475,22,3,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_bb29240e519943d9,Wiener: original K=0.1 vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_bc26de4b45b9f2e1,Wiener: original K=0.1 vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,all_61,Wiener: original K=0.1,Blur D
+pair_bd6b30d67a8c84ed,Wiener: original K=0.1 vs Blur,9300,,9300,True,ok,ok,True,False,True,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_caa1b1eb91c97cbf,Wiener: original K=0.1 vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_ccc08e93c6e1744b,Wiener: original K=0.1 vs Blur,9257,57,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_d7e36ee0e71c9734,Wiener: original K=0.1 vs Blur,9479,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_d910e165b872e634,Wiener: original K=0.1 vs Blur,4225,,414,True,ok,ok,False,False,False,True,False,all_61,Wiener: original K=0.1,Blur D
+pair_df17bd91ad34cb75,Wiener: original K=0.1 vs Blur,409,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_e137597c3e0807f6,Wiener: original K=0.1 vs Blur,3867,,4667,True,ok,ok,False,False,False,True,False,all_61,Wiener: original K=0.1,Blur D
+pair_f1b92d5429c3635a,Wiener: original K=0.1 vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_f4062a9c2c2847d1,Wiener: original K=0.1 vs Blur,9330,3330,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_f648824b389a8aad,Wiener: original K=0.1 vs Blur,965,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_fbf2fef6b69002a1,Wiener: original K=0.1 vs Blur,4250,58,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_fc7f30cbcc939ced,Wiener: original K=0.1 vs Blur,4130,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: original K=0.1,Blur D
+pair_0814cd530e1e86dc,Wiener: corrected K vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_1515c48b0743bc1d,Wiener: corrected K vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_19924889040a1b47,Wiener: corrected K vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_204cfb21eb3d8b32,Wiener: corrected K vs Blur,2120,,0,True,ok,ok,False,False,False,True,False,all_61,Wiener: corrected K,Blur D
+pair_216056546fba49ec,Wiener: corrected K vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_2193b57db29345aa,Wiener: corrected K vs Blur,3000,3000,000,True,ok,ok,False,True,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_29d6559b0979e781,Wiener: corrected K vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_2f537c7f515b3929,Wiener: corrected K vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_2fd92cd841cc11df,Wiener: corrected K vs Blur,9201,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_3da0fc155238f352,Wiener: corrected K vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_3e6769418af6d89e,Wiener: corrected K vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_41bc354515591837,Wiener: corrected K vs Blur,3234,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_4208a058e67097e9,Wiener: corrected K vs Blur,151,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_4337cb45fa5d1ff3,Wiener: corrected K vs Blur,3969,3969,3968,True,ok,ok,False,True,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_4456b33fff97e87b,Wiener: corrected K vs Blur,4067,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_46b026797756dbc8,Wiener: corrected K vs Blur,3135,35,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_4d272d0b817e4a3a,Wiener: corrected K vs Blur,3967,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_4e11f9a5c72ace57,Wiener: corrected K vs Blur,544,544,44,True,ok,ok,False,True,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_4fe521d51a856f1b,Wiener: corrected K vs Blur,9625,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_5307394d945a25c0,Wiener: corrected K vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_537b750f7d0b6a3c,Wiener: corrected K vs Blur,3857,3357,35,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_541049ca8169653b,Wiener: corrected K vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_5ef735571897fce1,Wiener: corrected K vs Blur,9340,9540,9340,True,ok,ok,True,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_60774094ef418867,Wiener: corrected K vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_62325bfe4c41597d,Wiener: corrected K vs Blur,4220,,4,True,ok,ok,False,False,False,True,False,all_61,Wiener: corrected K,Blur D
+pair_6729fb3e75154f9b,Wiener: corrected K vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_6e81bd9bccbfeea5,Wiener: corrected K vs Blur,4155,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_70ac733a42dd52f2,Wiener: corrected K vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_72d578bf8635cb4f,Wiener: corrected K vs Blur,9219,9219,,True,ok,ok,False,True,False,False,True,all_61,Wiener: corrected K,Blur D
+pair_73cda0234047811e,Wiener: corrected K vs Blur,3855,3455,3655,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_7a46b141352dfb48,Wiener: corrected K vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_7ed4f4f8036ee331,Wiener: corrected K vs Blur,9217,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_7f079812cae8a0ff,Wiener: corrected K vs Blur,2990,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_7fbec10ef9e511d8,Wiener: corrected K vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_816293484f4cd87f,Wiener: corrected K vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_82a9528a3818f725,Wiener: corrected K vs Blur,4175,475,4175,True,ok,ok,True,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_83d405d720dfbcfe,Wiener: corrected K vs Blur,9495,,45,True,ok,ok,False,False,False,True,False,all_61,Wiener: corrected K,Blur D
+pair_8ebb71e461d13add,Wiener: corrected K vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_904507687dad21ca,Wiener: corrected K vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_a3c74f4cbed0de1f,Wiener: corrected K vs Blur,137,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_a45c2b37f0b26ceb,Wiener: corrected K vs Blur,9736,6,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_a6ccb4b441b3429f,Wiener: corrected K vs Blur,9342,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_aa242b97d435e80c,Wiener: corrected K vs Blur,153,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_aaa56ff001a29bfb,Wiener: corrected K vs Blur,9221,9771,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_b0ab4aabf35d79dd,Wiener: corrected K vs Blur,9605,2505,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_b4f3de357dcb0fbf,Wiener: corrected K vs Blur,152,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_b77d8c773a5a98de,Wiener: corrected K vs Blur,9475,22,3,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_bb29240e519943d9,Wiener: corrected K vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_bc26de4b45b9f2e1,Wiener: corrected K vs Blur,4270,,2,True,ok,ok,False,False,False,True,False,all_61,Wiener: corrected K,Blur D
+pair_bd6b30d67a8c84ed,Wiener: corrected K vs Blur,9300,,9300,True,ok,ok,True,False,True,False,False,all_61,Wiener: corrected K,Blur D
+pair_caa1b1eb91c97cbf,Wiener: corrected K vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_ccc08e93c6e1744b,Wiener: corrected K vs Blur,9257,57,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_d7e36ee0e71c9734,Wiener: corrected K vs Blur,9479,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_d910e165b872e634,Wiener: corrected K vs Blur,4225,,414,True,ok,ok,False,False,False,True,False,all_61,Wiener: corrected K,Blur D
+pair_df17bd91ad34cb75,Wiener: corrected K vs Blur,409,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_e137597c3e0807f6,Wiener: corrected K vs Blur,3867,,4667,True,ok,ok,False,False,False,True,False,all_61,Wiener: corrected K,Blur D
+pair_f1b92d5429c3635a,Wiener: corrected K vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_f4062a9c2c2847d1,Wiener: corrected K vs Blur,9330,3330,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_f648824b389a8aad,Wiener: corrected K vs Blur,965,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_fbf2fef6b69002a1,Wiener: corrected K vs Blur,4250,58,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_fc7f30cbcc939ced,Wiener: corrected K vs Blur,4130,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Blur D
+pair_0814cd530e1e86dc,Corrected K + reliability fallback vs Blur,9444,9444,9444,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_1515c48b0743bc1d,Corrected K + reliability fallback vs Blur,149,149,149,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_19924889040a1b47,Corrected K + reliability fallback vs Blur,3927,3327,3327,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_204cfb21eb3d8b32,Corrected K + reliability fallback vs Blur,2120,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_216056546fba49ec,Corrected K + reliability fallback vs Blur,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_2193b57db29345aa,Corrected K + reliability fallback vs Blur,3000,3000,3000,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_29d6559b0979e781,Corrected K + reliability fallback vs Blur,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_2f537c7f515b3929,Corrected K + reliability fallback vs Blur,4180,2,2,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_2fd92cd841cc11df,Corrected K + reliability fallback vs Blur,9201,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_3da0fc155238f352,Corrected K + reliability fallback vs Blur,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_3e6769418af6d89e,Corrected K + reliability fallback vs Blur,9245,9245,9245,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_41bc354515591837,Corrected K + reliability fallback vs Blur,3234,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_4208a058e67097e9,Corrected K + reliability fallback vs Blur,151,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_4337cb45fa5d1ff3,Corrected K + reliability fallback vs Blur,3969,3969,3969,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_4456b33fff97e87b,Corrected K + reliability fallback vs Blur,4067,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_46b026797756dbc8,Corrected K + reliability fallback vs Blur,3135,35,35,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_4d272d0b817e4a3a,Corrected K + reliability fallback vs Blur,3967,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_4e11f9a5c72ace57,Corrected K + reliability fallback vs Blur,544,544,544,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_4fe521d51a856f1b,Corrected K + reliability fallback vs Blur,9625,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_5307394d945a25c0,Corrected K + reliability fallback vs Blur,180,0,0,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_537b750f7d0b6a3c,Corrected K + reliability fallback vs Blur,3857,3357,3357,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_541049ca8169653b,Corrected K + reliability fallback vs Blur,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_5ef735571897fce1,Corrected K + reliability fallback vs Blur,9340,9540,9540,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_60774094ef418867,Corrected K + reliability fallback vs Blur,374,374,374,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_62325bfe4c41597d,Corrected K + reliability fallback vs Blur,4220,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_6729fb3e75154f9b,Corrected K + reliability fallback vs Blur,9540,9640,9640,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_6e81bd9bccbfeea5,Corrected K + reliability fallback vs Blur,4155,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_70ac733a42dd52f2,Corrected K + reliability fallback vs Blur,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_72d578bf8635cb4f,Corrected K + reliability fallback vs Blur,9219,9219,9219,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_73cda0234047811e,Corrected K + reliability fallback vs Blur,3855,3455,3455,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_7a46b141352dfb48,Corrected K + reliability fallback vs Blur,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_7ed4f4f8036ee331,Corrected K + reliability fallback vs Blur,9217,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_7f079812cae8a0ff,Corrected K + reliability fallback vs Blur,2990,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_7fbec10ef9e511d8,Corrected K + reliability fallback vs Blur,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_816293484f4cd87f,Corrected K + reliability fallback vs Blur,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_82a9528a3818f725,Corrected K + reliability fallback vs Blur,4175,475,475,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_83d405d720dfbcfe,Corrected K + reliability fallback vs Blur,9495,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_8ebb71e461d13add,Corrected K + reliability fallback vs Blur,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_904507687dad21ca,Corrected K + reliability fallback vs Blur,4150,4150,4150,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_a3c74f4cbed0de1f,Corrected K + reliability fallback vs Blur,137,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_a45c2b37f0b26ceb,Corrected K + reliability fallback vs Blur,9736,6,6,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_a6ccb4b441b3429f,Corrected K + reliability fallback vs Blur,9342,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_aa242b97d435e80c,Corrected K + reliability fallback vs Blur,153,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_aaa56ff001a29bfb,Corrected K + reliability fallback vs Blur,9221,9771,9771,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_b0ab4aabf35d79dd,Corrected K + reliability fallback vs Blur,9605,2505,2505,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_b4f3de357dcb0fbf,Corrected K + reliability fallback vs Blur,152,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_b77d8c773a5a98de,Corrected K + reliability fallback vs Blur,9475,22,22,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_bb29240e519943d9,Corrected K + reliability fallback vs Blur,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_bc26de4b45b9f2e1,Corrected K + reliability fallback vs Blur,4270,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_bd6b30d67a8c84ed,Corrected K + reliability fallback vs Blur,9300,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_caa1b1eb91c97cbf,Corrected K + reliability fallback vs Blur,4197,437,437,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_ccc08e93c6e1744b,Corrected K + reliability fallback vs Blur,9257,57,57,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_d7e36ee0e71c9734,Corrected K + reliability fallback vs Blur,9479,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_d910e165b872e634,Corrected K + reliability fallback vs Blur,4225,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_df17bd91ad34cb75,Corrected K + reliability fallback vs Blur,409,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_e137597c3e0807f6,Corrected K + reliability fallback vs Blur,3867,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_f1b92d5429c3635a,Corrected K + reliability fallback vs Blur,2122,222,222,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_f4062a9c2c2847d1,Corrected K + reliability fallback vs Blur,9330,3330,3330,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_f648824b389a8aad,Corrected K + reliability fallback vs Blur,965,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_fbf2fef6b69002a1,Corrected K + reliability fallback vs Blur,4250,58,58,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_fc7f30cbcc939ced,Corrected K + reliability fallback vs Blur,4130,,,True,ok,ok,False,False,False,False,False,all_61,Corrected K + reliability fallback,Blur D
+pair_0814cd530e1e86dc,Corrected K vs old K,9444,9444,9444,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_1515c48b0743bc1d,Corrected K vs old K,149,149,149,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_19924889040a1b47,Corrected K vs old K,3927,3327,3327,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_204cfb21eb3d8b32,Corrected K vs old K,2120,0,0,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_216056546fba49ec,Corrected K vs old K,3183,3183,3183,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_2193b57db29345aa,Corrected K vs old K,3000,000,000,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_29d6559b0979e781,Corrected K vs old K,9165,9165,9165,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_2f537c7f515b3929,Corrected K vs old K,4180,2,2,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_2fd92cd841cc11df,Corrected K vs old K,9201,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_3da0fc155238f352,Corrected K vs old K,9259,9259,9259,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_3e6769418af6d89e,Corrected K vs old K,9245,9245,9245,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_41bc354515591837,Corrected K vs old K,3234,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_4208a058e67097e9,Corrected K vs old K,151,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_4337cb45fa5d1ff3,Corrected K vs old K,3969,3968,3968,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_4456b33fff97e87b,Corrected K vs old K,4067,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_46b026797756dbc8,Corrected K vs old K,3135,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_4d272d0b817e4a3a,Corrected K vs old K,3967,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_4e11f9a5c72ace57,Corrected K vs old K,544,44,44,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_4fe521d51a856f1b,Corrected K vs old K,9625,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_5307394d945a25c0,Corrected K vs old K,180,0,0,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_537b750f7d0b6a3c,Corrected K vs old K,3857,35,35,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_541049ca8169653b,Corrected K vs old K,9352,9352,9352,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_5ef735571897fce1,Corrected K vs old K,9340,9340,9340,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_60774094ef418867,Corrected K vs old K,374,374,374,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_62325bfe4c41597d,Corrected K vs old K,4220,4,4,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_6729fb3e75154f9b,Corrected K vs old K,9540,9640,9640,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_6e81bd9bccbfeea5,Corrected K vs old K,4155,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_70ac733a42dd52f2,Corrected K vs old K,3224,3224,3224,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_72d578bf8635cb4f,Corrected K vs old K,9219,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_73cda0234047811e,Corrected K vs old K,3855,3655,3655,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_7a46b141352dfb48,Corrected K vs old K,9249,9249,9249,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_7ed4f4f8036ee331,Corrected K vs old K,9217,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_7f079812cae8a0ff,Corrected K vs old K,2990,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_7fbec10ef9e511d8,Corrected K vs old K,4059,4059,4059,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_816293484f4cd87f,Corrected K vs old K,9435,9435,9435,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_82a9528a3818f725,Corrected K vs old K,4175,4175,4175,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_83d405d720dfbcfe,Corrected K vs old K,9495,45,45,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_8ebb71e461d13add,Corrected K vs old K,3010,3010,3010,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_904507687dad21ca,Corrected K vs old K,4150,4150,4150,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_a3c74f4cbed0de1f,Corrected K vs old K,137,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_a45c2b37f0b26ceb,Corrected K vs old K,9736,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_a6ccb4b441b3429f,Corrected K vs old K,9342,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_aa242b97d435e80c,Corrected K vs old K,153,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_aaa56ff001a29bfb,Corrected K vs old K,9221,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_b0ab4aabf35d79dd,Corrected K vs old K,9605,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_b4f3de357dcb0fbf,Corrected K vs old K,152,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_b77d8c773a5a98de,Corrected K vs old K,9475,3,3,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_bb29240e519943d9,Corrected K vs old K,9525,9525,9525,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_bc26de4b45b9f2e1,Corrected K vs old K,4270,2,2,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_bd6b30d67a8c84ed,Corrected K vs old K,9300,9300,9300,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_caa1b1eb91c97cbf,Corrected K vs old K,4197,437,437,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_ccc08e93c6e1744b,Corrected K vs old K,9257,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_d7e36ee0e71c9734,Corrected K vs old K,9479,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_d910e165b872e634,Corrected K vs old K,4225,414,414,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_df17bd91ad34cb75,Corrected K vs old K,409,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_e137597c3e0807f6,Corrected K vs old K,3867,4667,4667,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_f1b92d5429c3635a,Corrected K vs old K,2122,222,222,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_f4062a9c2c2847d1,Corrected K vs old K,9330,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_f648824b389a8aad,Corrected K vs old K,965,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_fbf2fef6b69002a1,Corrected K vs old K,4250,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1
+pair_fc7f30cbcc939ced,Corrected K vs old K,4130,,,True,ok,ok,False,False,False,False,False,all_61,Wiener: corrected K,Wiener: original K=0.1

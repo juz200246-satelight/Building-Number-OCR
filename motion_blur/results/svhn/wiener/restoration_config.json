@@ -1,0 +1,22 @@
+{
+  "name": "Known-kernel Wiener on synthetic motion blur",
+  "implementation": "wiener-correlation-v1",
+  "formula": "conj(H)/(abs(H)**2+K)*Y",
+  "dtype": "float64 RGB [0,1]",
+  "correlation_to_convolution": "flip saved filter2D kernel on both axes",
+  "psf_to_otf": "top-left embed flipped PSF; roll by -(height//2), -(width//2); fft2",
+  "padding": 32,
+  "padding_mode": "cv2.BORDER_REFLECT_101 on observed blurred RGB",
+  "fft_shape": "exact padded image shape (height+64,width+64)",
+  "crop": "[32:32+height,32:32+width] after inverse FFT",
+  "quantization": "clip [0,1], np.rint(value*255), uint8 RGB PNG",
+  "boundary_limit": "reflect-padding mitigates but does not equate periodic FFT inversion with original REFLECT_101 correlation",
+  "extra_processing": [],
+  "K_candidates": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ]
+}

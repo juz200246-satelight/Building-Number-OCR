@@ -1,0 +1,17 @@
+dataset,extra_filename,listed_filename,extra_sha256,byte_identical_to_listed,action
+svhn,25631_all_three (1).png,25631_all_three.png,7d085c298f5bc8cae165b24a31ad27dcd256ec48a1f42d0041dccd73c4bf6c65,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,25648_all_three (1).png,25648_all_three.png,6a653cb93282ac0c602cd123265f571ff3a16cd9c629922ec4ffad06343c52e2,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,25784_all_three (1).png,25784_all_three.png,b18a0b7fb7676682220e534b8ff204b596a2aaae68d665f063605c423f8179d6,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,25806_all_three (1).png,25806_all_three.png,d110573dd57d809a1c62a4aa40564bc13fa0cfcce7b239231edbe22fe824237f,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,25887_all_three (1).png,25887_all_three.png,8c09d4b3a052ec18374a681301690bfe0d503f9aacb791af9e1cac143e39a6a7,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,2599_all_three (1).png,2599_all_three.png,836227f5a4f3c7ef7b738d15845d2cb2d19a651b4b3e44729d49c68cd2533547,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26076_all_three (1).png,26076_all_three.png,e736a017364f379920879e8181be01a0eece95a4277178f043f36b6e9c0d94e2,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26120_all_three (1).png,26120_all_three.png,00392b9bd5afebe4af86548cb72b10b8261d13a880a58ba01cbb32338315c580,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26173_all_three (1).png,26173_all_three.png,c3c0e95d0e038dfc404fcaae41e08d78d114dbdcfc76d0c86e6bd94f9e0a4612,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26218_all_three (1).png,26218_all_three.png,c54cb17e06029f0da4b76c99e8eef7aebfde36b1c73a5f657336f91c3f584bb6,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26251_all_three (1).png,26251_all_three.png,f450ed18943ac52bb30c53c4f25f07d73913bd62d5a5545a60341aa2bd319e88,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26446_all_three (1).png,26446_all_three.png,a41fcad059e38eebdc0b98c98ccb7ef166d23d667520d0e10a1a941fd0a9d2a8,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26447_all_three (1).png,26447_all_three.png,1da8e1dbb8fb5b2df926d4e731bd26d82d1e7f4b01fbc84723ce488d02de6de3,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26669_all_three (1).png,26669_all_three.png,67d7f75507bc27c8864e34e7f92953443d9b01a535cc559a7faf7bab4df15d7a,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26673_all_three (1).png,26673_all_three.png,1dd3535ffaa6d4e4a1e7dffef7dd12744eb435f05f9860a4a75c763a2cc61d99,True,preserved; outside explicit 499/61 cohort; no deletion
+svhn,26812_all_three (1).png,26812_all_three.png,423b56a763a6d2b40dc728d69fbc94243b5477bb5df5a2921020c27058247aab,True,preserved; outside explicit 499/61 cohort; no deletion

@@ -1,0 +1,41 @@
+{
+  "implementation": "official-GOPRO-L1-inference-v1",
+  "checkpoint_variant": "GOPRO_L1 single precision",
+  "color": "RGB",
+  "input_range": [
+    0,
+    255
+  ],
+  "dtype": "float32",
+  "batch_size": 1,
+  "mean_shift": "official MSResNet internally subtracts/adds127.5; no external mean/std or division by255",
+  "pyramid": {
+    "max_layer": 2,
+    "downscale": 2,
+    "sigma": null,
+    "order": 1,
+    "mode": "reflect",
+    "cval": 0,
+    "preserve_range": false,
+    "channel_axis": -1,
+    "input_dtype": "float32"
+  },
+  "output_scale": 0,
+  "pad": "numpy edge; right/bottom to multiple4, minimum4x4",
+  "crop": "top-left original H,W",
+  "tile": {
+    "trigger": "only after full-image CUDA out-of-memory",
+    "size": 512,
+    "overlap": 64,
+    "blend": "separable positive linear feather weights, normalize weighted sum",
+    "pyramid": "independent Gaussian pyramid for each native-scale tile",
+    "further_tile_search": false
+  },
+  "quantization": "np.rint(np.clip(output,0,255)).astype(uint8), RGB PNG",
+  "warmup": "one deterministic RGB64x64 image, 3 forwards; CUDA synchronized; excluded from per-image times",
+  "TF32": false,
+  "AMP": false,
+  "training": false,
+  "finetuning": false,
+  "checkpoint_selection": false
+}

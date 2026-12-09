@@ -1,0 +1,5373 @@
+{
+  "status": "passed",
+  "historical_files_checked": 175,
+  "historical_bytes": 16525932,
+  "candidate_psfs_checked": 61,
+  "prediction_rows_checked": 7360,
+  "selected_campus_K": 0.1,
+  "campus_K_comparison": [
+    {
+      "K": 0.003,
+      "N": 20,
+      "correct": 2,
+      "accuracy_percent": 10.0,
+      "edits": 65,
+      "gt_characters": 75,
+      "corpus_cer": 0.8666666666666667,
+      "empty_count": 16,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 5
+    },
+    {
+      "K": 0.01,
+      "N": 20,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "edits": 59,
+      "gt_characters": 75,
+      "corpus_cer": 0.7866666666666666,
+      "empty_count": 14,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 4
+    },
+    {
+      "K": 0.03,
+      "N": 20,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "edits": 57,
+      "gt_characters": 75,
+      "corpus_cer": 0.76,
+      "empty_count": 12,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 3
+    },
+    {
+      "K": 0.1,
+      "N": 20,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "edits": 54,
+      "gt_characters": 75,
+      "corpus_cer": 0.72,
+      "empty_count": 12,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 4
+    }
+  ],
+  "svhn_frozen_K": 0.01,
+  "old_vs_corrected_campus_outputs_identical": true,
+  "execution_errors": 0,
+  "ocr_protocol": "D_gray_h128_psm7_no_border",
+  "tesseract": "tesseract 5.3.4",
+  "metrics": [
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 3,
+      "method": "Original",
+      "N": 100,
+      "correct": 36,
+      "accuracy_percent": 36.0,
+      "edits": 113,
+      "gt_characters": 216,
+      "corpus_cer": 0.5231481481481481,
+      "empty_count": 32,
+      "execution_errors": 0,
+      "fixed": 6,
+      "broken": 2
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 3,
+      "method": "Blur",
+      "N": 100,
+      "correct": 32,
+      "accuracy_percent": 32.0,
+      "edits": 120,
+      "gt_characters": 216,
+      "corpus_cer": 0.5555555555555556,
+      "empty_count": 38,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 3,
+      "method": "Wiener",
+      "N": 100,
+      "correct": 38,
+      "accuracy_percent": 38.0,
+      "edits": 108,
+      "gt_characters": 216,
+      "corpus_cer": 0.5,
+      "empty_count": 34,
+      "execution_errors": 0,
+      "fixed": 10,
+      "broken": 4
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 3,
+      "method": "DeepDeblur",
+      "N": 100,
+      "correct": 33,
+      "accuracy_percent": 33.0,
+      "edits": 122,
+      "gt_characters": 216,
+      "corpus_cer": 0.5648148148148148,
+      "empty_count": 40,
+      "execution_errors": 0,
+      "fixed": 7,
+      "broken": 6
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 5,
+      "method": "Original",
+      "N": 100,
+      "correct": 36,
+      "accuracy_percent": 36.0,
+      "edits": 113,
+      "gt_characters": 216,
+      "corpus_cer": 0.5231481481481481,
+      "empty_count": 32,
+      "execution_errors": 0,
+      "fixed": 18,
+      "broken": 2
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 5,
+      "method": "Blur",
+      "N": 100,
+      "correct": 20,
+      "accuracy_percent": 20.0,
+      "edits": 149,
+      "gt_characters": 216,
+      "corpus_cer": 0.6898148148148148,
+      "empty_count": 51,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 5,
+      "method": "Wiener",
+      "N": 100,
+      "correct": 34,
+      "accuracy_percent": 34.0,
+      "edits": 113,
+      "gt_characters": 216,
+      "corpus_cer": 0.5231481481481481,
+      "empty_count": 38,
+      "execution_errors": 0,
+      "fixed": 17,
+      "broken": 3
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 5,
+      "method": "DeepDeblur",
+      "N": 100,
+      "correct": 25,
+      "accuracy_percent": 25.0,
+      "edits": 139,
+      "gt_characters": 216,
+      "corpus_cer": 0.6435185185185185,
+      "empty_count": 50,
+      "execution_errors": 0,
+      "fixed": 11,
+      "broken": 6
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 9,
+      "method": "Original",
+      "N": 100,
+      "correct": 36,
+      "accuracy_percent": 36.0,
+      "edits": 113,
+      "gt_characters": 216,
+      "corpus_cer": 0.5231481481481481,
+      "empty_count": 32,
+      "execution_errors": 0,
+      "fixed": 27,
+      "broken": 1
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 9,
+      "method": "Blur",
+      "N": 100,
+      "correct": 10,
+      "accuracy_percent": 10.0,
+      "edits": 186,
+      "gt_characters": 216,
+      "corpus_cer": 0.8611111111111112,
+      "empty_count": 71,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 9,
+      "method": "Wiener",
+      "N": 100,
+      "correct": 21,
+      "accuracy_percent": 21.0,
+      "edits": 149,
+      "gt_characters": 216,
+      "corpus_cer": 0.6898148148148148,
+      "empty_count": 49,
+      "execution_errors": 0,
+      "fixed": 13,
+      "broken": 2
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "dev",
+      "kernel_size": 9,
+      "method": "DeepDeblur",
+      "N": 100,
+      "correct": 13,
+      "accuracy_percent": 13.0,
+      "edits": 180,
+      "gt_characters": 216,
+      "corpus_cer": 0.8333333333333334,
+      "empty_count": 68,
+      "execution_errors": 0,
+      "fixed": 7,
+      "broken": 4
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 3,
+      "method": "Original",
+      "N": 399,
+      "correct": 126,
+      "accuracy_percent": 31.57894736842105,
+      "edits": 510,
+      "gt_characters": 871,
+      "corpus_cer": 0.5855338691159586,
+      "empty_count": 182,
+      "execution_errors": 0,
+      "fixed": 29,
+      "broken": 22
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 3,
+      "method": "Blur",
+      "N": 399,
+      "correct": 119,
+      "accuracy_percent": 29.82456140350877,
+      "edits": 529,
+      "gt_characters": 871,
+      "corpus_cer": 0.6073478760045924,
+      "empty_count": 189,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 3,
+      "method": "Wiener",
+      "N": 399,
+      "correct": 128,
+      "accuracy_percent": 32.08020050125313,
+      "edits": 511,
+      "gt_characters": 871,
+      "corpus_cer": 0.5866819747416763,
+      "empty_count": 188,
+      "execution_errors": 0,
+      "fixed": 25,
+      "broken": 16
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 3,
+      "method": "DeepDeblur",
+      "N": 399,
+      "correct": 113,
+      "accuracy_percent": 28.32080200501253,
+      "edits": 539,
+      "gt_characters": 871,
+      "corpus_cer": 0.618828932261768,
+      "empty_count": 199,
+      "execution_errors": 0,
+      "fixed": 27,
+      "broken": 33
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 5,
+      "method": "Original",
+      "N": 399,
+      "correct": 126,
+      "accuracy_percent": 31.57894736842105,
+      "edits": 510,
+      "gt_characters": 871,
+      "corpus_cer": 0.5855338691159586,
+      "empty_count": 182,
+      "execution_errors": 0,
+      "fixed": 53,
+      "broken": 26
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 5,
+      "method": "Blur",
+      "N": 399,
+      "correct": 99,
+      "accuracy_percent": 24.81203007518797,
+      "edits": 589,
+      "gt_characters": 871,
+      "corpus_cer": 0.6762342135476463,
+      "empty_count": 206,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 5,
+      "method": "Wiener",
+      "N": 399,
+      "correct": 119,
+      "accuracy_percent": 29.82456140350877,
+      "edits": 536,
+      "gt_characters": 871,
+      "corpus_cer": 0.6153846153846154,
+      "empty_count": 197,
+      "execution_errors": 0,
+      "fixed": 38,
+      "broken": 18
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 5,
+      "method": "DeepDeblur",
+      "N": 399,
+      "correct": 102,
+      "accuracy_percent": 25.56390977443609,
+      "edits": 590,
+      "gt_characters": 871,
+      "corpus_cer": 0.677382319173364,
+      "empty_count": 210,
+      "execution_errors": 0,
+      "fixed": 30,
+      "broken": 27
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 9,
+      "method": "Original",
+      "N": 399,
+      "correct": 126,
+      "accuracy_percent": 31.57894736842105,
+      "edits": 510,
+      "gt_characters": 871,
+      "corpus_cer": 0.5855338691159586,
+      "empty_count": 182,
+      "execution_errors": 0,
+      "fixed": 101,
+      "broken": 10
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 9,
+      "method": "Blur",
+      "N": 399,
+      "correct": 35,
+      "accuracy_percent": 8.771929824561404,
+      "edits": 749,
+      "gt_characters": 871,
+      "corpus_cer": 0.8599311136624569,
+      "empty_count": 266,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 9,
+      "method": "Wiener",
+      "N": 399,
+      "correct": 77,
+      "accuracy_percent": 19.29824561403509,
+      "edits": 633,
+      "gt_characters": 871,
+      "corpus_cer": 0.7267508610792193,
+      "empty_count": 218,
+      "execution_errors": 0,
+      "fixed": 51,
+      "broken": 9
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "eval",
+      "kernel_size": 9,
+      "method": "DeepDeblur",
+      "N": 399,
+      "correct": 48,
+      "accuracy_percent": 12.030075187969924,
+      "edits": 700,
+      "gt_characters": 871,
+      "corpus_cer": 0.8036739380022963,
+      "empty_count": 255,
+      "execution_errors": 0,
+      "fixed": 22,
+      "broken": 9
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 3,
+      "method": "Original",
+      "N": 499,
+      "correct": 162,
+      "accuracy_percent": 32.46492985971944,
+      "edits": 623,
+      "gt_characters": 1087,
+      "corpus_cer": 0.5731370745170193,
+      "empty_count": 214,
+      "execution_errors": 0,
+      "fixed": 35,
+      "broken": 24
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 3,
+      "method": "Blur",
+      "N": 499,
+      "correct": 151,
+      "accuracy_percent": 30.260521042084168,
+      "edits": 649,
+      "gt_characters": 1087,
+      "corpus_cer": 0.5970561177552898,
+      "empty_count": 227,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 3,
+      "method": "Wiener",
+      "N": 499,
+      "correct": 166,
+      "accuracy_percent": 33.26653306613226,
+      "edits": 619,
+      "gt_characters": 1087,
+      "corpus_cer": 0.5694572217111316,
+      "empty_count": 222,
+      "execution_errors": 0,
+      "fixed": 35,
+      "broken": 20
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 3,
+      "method": "DeepDeblur",
+      "N": 499,
+      "correct": 146,
+      "accuracy_percent": 29.258517034068138,
+      "edits": 661,
+      "gt_characters": 1087,
+      "corpus_cer": 0.6080956761729531,
+      "empty_count": 239,
+      "execution_errors": 0,
+      "fixed": 34,
+      "broken": 39
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 5,
+      "method": "Original",
+      "N": 499,
+      "correct": 162,
+      "accuracy_percent": 32.46492985971944,
+      "edits": 623,
+      "gt_characters": 1087,
+      "corpus_cer": 0.5731370745170193,
+      "empty_count": 214,
+      "execution_errors": 0,
+      "fixed": 71,
+      "broken": 28
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 5,
+      "method": "Blur",
+      "N": 499,
+      "correct": 119,
+      "accuracy_percent": 23.847695390781563,
+      "edits": 738,
+      "gt_characters": 1087,
+      "corpus_cer": 0.6789328426862925,
+      "empty_count": 257,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 5,
+      "method": "Wiener",
+      "N": 499,
+      "correct": 153,
+      "accuracy_percent": 30.661322645290582,
+      "edits": 649,
+      "gt_characters": 1087,
+      "corpus_cer": 0.5970561177552898,
+      "empty_count": 235,
+      "execution_errors": 0,
+      "fixed": 55,
+      "broken": 21
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 5,
+      "method": "DeepDeblur",
+      "N": 499,
+      "correct": 127,
+      "accuracy_percent": 25.450901803607213,
+      "edits": 729,
+      "gt_characters": 1087,
+      "corpus_cer": 0.6706531738730451,
+      "empty_count": 260,
+      "execution_errors": 0,
+      "fixed": 41,
+      "broken": 33
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 9,
+      "method": "Original",
+      "N": 499,
+      "correct": 162,
+      "accuracy_percent": 32.46492985971944,
+      "edits": 623,
+      "gt_characters": 1087,
+      "corpus_cer": 0.5731370745170193,
+      "empty_count": 214,
+      "execution_errors": 0,
+      "fixed": 128,
+      "broken": 11
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 9,
+      "method": "Blur",
+      "N": 499,
+      "correct": 45,
+      "accuracy_percent": 9.01803607214429,
+      "edits": 935,
+      "gt_characters": 1087,
+      "corpus_cer": 0.860165593376265,
+      "empty_count": 337,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 9,
+      "method": "Wiener",
+      "N": 499,
+      "correct": 98,
+      "accuracy_percent": 19.639278557114228,
+      "edits": 782,
+      "gt_characters": 1087,
+      "corpus_cer": 0.7194112235510579,
+      "empty_count": 267,
+      "execution_errors": 0,
+      "fixed": 64,
+      "broken": 11
+    },
+    {
+      "experiment": "svhn_individual",
+      "split": "all",
+      "kernel_size": 9,
+      "method": "DeepDeblur",
+      "N": 499,
+      "correct": 61,
+      "accuracy_percent": 12.224448897795591,
+      "edits": 880,
+      "gt_characters": 1087,
+      "corpus_cer": 0.8095676172953082,
+      "empty_count": 323,
+      "execution_errors": 0,
+      "fixed": 29,
+      "broken": 13
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "Blur D",
+      "N": 20,
+      "correct": 6,
+      "accuracy_percent": 30.0,
+      "edits": 48,
+      "gt_characters": 75,
+      "corpus_cer": 0.64,
+      "empty_count": 10,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "Corrected K + reliability fallback",
+      "N": 20,
+      "correct": 6,
+      "accuracy_percent": 30.0,
+      "edits": 48,
+      "gt_characters": 75,
+      "corpus_cer": 0.64,
+      "empty_count": 10,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 20
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "DeepDeblur D",
+      "N": 20,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "edits": 46,
+      "gt_characters": 75,
+      "corpus_cer": 0.6133333333333333,
+      "empty_count": 8,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 3,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "Reference D",
+      "N": 20,
+      "correct": 17,
+      "accuracy_percent": 85.0,
+      "edits": 6,
+      "gt_characters": 75,
+      "corpus_cer": 0.08,
+      "empty_count": 0,
+      "execution_errors": 0,
+      "fixed": 11,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "Wiener: corrected K",
+      "N": 20,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "edits": 54,
+      "gt_characters": 75,
+      "corpus_cer": 0.72,
+      "empty_count": 12,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 4,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "Wiener: original K=0.1",
+      "N": 20,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "edits": 54,
+      "gt_characters": 75,
+      "corpus_cer": 0.72,
+      "empty_count": 12,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 4,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "Blur D",
+      "N": 41,
+      "correct": 13,
+      "accuracy_percent": 31.70731707317073,
+      "edits": 76,
+      "gt_characters": 159,
+      "corpus_cer": 0.4779874213836478,
+      "empty_count": 14,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "Corrected K + reliability fallback",
+      "N": 41,
+      "correct": 13,
+      "accuracy_percent": 31.70731707317073,
+      "edits": 76,
+      "gt_characters": 159,
+      "corpus_cer": 0.4779874213836478,
+      "empty_count": 14,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 40
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "DeepDeblur D",
+      "N": 41,
+      "correct": 12,
+      "accuracy_percent": 29.26829268292683,
+      "edits": 86,
+      "gt_characters": 159,
+      "corpus_cer": 0.5408805031446541,
+      "empty_count": 15,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 2,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "Reference D",
+      "N": 41,
+      "correct": 31,
+      "accuracy_percent": 75.60975609756098,
+      "edits": 29,
+      "gt_characters": 159,
+      "corpus_cer": 0.18238993710691823,
+      "empty_count": 4,
+      "execution_errors": 0,
+      "fixed": 19,
+      "broken": 1,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "Wiener: corrected K",
+      "N": 41,
+      "correct": 15,
+      "accuracy_percent": 36.58536585365854,
+      "edits": 77,
+      "gt_characters": 159,
+      "corpus_cer": 0.48427672955974843,
+      "empty_count": 13,
+      "execution_errors": 0,
+      "fixed": 2,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "Wiener: original K=0.1",
+      "N": 41,
+      "correct": 15,
+      "accuracy_percent": 36.58536585365854,
+      "edits": 77,
+      "gt_characters": 159,
+      "corpus_cer": 0.48427672955974843,
+      "empty_count": 13,
+      "execution_errors": 0,
+      "fixed": 2,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "all",
+      "kernel_size": "",
+      "method": "Blur D",
+      "N": 61,
+      "correct": 19,
+      "accuracy_percent": 31.147540983606557,
+      "edits": 124,
+      "gt_characters": 234,
+      "corpus_cer": 0.5299145299145299,
+      "empty_count": 24,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "all",
+      "kernel_size": "",
+      "method": "Corrected K + reliability fallback",
+      "N": 61,
+      "correct": 19,
+      "accuracy_percent": 31.147540983606557,
+      "edits": 124,
+      "gt_characters": 234,
+      "corpus_cer": 0.5299145299145299,
+      "empty_count": 24,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 60
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "all",
+      "kernel_size": "",
+      "method": "DeepDeblur D",
+      "N": 61,
+      "correct": 15,
+      "accuracy_percent": 24.59016393442623,
+      "edits": 132,
+      "gt_characters": 234,
+      "corpus_cer": 0.5641025641025641,
+      "empty_count": 23,
+      "execution_errors": 0,
+      "fixed": 1,
+      "broken": 5,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "all",
+      "kernel_size": "",
+      "method": "Reference D",
+      "N": 61,
+      "correct": 48,
+      "accuracy_percent": 78.68852459016394,
+      "edits": 35,
+      "gt_characters": 234,
+      "corpus_cer": 0.14957264957264957,
+      "empty_count": 4,
+      "execution_errors": 0,
+      "fixed": 30,
+      "broken": 1,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "all",
+      "kernel_size": "",
+      "method": "Wiener: corrected K",
+      "N": 61,
+      "correct": 18,
+      "accuracy_percent": 29.508196721311474,
+      "edits": 131,
+      "gt_characters": 234,
+      "corpus_cer": 0.5598290598290598,
+      "empty_count": 25,
+      "execution_errors": 0,
+      "fixed": 3,
+      "broken": 4,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "campus_individual",
+      "split": "all",
+      "kernel_size": "",
+      "method": "Wiener: original K=0.1",
+      "N": 61,
+      "correct": 18,
+      "accuracy_percent": 29.508196721311474,
+      "edits": 131,
+      "gt_characters": 234,
+      "corpus_cer": 0.5598290598290598,
+      "empty_count": 25,
+      "execution_errors": 0,
+      "fixed": 3,
+      "broken": 4,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "bypass",
+      "N": 100,
+      "correct": 4,
+      "accuracy_percent": 4.0,
+      "edits": 200,
+      "gt_characters": 216,
+      "corpus_cer": 0.9259259259259259,
+      "empty_count": 82,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "wiener",
+      "N": 100,
+      "correct": 1,
+      "accuracy_percent": 1.0,
+      "edits": 208,
+      "gt_characters": 216,
+      "corpus_cer": 0.9629629629629629,
+      "empty_count": 91,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 3,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "cnn",
+      "N": 100,
+      "correct": 9,
+      "accuracy_percent": 9.0,
+      "edits": 188,
+      "gt_characters": 216,
+      "corpus_cer": 0.8703703703703703,
+      "empty_count": 69,
+      "execution_errors": 0,
+      "fixed": 6,
+      "broken": 1,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "bypass",
+      "N": 399,
+      "correct": 18,
+      "accuracy_percent": 4.511278195488722,
+      "edits": 820,
+      "gt_characters": 871,
+      "corpus_cer": 0.9414466130884042,
+      "empty_count": 327,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "wiener",
+      "N": 399,
+      "correct": 7,
+      "accuracy_percent": 1.7543859649122806,
+      "edits": 852,
+      "gt_characters": 871,
+      "corpus_cer": 0.9781859931113662,
+      "empty_count": 377,
+      "execution_errors": 0,
+      "fixed": 2,
+      "broken": 13,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "cnn",
+      "N": 399,
+      "correct": 35,
+      "accuracy_percent": 8.771929824561404,
+      "edits": 743,
+      "gt_characters": 871,
+      "corpus_cer": 0.8530424799081515,
+      "empty_count": 255,
+      "execution_errors": 0,
+      "fixed": 23,
+      "broken": 6,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "all",
+      "kernel_size": "",
+      "method": "bypass",
+      "N": 499,
+      "correct": 22,
+      "accuracy_percent": 4.408817635270541,
+      "edits": 1020,
+      "gt_characters": 1087,
+      "corpus_cer": 0.9383624655013799,
+      "empty_count": 409,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "all",
+      "kernel_size": "",
+      "method": "wiener",
+      "N": 499,
+      "correct": 8,
+      "accuracy_percent": 1.6032064128256514,
+      "edits": 1060,
+      "gt_characters": 1087,
+      "corpus_cer": 0.9751609935602575,
+      "empty_count": 468,
+      "execution_errors": 0,
+      "fixed": 2,
+      "broken": 16,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_svhn",
+      "split": "all",
+      "kernel_size": "",
+      "method": "cnn",
+      "N": 499,
+      "correct": 44,
+      "accuracy_percent": 8.817635270541082,
+      "edits": 931,
+      "gt_characters": 1087,
+      "corpus_cer": 0.8564857405703772,
+      "empty_count": 324,
+      "execution_errors": 0,
+      "fixed": 29,
+      "broken": 7,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "bypass",
+      "N": 20,
+      "correct": 1,
+      "accuracy_percent": 5.0,
+      "edits": 65,
+      "gt_characters": 75,
+      "corpus_cer": 0.8666666666666667,
+      "empty_count": 14,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "wiener_forced",
+      "N": 20,
+      "correct": 1,
+      "accuracy_percent": 5.0,
+      "edits": 66,
+      "gt_characters": 75,
+      "corpus_cer": 0.88,
+      "empty_count": 14,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "wiener_fallback",
+      "N": 20,
+      "correct": 1,
+      "accuracy_percent": 5.0,
+      "edits": 65,
+      "gt_characters": 75,
+      "corpus_cer": 0.8666666666666667,
+      "empty_count": 14,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 20
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "dev",
+      "kernel_size": "",
+      "method": "cnn",
+      "N": 20,
+      "correct": 1,
+      "accuracy_percent": 5.0,
+      "edits": 66,
+      "gt_characters": 75,
+      "corpus_cer": 0.88,
+      "empty_count": 16,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "bypass",
+      "N": 41,
+      "correct": 2,
+      "accuracy_percent": 4.878048780487805,
+      "edits": 139,
+      "gt_characters": 159,
+      "corpus_cer": 0.8742138364779874,
+      "empty_count": 30,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "wiener_forced",
+      "N": 41,
+      "correct": 2,
+      "accuracy_percent": 4.878048780487805,
+      "edits": 140,
+      "gt_characters": 159,
+      "corpus_cer": 0.8805031446540881,
+      "empty_count": 29,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "wiener_fallback",
+      "N": 41,
+      "correct": 2,
+      "accuracy_percent": 4.878048780487805,
+      "edits": 139,
+      "gt_characters": 159,
+      "corpus_cer": 0.8742138364779874,
+      "empty_count": 30,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 40
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "eval",
+      "kernel_size": "",
+      "method": "cnn",
+      "N": 41,
+      "correct": 2,
+      "accuracy_percent": 4.878048780487805,
+      "edits": 137,
+      "gt_characters": 159,
+      "corpus_cer": 0.8616352201257862,
+      "empty_count": 28,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "all",
+      "kernel_size": "",
+      "method": "bypass",
+      "N": 61,
+      "correct": 3,
+      "accuracy_percent": 4.918032786885246,
+      "edits": 204,
+      "gt_characters": 234,
+      "corpus_cer": 0.8717948717948718,
+      "empty_count": 44,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "all",
+      "kernel_size": "",
+      "method": "wiener_forced",
+      "N": 61,
+      "correct": 3,
+      "accuracy_percent": 4.918032786885246,
+      "edits": 206,
+      "gt_characters": 234,
+      "corpus_cer": 0.8803418803418803,
+      "empty_count": 43,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "all",
+      "kernel_size": "",
+      "method": "wiener_fallback",
+      "N": 61,
+      "correct": 3,
+      "accuracy_percent": 4.918032786885246,
+      "edits": 204,
+      "gt_characters": 234,
+      "corpus_cer": 0.8717948717948718,
+      "empty_count": 44,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 60
+    },
+    {
+      "experiment": "combined_stage2_campus",
+      "split": "all",
+      "kernel_size": "",
+      "method": "cnn",
+      "N": 61,
+      "correct": 3,
+      "accuracy_percent": 4.918032786885246,
+      "edits": 203,
+      "gt_characters": 234,
+      "corpus_cer": 0.8675213675213675,
+      "empty_count": 44,
+      "execution_errors": 0,
+      "fixed": 0,
+      "broken": 0,
+      "fallback_count": 0
+    }
+  ],
+  "split_comparison": [
+    {
+      "dataset": "svhn",
+      "source_id": "33",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "41",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "49",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "60",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "149",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "194",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "219",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "316",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "360",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "414",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "446",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "476",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "499",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "539",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "618",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "636",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "643",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "714",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "732",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "807",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "839",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "841",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "936",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "958",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1037",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1052",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1229",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1297",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1299",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1469",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1534",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1664",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1862",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1871",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1894",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1900",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "1910",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2131",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2165",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2237",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2432",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2456",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2506",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2527",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2599",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2694",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2730",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2733",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2759",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2785",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "2912",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3056",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3057",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3216",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3238",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3279",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3378",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3469",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3482",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3641",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3852",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3893",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3904",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "3968",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4049",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4130",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4176",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4294",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4304",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4352",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4400",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4421",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4644",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4777",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "4831",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5009",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5027",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5108",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5110",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5211",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5260",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5375",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5399",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5401",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5446",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5455",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5543",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5591",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5595",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5794",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5836",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5886",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5974",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "5993",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6009",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6039",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6047",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6071",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6280",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6308",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6499",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6699",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6717",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6724",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6766",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "6852",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7097",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7158",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7272",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7378",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7457",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7571",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7581",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7617",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7642",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7791",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7800",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7836",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7884",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7942",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7981",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "7992",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8000",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8091",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8109",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8119",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8212",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8281",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8350",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8540",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8549",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8555",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8629",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8705",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8871",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8917",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8949",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "8966",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9011",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9034",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9096",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9107",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9143",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9145",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9369",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9408",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9414",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9417",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9485",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9795",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9844",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9946",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9964",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "9988",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10027",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10063",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10121",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10214",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10216",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10253",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10308",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10312",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10356",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10363",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10423",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10446",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10498",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10607",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10638",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10688",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10878",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10920",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "10996",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11211",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11214",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11222",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11283",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11348",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11405",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11472",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11610",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11626",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11636",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11672",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11785",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11826",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11846",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11864",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11939",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "11943",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12055",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12215",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12244",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12316",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12331",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12460",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12473",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12478",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12538",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12643",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12725",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12729",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12733",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12804",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12811",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12822",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12836",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12891",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "12901",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13040",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13051",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13199",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13272",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13637",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13646",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13650",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13865",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "13906",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14005",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14015",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14019",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14056",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14094",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14142",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14144",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14169",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14267",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14360",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14368",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14382",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14509",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14526",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14551",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14568",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14608",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14690",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14798",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14832",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14851",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14883",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "14929",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15001",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15045",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15138",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15281",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15296",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15427",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15590",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15610",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15628",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15654",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15679",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15696",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15893",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15910",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "15988",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16052",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16054",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16069",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16153",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16237",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16358",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16377",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16384",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16516",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16605",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "16789",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17131",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17145",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17146",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17291",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17430",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17619",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17646",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17722",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17725",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "17903",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18072",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18149",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18190",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18228",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18293",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18296",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18311",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18339",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18391",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18467",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18486",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18502",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "18617",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19000",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19182",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19263",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19519",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19531",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19665",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19675",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19782",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19927",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "19972",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20060",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20062",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20093",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20131",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20135",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20232",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20295",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20542",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20554",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20762",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20870",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20880",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20885",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20908",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20912",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "20961",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21066",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21169",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21234",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21307",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21310",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21341",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21388",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21503",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21523",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21580",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21736",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21804",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "21931",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22007",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22051",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22121",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22138",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22192",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22227",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22485",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22557",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22565",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22945",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "22955",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23037",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23095",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23102",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23134",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23178",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23199",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23290",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23295",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23298",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23343",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23356",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23368",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23395",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23414",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23508",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23568",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23580",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23604",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23649",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23655",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "23909",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24042",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24103",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24307",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24479",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24533",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24586",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24603",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24755",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24834",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "24855",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25028",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25030",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25047",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25053",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25099",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25143",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25170",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25212",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25224",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25228",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25275",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25289",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25324",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25482",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25534",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25614",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25631",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25648",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25784",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25806",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "25887",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26076",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26120",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26173",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26218",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26251",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26446",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26447",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26669",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26673",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "26812",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27020",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27229",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27280",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27386",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27496",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27550",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27610",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27618",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27648",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27747",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27832",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27869",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "27965",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28018",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28106",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28111",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28117",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28245",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28308",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28626",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28689",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28707",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28716",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28789",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28865",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28978",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "28996",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29250",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29302",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29397",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29410",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29423",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29445",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29495",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29652",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29753",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "29856",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30136",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30198",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30212",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30213",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30218",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30239",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30306",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30326",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30369",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30460",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30466",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30474",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30527",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30713",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30724",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30805",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30823",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30906",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30927",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30996",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "30999",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31043",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31205",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31309",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31335",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31376",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31471",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31494",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31496",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31521",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31552",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31566",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31584",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31601",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31787",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31814",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "31922",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32014",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32109",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32140",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32166",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32330",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32351",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32485",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32503",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32515",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32531",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32559",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32568",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32658",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32698",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32898",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "32999",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33003",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33045",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33086",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33193",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33204",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33283",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "svhn",
+      "source_id": "33380",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "137",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "149",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "151",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "152",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "153",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "180",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "374",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "409",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "544",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "965",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "2120",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "2122",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "2990",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3000",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3010",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3135",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3183",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3224",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3234",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3855",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3857",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3867",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3927",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3967",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3969",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4059",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4067",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4130",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4150",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4155",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4175",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4180",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4197",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4220",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4225",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4250",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4270",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9165",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9201",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9217",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9219",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9221",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9245",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9249",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9257",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9259",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9300",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9330",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9340",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9342",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9352",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9435",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9444",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9475",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9479",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9495",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9525",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9540",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9605",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9625",
+      "motion_split": "eval",
+      "perspective_split": "eval",
+      "same": true
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9736",
+      "motion_split": "dev",
+      "perspective_split": "dev",
+      "same": true
+    }
+  ],
+  "split_differences": [
+    {
+      "dataset": "campus",
+      "source_id": "137",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "151",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "544",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3010",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3224",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3855",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3967",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "3969",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4067",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4130",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4150",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4180",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "4197",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9221",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9245",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9257",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9330",
+      "motion_split": "eval",
+      "perspective_split": "dev",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9475",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9525",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    },
+    {
+      "dataset": "campus",
+      "source_id": "9605",
+      "motion_split": "dev",
+      "perspective_split": "eval",
+      "same": false
+    }
+  ],
+  "limitation": "399 SVHN images were held out only from Wiener K selection; Campus holdout was previously inspected. Stage 3 uses a different Campus split and is not evaluated here."
+}

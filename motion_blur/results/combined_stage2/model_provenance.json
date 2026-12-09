@@ -1,0 +1,35 @@
+{
+  "repository": "https://github.com/SeungjunNah/DeepDeblur-PyTorch",
+  "commit": "e92dc7c3337127887da617ffe819b49cb022fd81",
+  "checkpoint_source": "https://drive.google.com/file/d/1AfZhyUXEA8_UdZco9EdtpWjTBAb8BbWv/view",
+  "checkpoint_path": "/content/drive/MyDrive/ECE253dataset/experiment_outputs/model_cache_deepdeblur_GOPRO_L1_e92dc7c/model-1000.pt",
+  "checkpoint_filename": "model-1000.pt",
+  "checkpoint_sha256": "8d02a04244f0f54ba645834b6726eafa4348e88df870a31a8ccb037e63ea0e49",
+  "model_args": {
+    "rgb_range": 255,
+    "n_scales": 3,
+    "n_resblocks": 19,
+    "n_feats": 64,
+    "kernel_size": 5
+  },
+  "source_hashes": {
+    "README.md": "9878ba4b074d9652165b2435c17cbe4cc3cf649cb7d34541581906455936a111",
+    "src/model/MSResNet.py": "38fa9e15995e2f500316279eeabaa609995dec06a1611fc358843f1f7bd1f4b7",
+    "src/model/ResNet.py": "2638378de20defbc01100d9b12150ad26ab22f2ee20b2c9ee681895a1010708b",
+    "src/model/common.py": "710c61eda6b2c830841c49d2ced3cf365e9c356027713d734ac4265299a90ccf",
+    "src/model/__init__.py": "69a88d769bd7c11ec42cdab98d07b31dad6a8ef8585c03639cf0f4ed61efeff6",
+    "src/data/common.py": "b2882c98adfd746901ea0d043576e7e91c0beb351bdf6ed6a1ac8b55d8c0c9dc",
+    "src/data/dataset.py": "8fdfdbf88480e5a30d64e5a0e796106f1e3e317da3466a4596b590b5b1c7525f",
+    "src/data/demo.py": "4a6554472a9c1b254ecee6ed6d8378230141c3e2e905c90976cc9b7ca658b289",
+    "src/train.py": "58d5a8ad9dbc5b9b889712f1f9df637159482eac3f78eb7cb5fe580d58607390",
+    "src/option.py": "e74298dd1eadded14fe77e1b2ae5cbc5f64ef2ba314a2bf9810fe244b039f9f8"
+  },
+  "compatibility_adaptations": [
+    "Import official MSResNet/ResNet/common directly under a private package; bypass training wrapper",
+    "pyramid_gaussian multichannel=True renamed to channel_axis=-1; all numeric defaults preserved",
+    "torch.load weights_only=True, map_location=cpu; unwrap G or state_dict and uniform module. prefix; strict=True"
+  ],
+  "architecture_changes": [],
+  "weight_changes": [],
+  "model_source_patches": []
+}

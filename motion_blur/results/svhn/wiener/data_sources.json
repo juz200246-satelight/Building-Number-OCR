@@ -1,0 +1,41 @@
+{
+  "original_dataset": "/content/drive/MyDrive/ECE253dataset/experiment_outputs/svhn_motion_controlled_20261126T074250_447831Z_801397",
+  "strength_dataset": "/content/drive/MyDrive/ECE253dataset/experiment_outputs/svhn_motion_strengths_20261126T083618_085161Z_f91912",
+  "campus_baseline": "/content/drive/MyDrive/ECE253dataset/experiment_outputs/runs/campus_roi_v2_baseline_20261126T064108_193357Z_180182",
+  "campus_dataset_from_config": "/content/drive/MyDrive/ECE253dataset/experiment_outputs/campus_motion_roi_v2_work_20261126T064108_193357Z_180182/dataset",
+  "svhn_manifest_fields": [
+    "sample_id",
+    "ground_truth",
+    "width",
+    "height",
+    "original_path",
+    "blur9_path",
+    "original_sha256",
+    "blur9_sha256",
+    "blur3_path",
+    "blur3_sha256",
+    "blur5_path",
+    "blur5_sha256",
+    "kernel3_over_height",
+    "kernel5_over_height",
+    "kernel9_over_height"
+  ],
+  "campus_manifest_fields": [
+    "pair_id",
+    "condition",
+    "ground_truth",
+    "image_path",
+    "absolute_path",
+    "width",
+    "height",
+    "file_bytes",
+    "sha256",
+    "rgb_sha256",
+    "gt_length",
+    "quality_metadata"
+  ],
+  "campus_quality_exclusions": [],
+  "campus_version_recorded": "v2_user_reviewed",
+  "svhn_scope": "previously used training-set development cohort",
+  "campus_scope": "previously used pilot ROI photos"
+}

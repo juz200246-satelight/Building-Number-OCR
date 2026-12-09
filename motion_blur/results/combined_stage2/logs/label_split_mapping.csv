@@ -1,0 +1,561 @@
+dataset,sample_id,source_id,pair_id,ground_truth,split,input_filename,label_source
+svhn,10027,10027,,51,eval,10027_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10063,10063,,63,dev,10063_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10121,10121,,15,eval,10121_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10214,10214,,137,eval,10214_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10216,10216,,550,eval,10216_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10253,10253,,24,dev,10253_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10308,10308,,111,eval,10308_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10312,10312,,16,dev,10312_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10356,10356,,12,eval,10356_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10363,10363,,278,eval,10363_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1037,1037,,71,eval,1037_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10423,10423,,53,eval,10423_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10446,10446,,474,dev,10446_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10498,10498,,491,dev,10498_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1052,1052,,9,eval,1052_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10607,10607,,14,eval,10607_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10638,10638,,500,eval,10638_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10688,10688,,36,dev,10688_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10878,10878,,86,eval,10878_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10920,10920,,54,eval,10920_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,10996,10996,,24,eval,10996_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11211,11211,,6,eval,11211_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11214,11214,,3,eval,11214_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11222,11222,,310,dev,11222_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11283,11283,,714,eval,11283_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11348,11348,,26,eval,11348_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11405,11405,,35,eval,11405_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11472,11472,,14,eval,11472_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11610,11610,,150,eval,11610_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11626,11626,,11,eval,11626_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11636,11636,,88,eval,11636_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11672,11672,,34,eval,11672_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11785,11785,,2920,dev,11785_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11826,11826,,97,dev,11826_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11846,11846,,176,eval,11846_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11864,11864,,527,eval,11864_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11939,11939,,70,eval,11939_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,11943,11943,,289,eval,11943_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12055,12055,,32,eval,12055_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12215,12215,,16,eval,12215_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12244,12244,,6,eval,12244_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1229,1229,,15,eval,1229_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12316,12316,,17,dev,12316_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12331,12331,,25,eval,12331_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12460,12460,,256,eval,12460_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12473,12473,,36,eval,12473_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12478,12478,,18,eval,12478_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12538,12538,,4,eval,12538_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12643,12643,,3,eval,12643_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12725,12725,,1,eval,12725_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12729,12729,,66,eval,12729_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12733,12733,,534,dev,12733_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12804,12804,,230,dev,12804_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12811,12811,,82,eval,12811_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12822,12822,,20,eval,12822_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12836,12836,,1497,dev,12836_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12891,12891,,35,eval,12891_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,12901,12901,,2,dev,12901_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1297,1297,,120,eval,1297_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1299,1299,,206,eval,1299_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13040,13040,,475,eval,13040_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13051,13051,,609,eval,13051_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13199,13199,,796,eval,13199_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13272,13272,,18,eval,13272_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13637,13637,,2,dev,13637_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13646,13646,,43,dev,13646_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13650,13650,,13,eval,13650_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13865,13865,,65,eval,13865_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,13906,13906,,415,eval,13906_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14005,14005,,94,eval,14005_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14015,14015,,94,eval,14015_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14019,14019,,602,eval,14019_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14056,14056,,106,dev,14056_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14094,14094,,57,eval,14094_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14142,14142,,72,dev,14142_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14144,14144,,28,dev,14144_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14169,14169,,762,eval,14169_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14267,14267,,5,eval,14267_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14360,14360,,126,eval,14360_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14368,14368,,86,eval,14368_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14382,14382,,565,eval,14382_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14509,14509,,5,eval,14509_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14526,14526,,6,eval,14526_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14551,14551,,17,eval,14551_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14568,14568,,6,dev,14568_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14608,14608,,41,eval,14608_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1469,1469,,56,eval,1469_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14690,14690,,3,eval,14690_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14798,14798,,18,eval,14798_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14832,14832,,170,eval,14832_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14851,14851,,48,dev,14851_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14883,14883,,178,eval,14883_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,149,149,,47,eval,149_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,14929,14929,,254,eval,14929_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15001,15001,,465,eval,15001_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15045,15045,,33,eval,15045_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15138,15138,,166,eval,15138_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15281,15281,,71,eval,15281_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15296,15296,,87,eval,15296_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1534,1534,,67,eval,1534_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15427,15427,,23,dev,15427_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15590,15590,,24,dev,15590_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15610,15610,,31,eval,15610_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15628,15628,,10,eval,15628_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15654,15654,,14,eval,15654_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15679,15679,,43,eval,15679_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15696,15696,,40,eval,15696_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15893,15893,,100,eval,15893_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15910,15910,,22,eval,15910_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,15988,15988,,48,dev,15988_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16052,16052,,125,eval,16052_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16054,16054,,1769,eval,16054_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16069,16069,,12,dev,16069_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16153,16153,,111,eval,16153_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16237,16237,,55,eval,16237_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16358,16358,,39,eval,16358_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16377,16377,,33,eval,16377_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16384,16384,,90,dev,16384_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16516,16516,,80,eval,16516_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16605,16605,,7,eval,16605_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1664,1664,,431,dev,1664_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,16789,16789,,253,eval,16789_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17131,17131,,2,eval,17131_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17145,17145,,7,eval,17145_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17146,17146,,10,eval,17146_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17291,17291,,96,dev,17291_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17430,17430,,8,eval,17430_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17619,17619,,247,eval,17619_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17646,17646,,68,eval,17646_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17722,17722,,46,eval,17722_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17725,17725,,33,eval,17725_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,17903,17903,,11,eval,17903_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18072,18072,,98,eval,18072_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18149,18149,,28,dev,18149_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18190,18190,,680,eval,18190_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18228,18228,,268,dev,18228_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18293,18293,,84,eval,18293_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18296,18296,,403,eval,18296_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18311,18311,,23,eval,18311_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18339,18339,,58,eval,18339_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18391,18391,,75,eval,18391_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18467,18467,,56,eval,18467_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18486,18486,,35,dev,18486_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18502,18502,,363,eval,18502_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,18617,18617,,111,eval,18617_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1862,1862,,43,eval,1862_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1871,1871,,10,eval,1871_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1894,1894,,128,dev,1894_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1900,1900,,8,eval,1900_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19000,19000,,43,eval,19000_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,1910,1910,,8,eval,1910_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19182,19182,,174,eval,19182_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19263,19263,,271,dev,19263_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,194,194,,43,eval,194_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19519,19519,,8,eval,19519_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19531,19531,,36,dev,19531_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19665,19665,,111,eval,19665_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19675,19675,,28,eval,19675_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19782,19782,,37,eval,19782_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19927,19927,,161,eval,19927_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,19972,19972,,19,eval,19972_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20060,20060,,28,eval,20060_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20062,20062,,32,eval,20062_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20093,20093,,66,dev,20093_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20131,20131,,40,eval,20131_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20135,20135,,38,eval,20135_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20232,20232,,71,eval,20232_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20295,20295,,73,eval,20295_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20542,20542,,568,eval,20542_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20554,20554,,244,eval,20554_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20762,20762,,20,eval,20762_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20870,20870,,301,eval,20870_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20880,20880,,11,eval,20880_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20885,20885,,13,eval,20885_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20908,20908,,512,eval,20908_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20912,20912,,9,eval,20912_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,20961,20961,,120,eval,20961_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21066,21066,,16,eval,21066_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21169,21169,,84,dev,21169_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21234,21234,,16,eval,21234_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21307,21307,,60,eval,21307_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2131,2131,,5,eval,2131_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21310,21310,,38,eval,21310_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21341,21341,,64,eval,21341_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21388,21388,,15,eval,21388_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21503,21503,,8,dev,21503_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21523,21523,,64,dev,21523_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21580,21580,,47,eval,21580_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2165,2165,,22,eval,2165_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21736,21736,,99,eval,21736_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21804,21804,,83,eval,21804_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,219,219,,328,eval,219_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,21931,21931,,28,eval,21931_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22007,22007,,12,eval,22007_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22051,22051,,206,eval,22051_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22121,22121,,12,eval,22121_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22138,22138,,176,eval,22138_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22192,22192,,63,eval,22192_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22227,22227,,54,eval,22227_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2237,2237,,42,eval,2237_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22485,22485,,50,dev,22485_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22557,22557,,389,eval,22557_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22565,22565,,192,eval,22565_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22945,22945,,7,dev,22945_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,22955,22955,,91,dev,22955_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23037,23037,,82,eval,23037_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23095,23095,,28,eval,23095_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23102,23102,,1,eval,23102_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23134,23134,,31,dev,23134_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23178,23178,,62,eval,23178_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23199,23199,,17,dev,23199_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23290,23290,,71,dev,23290_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23295,23295,,29,eval,23295_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23298,23298,,1,eval,23298_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23343,23343,,106,eval,23343_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23356,23356,,16,eval,23356_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23368,23368,,115,eval,23368_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23395,23395,,21,eval,23395_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23414,23414,,162,eval,23414_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23508,23508,,4,eval,23508_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23568,23568,,20,eval,23568_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23580,23580,,64,eval,23580_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23604,23604,,20,eval,23604_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23649,23649,,43,eval,23649_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23655,23655,,5,eval,23655_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,23909,23909,,54,eval,23909_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24042,24042,,213,eval,24042_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24103,24103,,2,eval,24103_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24307,24307,,962,eval,24307_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2432,2432,,10,dev,2432_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24479,24479,,22,eval,24479_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24533,24533,,54,eval,24533_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2456,2456,,239,eval,2456_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24586,24586,,960,dev,24586_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24603,24603,,1994,eval,24603_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24755,24755,,1906,eval,24755_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24834,24834,,182,eval,24834_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,24855,24855,,72,eval,24855_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25028,25028,,20,eval,25028_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25030,25030,,207,eval,25030_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25047,25047,,89,eval,25047_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25053,25053,,114,dev,25053_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2506,2506,,2,dev,2506_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25099,25099,,816,dev,25099_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25143,25143,,12,eval,25143_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25170,25170,,19,eval,25170_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25212,25212,,10,eval,25212_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25224,25224,,310,eval,25224_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25228,25228,,810,dev,25228_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2527,2527,,88,eval,2527_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25275,25275,,21,eval,25275_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25289,25289,,5,eval,25289_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25324,25324,,23,eval,25324_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25482,25482,,796,dev,25482_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25534,25534,,152,eval,25534_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25614,25614,,78,eval,25614_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25631,25631,,222,eval,25631_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25648,25648,,9,eval,25648_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25784,25784,,73,eval,25784_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25806,25806,,2442,eval,25806_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,25887,25887,,50,dev,25887_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2599,2599,,76,eval,2599_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26076,26076,,44,dev,26076_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26120,26120,,20,eval,26120_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26173,26173,,31,eval,26173_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26218,26218,,112,eval,26218_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26251,26251,,85,eval,26251_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26446,26446,,7,dev,26446_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26447,26447,,11,eval,26447_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26669,26669,,144,eval,26669_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26673,26673,,25,eval,26673_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,26812,26812,,57,eval,26812_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2694,2694,,59,eval,2694_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27020,27020,,41,eval,27020_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27229,27229,,10,eval,27229_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27280,27280,,11,eval,27280_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2730,2730,,8,eval,2730_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2733,2733,,25,dev,2733_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27386,27386,,508,dev,27386_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27496,27496,,23,eval,27496_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27550,27550,,2,dev,27550_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2759,2759,,4,eval,2759_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27610,27610,,62,dev,27610_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27618,27618,,41,eval,27618_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27648,27648,,93,dev,27648_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27747,27747,,15,dev,27747_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27832,27832,,31,eval,27832_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2785,2785,,04,eval,2785_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27869,27869,,187,eval,27869_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,27965,27965,,4,eval,27965_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28018,28018,,78,dev,28018_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28106,28106,,20,eval,28106_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28111,28111,,19,eval,28111_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28117,28117,,5,eval,28117_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28245,28245,,216,eval,28245_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28308,28308,,34,eval,28308_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28626,28626,,62,dev,28626_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28689,28689,,55,eval,28689_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28707,28707,,545,eval,28707_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28716,28716,,8,eval,28716_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28789,28789,,58,eval,28789_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28865,28865,,8,eval,28865_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28978,28978,,4163,eval,28978_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,28996,28996,,39,eval,28996_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,2912,2912,,51,eval,2912_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29250,29250,,2511,eval,29250_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29302,29302,,511,eval,29302_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29397,29397,,4,eval,29397_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29410,29410,,1,dev,29410_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29423,29423,,522,eval,29423_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29445,29445,,15,dev,29445_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29495,29495,,98,eval,29495_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29652,29652,,33,eval,29652_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29753,29753,,27,eval,29753_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,29856,29856,,51,eval,29856_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30136,30136,,9,dev,30136_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30198,30198,,13,eval,30198_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30212,30212,,150,eval,30212_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30213,30213,,7,eval,30213_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30218,30218,,752,eval,30218_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30239,30239,,45,eval,30239_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30306,30306,,55,dev,30306_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30326,30326,,52,dev,30326_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30369,30369,,53,eval,30369_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30460,30460,,35,eval,30460_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30466,30466,,47,eval,30466_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30474,30474,,48,dev,30474_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30527,30527,,42,eval,30527_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3056,3056,,346,eval,3056_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3057,3057,,2,eval,3057_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30713,30713,,24,dev,30713_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30724,30724,,100,eval,30724_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30805,30805,,103,eval,30805_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30823,30823,,1,dev,30823_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30906,30906,,31,eval,30906_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30927,30927,,93,dev,30927_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30996,30996,,297,dev,30996_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,30999,30999,,3,dev,30999_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31043,31043,,179,eval,31043_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31205,31205,,82,eval,31205_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31309,31309,,336,dev,31309_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31335,31335,,25,dev,31335_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31376,31376,,87,eval,31376_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31471,31471,,37,eval,31471_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31494,31494,,34,eval,31494_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31496,31496,,10,eval,31496_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31521,31521,,60,eval,31521_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31552,31552,,51,eval,31552_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31566,31566,,6,eval,31566_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31584,31584,,7,eval,31584_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,316,316,,25,dev,316_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31601,31601,,24,eval,31601_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31787,31787,,34,eval,31787_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31814,31814,,5,dev,31814_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,31922,31922,,24,eval,31922_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32014,32014,,9,eval,32014_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32109,32109,,710,eval,32109_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32140,32140,,33,eval,32140_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3216,3216,,7,eval,3216_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32166,32166,,39,eval,32166_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32330,32330,,135,eval,32330_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32351,32351,,31,eval,32351_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3238,3238,,16,dev,3238_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32485,32485,,128,eval,32485_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32503,32503,,16,eval,32503_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32515,32515,,720,dev,32515_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32531,32531,,26,eval,32531_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32559,32559,,185,eval,32559_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32568,32568,,17,eval,32568_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32658,32658,,17,eval,32658_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32698,32698,,47,eval,32698_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3279,3279,,194,eval,3279_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32898,32898,,66,eval,32898_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,32999,32999,,33,eval,32999_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33,33,,14,dev,33_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33003,33003,,42,eval,33003_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33045,33045,,5,eval,33045_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33086,33086,,126,eval,33086_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33193,33193,,46,eval,33193_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33204,33204,,302,eval,33204_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33283,33283,,20,eval,33283_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,33380,33380,,59,eval,33380_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3378,3378,,22,eval,3378_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3469,3469,,36,eval,3469_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3482,3482,,36,eval,3482_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,360,360,,58,eval,360_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3641,3641,,20,eval,3641_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3852,3852,,8,dev,3852_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3893,3893,,415,eval,3893_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3904,3904,,35,eval,3904_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,3968,3968,,195,eval,3968_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4049,4049,,11,dev,4049_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,41,41,,42,eval,41_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4130,4130,,13,eval,4130_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,414,414,,16,eval,414_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4176,4176,,193,eval,4176_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4294,4294,,35,eval,4294_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4304,4304,,59,eval,4304_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4352,4352,,47,dev,4352_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4400,4400,,6,dev,4400_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4421,4421,,68,eval,4421_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,446,446,,213,eval,446_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4644,4644,,775,eval,4644_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,476,476,,1983,dev,476_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4777,4777,,71,eval,4777_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,4831,4831,,319,eval,4831_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,49,49,,817,eval,49_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,499,499,,15,eval,499_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5009,5009,,6,eval,5009_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5027,5027,,241,eval,5027_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5108,5108,,6,eval,5108_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5110,5110,,6,dev,5110_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5211,5211,,39,eval,5211_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5260,5260,,15,eval,5260_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5375,5375,,191,eval,5375_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,539,539,,117,dev,539_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5399,5399,,244,eval,5399_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5401,5401,,182,eval,5401_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5446,5446,,54,eval,5446_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5455,5455,,48,eval,5455_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5543,5543,,18,eval,5543_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5591,5591,,51,eval,5591_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5595,5595,,10,eval,5595_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5794,5794,,10,eval,5794_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5836,5836,,42,dev,5836_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5886,5886,,63,eval,5886_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5974,5974,,30,eval,5974_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,5993,5993,,7,eval,5993_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,60,60,,47,dev,60_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6009,6009,,57,eval,6009_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6039,6039,,9,eval,6039_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6047,6047,,22,dev,6047_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6071,6071,,5,eval,6071_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,618,618,,326,eval,618_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6280,6280,,149,dev,6280_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6308,6308,,120,eval,6308_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,636,636,,115,dev,636_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,643,643,,150,eval,643_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6499,6499,,101,eval,6499_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6699,6699,,43,eval,6699_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6717,6717,,584,eval,6717_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6724,6724,,19,eval,6724_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6766,6766,,128,eval,6766_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,6852,6852,,16,eval,6852_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7097,7097,,15,eval,7097_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,714,714,,30,eval,714_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7158,7158,,58,dev,7158_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7272,7272,,18,eval,7272_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,732,732,,13,eval,732_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7378,7378,,52,dev,7378_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7457,7457,,4,eval,7457_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7571,7571,,28,eval,7571_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7581,7581,,72,eval,7581_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7617,7617,,158,dev,7617_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7642,7642,,1,eval,7642_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7791,7791,,1871,eval,7791_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7800,7800,,25,eval,7800_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7836,7836,,1320,eval,7836_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7884,7884,,104,eval,7884_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7942,7942,,83,eval,7942_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7981,7981,,43,eval,7981_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,7992,7992,,47,eval,7992_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8000,8000,,9,eval,8000_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,807,807,,76,eval,807_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8091,8091,,263,eval,8091_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8109,8109,,9,eval,8109_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8119,8119,,52,eval,8119_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8212,8212,,71,eval,8212_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8281,8281,,57,eval,8281_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8350,8350,,9,eval,8350_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,839,839,,49,eval,839_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,841,841,,75,eval,841_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8540,8540,,911,dev,8540_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8549,8549,,20,dev,8549_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8555,8555,,34,eval,8555_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8629,8629,,507,dev,8629_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8705,8705,,64,eval,8705_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8871,8871,,30,eval,8871_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8917,8917,,55,eval,8917_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8949,8949,,19,eval,8949_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,8966,8966,,63,eval,8966_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9011,9011,,59,eval,9011_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9034,9034,,1946,eval,9034_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9096,9096,,412,eval,9096_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9107,9107,,103,eval,9107_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9143,9143,,3882,eval,9143_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9145,9145,,25,eval,9145_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,936,936,,2579,eval,936_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9369,9369,,41,eval,9369_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9408,9408,,52,dev,9408_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9414,9414,,191,eval,9414_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9417,9417,,57,eval,9417_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9485,9485,,263,eval,9485_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,958,958,,47,eval,958_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9795,9795,,46,eval,9795_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9844,9844,,465,dev,9844_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9946,9946,,49,eval,9946_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9964,9964,,34,eval,9964_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+svhn,9988,9988,,50,eval,9988_all_three.png,audited digitStruct / svhn_controlled_input_list.csv
+campus,pair_a3c74f4cbed0de1f,137,pair_a3c74f4cbed0de1f,137,dev,137a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_1515c48b0743bc1d,149,pair_1515c48b0743bc1d,149,eval,149a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_4208a058e67097e9,151,pair_4208a058e67097e9,151,dev,151a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_b4f3de357dcb0fbf,152,pair_b4f3de357dcb0fbf,152,eval,152a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_aa242b97d435e80c,153,pair_aa242b97d435e80c,153,dev,153a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_5307394d945a25c0,180,pair_5307394d945a25c0,180,dev,180a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_60774094ef418867,374,pair_60774094ef418867,374,eval,374a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_df17bd91ad34cb75,409,pair_df17bd91ad34cb75,409,eval,409a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_4e11f9a5c72ace57,544,pair_4e11f9a5c72ace57,544,dev,544a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_f648824b389a8aad,965,pair_f648824b389a8aad,965,eval,965a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_204cfb21eb3d8b32,2120,pair_204cfb21eb3d8b32,2120,eval,2120a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_f1b92d5429c3635a,2122,pair_f1b92d5429c3635a,2122,eval,2122a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_7f079812cae8a0ff,2990,pair_7f079812cae8a0ff,2990,dev,2990a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_2193b57db29345aa,3000,pair_2193b57db29345aa,3000,dev,3000a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_8ebb71e461d13add,3010,pair_8ebb71e461d13add,3010,eval,3010a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_46b026797756dbc8,3135,pair_46b026797756dbc8,3135,eval,3135a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_216056546fba49ec,3183,pair_216056546fba49ec,3183,dev,3183a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_70ac733a42dd52f2,3224,pair_70ac733a42dd52f2,3224,eval,3224a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_41bc354515591837,3234,pair_41bc354515591837,3234,eval,3234a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_73cda0234047811e,3855,pair_73cda0234047811e,3855,eval,3855a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_537b750f7d0b6a3c,3857,pair_537b750f7d0b6a3c,3857,eval,3857a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_e137597c3e0807f6,3867,pair_e137597c3e0807f6,3867,eval,3867a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_19924889040a1b47,3927,pair_19924889040a1b47,3927,eval,3927a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_4d272d0b817e4a3a,3967,pair_4d272d0b817e4a3a,3967,dev,3967a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_4337cb45fa5d1ff3,3969,pair_4337cb45fa5d1ff3,3969,dev,3969a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_7fbec10ef9e511d8,4059,pair_7fbec10ef9e511d8,4059,eval,4059a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_4456b33fff97e87b,4067,pair_4456b33fff97e87b,4067,dev,4067a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_fc7f30cbcc939ced,4130,pair_fc7f30cbcc939ced,4130,dev,4130a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_904507687dad21ca,4150,pair_904507687dad21ca,4150,eval,4150a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_6e81bd9bccbfeea5,4155,pair_6e81bd9bccbfeea5,4155,eval,4155a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_82a9528a3818f725,4175,pair_82a9528a3818f725,4175,eval,4175a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_2f537c7f515b3929,4180,pair_2f537c7f515b3929,4180,eval,4180a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_caa1b1eb91c97cbf,4197,pair_caa1b1eb91c97cbf,4197,eval,4197a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_62325bfe4c41597d,4220,pair_62325bfe4c41597d,4220,eval,4220a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_d910e165b872e634,4225,pair_d910e165b872e634,4225,eval,4225a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_fbf2fef6b69002a1,4250,pair_fbf2fef6b69002a1,4250,eval,4250a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_bc26de4b45b9f2e1,4270,pair_bc26de4b45b9f2e1,4270,eval,4270a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_29d6559b0979e781,9165,pair_29d6559b0979e781,9165,eval,9165a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_2fd92cd841cc11df,9201,pair_2fd92cd841cc11df,9201,eval,9201a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_7ed4f4f8036ee331,9217,pair_7ed4f4f8036ee331,9217,dev,9217a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_72d578bf8635cb4f,9219,pair_72d578bf8635cb4f,9219,dev,9219a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_aaa56ff001a29bfb,9221,pair_aaa56ff001a29bfb,9221,eval,9221a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_3e6769418af6d89e,9245,pair_3e6769418af6d89e,9245,eval,9245a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_7a46b141352dfb48,9249,pair_7a46b141352dfb48,9249,eval,9249a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_ccc08e93c6e1744b,9257,pair_ccc08e93c6e1744b,9257,eval,9257a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_3da0fc155238f352,9259,pair_3da0fc155238f352,9259,eval,9259a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_bd6b30d67a8c84ed,9300,pair_bd6b30d67a8c84ed,9300,dev,9300a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_f4062a9c2c2847d1,9330,pair_f4062a9c2c2847d1,9330,eval,9330a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_5ef735571897fce1,9340,pair_5ef735571897fce1,9340,eval,9340a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_a6ccb4b441b3429f,9342,pair_a6ccb4b441b3429f,9342,dev,9342a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_541049ca8169653b,9352,pair_541049ca8169653b,9352,eval,9352a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_816293484f4cd87f,9435,pair_816293484f4cd87f,9435,eval,9435a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_0814cd530e1e86dc,9444,pair_0814cd530e1e86dc,9444,eval,9444a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_b77d8c773a5a98de,9475,pair_b77d8c773a5a98de,9475,dev,9475a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_d7e36ee0e71c9734,9479,pair_d7e36ee0e71c9734,9479,eval,9479a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_83d405d720dfbcfe,9495,pair_83d405d720dfbcfe,9495,eval,9495a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_bb29240e519943d9,9525,pair_bb29240e519943d9,9525,dev,9525a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_6729fb3e75154f9b,9540,pair_6729fb3e75154f9b,9540,eval,9540a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_b0ab4aabf35d79dd,9605,pair_b0ab4aabf35d79dd,9605,dev,9605a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_4fe521d51a856f1b,9625,pair_4fe521d51a856f1b,9625,eval,9625a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file
+campus,pair_a45c2b37f0b26ceb,9736,pair_a45c2b37f0b26ceb,9736,dev,9736a.png,ROI v2 pairs.csv joined by pair_id; filename mapping via shared split reference_file

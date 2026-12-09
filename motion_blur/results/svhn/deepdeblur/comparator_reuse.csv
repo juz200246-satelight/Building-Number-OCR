@@ -1,0 +1,10 @@
+evaluation,reuse,same_OCR_environment,action
+svhn_original,True,True,reuse
+svhn_blur3,True,True,reuse
+svhn_blur5,True,True,reuse
+svhn_blur9,True,True,reuse
+campus_reference,True,True,reuse
+campus_blur,True,True,reuse
+svhn_wiener3,True,True,reuse
+svhn_wiener5,True,True,reuse
+svhn_wiener9,True,True,reuse

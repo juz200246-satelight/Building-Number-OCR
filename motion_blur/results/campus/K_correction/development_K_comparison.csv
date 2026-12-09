@@ -1,0 +1,5 @@
+K,N,completed,execution_errors,complete,confirmed_correct,correct,accuracy_percent,total_gt_characters,corpus_cer,normal_empty_count,empty_percent,repaired_vs_Blur,damaged_vs_Blur
+0.003,20,20,0,True,2,2,10.0,75,0.8666666666666667,16,80.0,1,5
+0.01,20,20,0,True,3,3,15.0,75,0.7866666666666666,14,70.0,1,4
+0.03,20,20,0,True,3,3,15.0,75,0.76,12,60.0,0,3
+0.1,20,20,0,True,3,3,15.0,75,0.72,12,60.0,1,4

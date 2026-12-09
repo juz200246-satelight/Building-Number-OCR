@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "restorations": 1558,
+  "model_errors": 0,
+  "expected_restorations": 1558,
+  "OCR_protocol": "D_gray_h128_psm7_no_border",
+  "training": false,
+  "finetuning": false,
+  "K": 0.01
+}

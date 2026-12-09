@@ -1,0 +1,116 @@
+{
+  "source": "teammate-provided forward code",
+  "kernel_dtype": "float32",
+  "size": 9,
+  "angle_OpenCV_degrees": 18.0,
+  "initialization": "center row = 1/9",
+  "warp": "getRotationMatrix2D((4,4),18,1); warpAffine default INTER_LINEAR, zero border",
+  "normalize": "k / k.sum() in float32",
+  "actual_sum": 1.0,
+  "matrix": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0034605818800628185,
+      0.021412350237369537
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.006921163760125637,
+      0.03806639835238457,
+      0.07267221808433533,
+      0.10727803409099579,
+      0.06964421272277832
+    ],
+    [
+      0.0,
+      0.006921163760125637,
+      0.04152698069810867,
+      0.07613279670476913,
+      0.11073862016201019,
+      0.07613279670476913,
+      0.04152698069810867,
+      0.006921163760125637,
+      0.0
+    ],
+    [
+      0.06964421272277832,
+      0.10727803409099579,
+      0.07267221808433533,
+      0.03806639835238457,
+      0.006921163760125637,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.02260192483663559,
+      0.0034605818800628185,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "forward": "filter2D correlation; ddepth=-1; BORDER_REFLECT",
+  "rgb_dtype": "unknown",
+  "order": "Perspective jitter0.12 -> motion -> gamma2.0 + Gaussian noise sigma8 -> original pretrained Zero-DCE Epoch99.pth",
+  "restoration_boundary": "unchanged32px BORDER_REFLECT_101; differs from generation BORDER_REFLECT",
+  "limitation": "Post-blur gamma, noise and nonlinear Zero-DCE violate a simple linear convolution observation model; not a performance upper bound."
+}

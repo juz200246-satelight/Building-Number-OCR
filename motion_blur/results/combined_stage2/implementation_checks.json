@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "identity_checks": "RGB values, pad/crop placement, tiny sizes and tiled fusion",
+  "warmup_seconds": 0.10648247799963428,
+  "warmup_forwards": 3,
+  "warmup_shape": [
+    64,
+    64,
+    3
+  ],
+  "OCR_improvement_required": false,
+  "real_model_forward": true
+}

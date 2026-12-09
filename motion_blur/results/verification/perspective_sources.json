@@ -1,0 +1,14 @@
+{
+  "svhn": {
+    "encoding": "utf-8",
+    "sha": "5a9c9b0c36c051ec823ec9612d23e419b1540e57",
+    "display_url": "https://github.com/juz200246-satelight/Building-Number-OCR/blob/main/perspective_distortion/csv/svhn_split.csv",
+    "display_title": "svhn_split.csv"
+  },
+  "campus": {
+    "encoding": "utf-8",
+    "sha": "7a5a619107eb3d4e718310d67e8af5c9624439ff",
+    "display_url": "https://github.com/juz200246-satelight/Building-Number-OCR/blob/main/perspective_distortion/csv/campus_split.csv",
+    "display_title": "campus_split.csv"
+  }
+}

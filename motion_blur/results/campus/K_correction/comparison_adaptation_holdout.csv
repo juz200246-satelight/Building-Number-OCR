@@ -1,0 +1,7 @@
+split,method,N,completed,execution_errors,complete,confirmed_correct,correct,accuracy_percent,total_gt_characters,corpus_cer,normal_empty_count,empty_percent,repaired_vs_Blur,damaged_vs_Blur,fallback_count,fallback_percent
+adaptation_holdout,Reference D,41,41,0,True,31,31,75.60975609756098,159,0.18238993710691823,4,9.75609756097561,19,1,0,0.0
+adaptation_holdout,Blur D,41,41,0,True,13,13,31.70731707317073,159,0.4779874213836478,14,34.146341463414636,0,0,0,0.0
+adaptation_holdout,DeepDeblur D,41,41,0,True,12,12,29.26829268292683,159,0.5408805031446541,15,36.58536585365854,1,2,0,0.0
+adaptation_holdout,Wiener: original K=0.1,41,41,0,True,15,15,36.58536585365854,159,0.48427672955974843,13,31.70731707317073,2,0,0,0.0
+adaptation_holdout,Wiener: corrected K,41,41,0,True,15,15,36.58536585365854,159,0.48427672955974843,13,31.70731707317073,2,0,0,0.0
+adaptation_holdout,Corrected K + reliability fallback,41,41,0,True,13,13,31.70731707317073,159,0.4779874213836478,14,34.146341463414636,0,0,40,97.5609756097561

@@ -1,0 +1,10 @@
+{
+  "files_checked": 187,
+  "git_check_ignore_exit_code": 1,
+  "ignored_paths": [],
+  "changes_outside_results": [],
+  "global_git_configuration_modified": false,
+  "git_ignore_files_modified": false,
+  "staging_commit_push_performed": false,
+  "safe_directory_handling": "Per-command -c only; no persisted Git config changes"
+}

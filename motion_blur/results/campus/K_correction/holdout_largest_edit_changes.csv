@@ -1,0 +1,11 @@
+split,control,sample_id,ground_truth,control_prediction,corrected_prediction,pair_complete,control_edit_distance,corrected_edit_distance,edit_distance_delta,became_exact,lost_exact,still_wrong_more_character_errors,direction
+adaptation_holdout,Blur D,pair_f4062a9c2c2847d1,9330,3330,,True,1,4,3,False,False,True,largest_increases
+adaptation_holdout,Blur D,pair_46b026797756dbc8,3135,35,,True,2,4,2,False,False,True,largest_increases
+adaptation_holdout,Blur D,pair_aaa56ff001a29bfb,9221,9771,,True,2,4,2,False,False,True,largest_increases
+adaptation_holdout,Blur D,pair_ccc08e93c6e1744b,9257,57,,True,2,4,2,False,False,True,largest_increases
+adaptation_holdout,Blur D,pair_537b750f7d0b6a3c,3857,3357,35,True,1,2,1,False,False,True,largest_increases
+adaptation_holdout,Blur D,pair_83d405d720dfbcfe,9495,,45,True,4,2,-2,False,False,False,largest_decreases
+adaptation_holdout,Blur D,pair_e137597c3e0807f6,3867,,4667,True,4,2,-2,False,False,False,largest_decreases
+adaptation_holdout,Blur D,pair_204cfb21eb3d8b32,2120,,0,True,4,3,-1,False,False,False,largest_decreases
+adaptation_holdout,Blur D,pair_5ef735571897fce1,9340,9540,9340,True,1,0,-1,True,False,False,largest_decreases
+adaptation_holdout,Blur D,pair_62325bfe4c41597d,4220,,4,True,4,3,-1,False,False,False,largest_decreases

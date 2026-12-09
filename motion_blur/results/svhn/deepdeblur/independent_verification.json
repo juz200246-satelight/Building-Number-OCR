@@ -1,0 +1,104 @@
+{
+  "status": "passed",
+  "source": "actual downloaded Colab results",
+  "predictions": 1558,
+  "restorations": 1558,
+  "all_full_native_size_inference": true,
+  "model_errors": 0,
+  "OCR_errors": 0,
+  "SVHN_recalculated": [
+    {
+      "split": "K_selection",
+      "kernel_size": 3,
+      "N": 100,
+      "correct": 33,
+      "total_edits": 122,
+      "GT_characters": 216,
+      "normal_empty": 40
+    },
+    {
+      "split": "K_selection",
+      "kernel_size": 5,
+      "N": 100,
+      "correct": 25,
+      "total_edits": 139,
+      "GT_characters": 216,
+      "normal_empty": 50
+    },
+    {
+      "split": "K_selection",
+      "kernel_size": 9,
+      "N": 100,
+      "correct": 13,
+      "total_edits": 180,
+      "GT_characters": 216,
+      "normal_empty": 68
+    },
+    {
+      "split": "K_holdout",
+      "kernel_size": 3,
+      "N": 399,
+      "correct": 113,
+      "total_edits": 539,
+      "GT_characters": 871,
+      "normal_empty": 199
+    },
+    {
+      "split": "K_holdout",
+      "kernel_size": 5,
+      "N": 399,
+      "correct": 102,
+      "total_edits": 590,
+      "GT_characters": 871,
+      "normal_empty": 210
+    },
+    {
+      "split": "K_holdout",
+      "kernel_size": 9,
+      "N": 399,
+      "correct": 48,
+      "total_edits": 700,
+      "GT_characters": 871,
+      "normal_empty": 255
+    },
+    {
+      "split": "all_499",
+      "kernel_size": 3,
+      "N": 499,
+      "correct": 146,
+      "total_edits": 661,
+      "GT_characters": 1087,
+      "normal_empty": 239
+    },
+    {
+      "split": "all_499",
+      "kernel_size": 5,
+      "N": 499,
+      "correct": 127,
+      "total_edits": 729,
+      "GT_characters": 1087,
+      "normal_empty": 260
+    },
+    {
+      "split": "all_499",
+      "kernel_size": 9,
+      "N": 499,
+      "correct": 61,
+      "total_edits": 880,
+      "GT_characters": 1087,
+      "normal_empty": 323
+    }
+  ],
+  "campus": {
+    "N": 61,
+    "correct": 15,
+    "normal_empty": 23,
+    "total_edits": 132,
+    "GT_characters": 234,
+    "repaired": 1,
+    "damaged": 5
+  },
+  "normalization": "whitespace only; checked against saved normalized_prediction",
+  "pairing": "ID and string GT checked",
+  "note": "No model execution, no parameter selection; independent score recalculation from raw predictions"
+}

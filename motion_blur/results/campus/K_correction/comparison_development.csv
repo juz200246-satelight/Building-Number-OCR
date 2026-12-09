@@ -1,0 +1,7 @@
+split,method,N,completed,execution_errors,complete,confirmed_correct,correct,accuracy_percent,total_gt_characters,corpus_cer,normal_empty_count,empty_percent,repaired_vs_Blur,damaged_vs_Blur,fallback_count,fallback_percent
+development,Reference D,20,20,0,True,17,17,85.0,75,0.08,0,0.0,11,0,0,0.0
+development,Blur D,20,20,0,True,6,6,30.0,75,0.64,10,50.0,0,0,0,0.0
+development,DeepDeblur D,20,20,0,True,3,3,15.0,75,0.6133333333333333,8,40.0,0,3,0,0.0
+development,Wiener: original K=0.1,20,20,0,True,3,3,15.0,75,0.72,12,60.0,1,4,0,0.0
+development,Wiener: corrected K,20,20,0,True,3,3,15.0,75,0.72,12,60.0,1,4,0,0.0
+development,Corrected K + reliability fallback,20,20,0,True,6,6,30.0,75,0.64,10,50.0,0,0,20,100.0

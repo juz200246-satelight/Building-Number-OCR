@@ -1,0 +1,109 @@
+{
+  "selected_K": 0.1,
+  "selection_basis": "20 development pairs; forced candidate Wiener without reliability fallback",
+  "ranking": "exact-match correct descending, corpus CER ascending, then K descending",
+  "candidates": [
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "development_results": [
+    {
+      "K": 0.003,
+      "N": 20,
+      "completed": 20,
+      "execution_errors": 0,
+      "complete": true,
+      "confirmed_correct": 2,
+      "correct": 2,
+      "accuracy_percent": 10.0,
+      "total_gt_characters": 75,
+      "corpus_cer": 0.8666666666666667,
+      "normal_empty_count": 16,
+      "empty_percent": 80.0,
+      "repaired_vs_Blur": 1,
+      "damaged_vs_Blur": 5
+    },
+    {
+      "K": 0.01,
+      "N": 20,
+      "completed": 20,
+      "execution_errors": 0,
+      "complete": true,
+      "confirmed_correct": 3,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "total_gt_characters": 75,
+      "corpus_cer": 0.7866666666666666,
+      "normal_empty_count": 14,
+      "empty_percent": 70.0,
+      "repaired_vs_Blur": 1,
+      "damaged_vs_Blur": 4
+    },
+    {
+      "K": 0.03,
+      "N": 20,
+      "completed": 20,
+      "execution_errors": 0,
+      "complete": true,
+      "confirmed_correct": 3,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "total_gt_characters": 75,
+      "corpus_cer": 0.76,
+      "normal_empty_count": 12,
+      "empty_percent": 60.0,
+      "repaired_vs_Blur": 0,
+      "damaged_vs_Blur": 3
+    },
+    {
+      "K": 0.1,
+      "N": 20,
+      "completed": 20,
+      "execution_errors": 0,
+      "complete": true,
+      "confirmed_correct": 3,
+      "correct": 3,
+      "accuracy_percent": 15.0,
+      "total_gt_characters": 75,
+      "corpus_cer": 0.72,
+      "normal_empty_count": 12,
+      "empty_percent": 60.0,
+      "repaired_vs_Blur": 1,
+      "damaged_vs_Blur": 4
+    }
+  ],
+  "development_Blur": {
+    "N": 20,
+    "completed": 20,
+    "execution_errors": 0,
+    "complete": true,
+    "confirmed_correct": 6,
+    "correct": 6,
+    "accuracy_percent": 30.0,
+    "total_gt_characters": 75,
+    "corpus_cer": 0.64,
+    "normal_empty_count": 10,
+    "empty_percent": 50.0
+  },
+  "same_correct_Ks": [
+    0.01,
+    0.03,
+    0.1
+  ],
+  "same_correct_and_CER_Ks": [
+    0.1
+  ],
+  "tie_break_used": "lower corpus CER",
+  "all_candidates_worse_than_Blur": true,
+  "selection_evidence_limited": false,
+  "source_run": "/content/drive/MyDrive/ECE253dataset/experiment_outputs/runs/campus_estimated_wiener_20261126T230632Z_253",
+  "binding": "b3c08400e4c89d5a2f45ac8ad735c3690245248964a3f5d330fd802aa34aa6da",
+  "split_sha256": "138f094748ac97373eec079e765a70554cc3b667d6b54346b050a3417969db65",
+  "development_predictions_sha256": "39d5e1e45bc97fe0a657da7b16fcc89f04aadf0e1db7c08d7c0ffdbfc0b34c57",
+  "saved_before_corrected_holdout_evaluation": true,
+  "holdout_previously_inspected": true,
+  "interpretation": "exploratory correction of selection procedure, not a new untouched test",
+  "created_utc": "2026-11-27T00:09:03.836076+00:00"
+}

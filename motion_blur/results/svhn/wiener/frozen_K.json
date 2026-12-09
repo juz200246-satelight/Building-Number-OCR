@@ -1,0 +1,18 @@
+{
+  "K": 0.01,
+  "binding": "9f1e77dfcbbcf363c10cb621aa6d1889f388a4a5a43366934ba572c7fd690841",
+  "frozen_utc": "2026-11-26T19:51:10.532287+00:00",
+  "selection_N_images": 100,
+  "pooled_predictions": 300,
+  "pooled_correct": 93,
+  "pooled_CER": 0.5709876543209876,
+  "tie_break": "max exact count, min corpus CER, larger K",
+  "holdout_not_used": true,
+  "candidates": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ]
+}

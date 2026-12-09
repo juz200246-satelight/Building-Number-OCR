@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "native_file_checks": 1741,
+  "unchanged_stage1_files": 560,
+  "raw_prediction_rows_recomputed": 1741,
+  "summary_rows_verified": 21,
+  "extra_byte_identical_upload_copies_preserved": 16,
+  "traineddata_and_tesseract_unchanged": true,
+  "new_OCR_or_restoration_calls": 0,
+  "unresolved_predictions": 0,
+  "all_expected_rows_retained": true
+}
