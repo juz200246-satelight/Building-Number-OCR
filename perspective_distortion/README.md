@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This folder compares classical, AI-based, UVDoc, and oracle methods for restoring perspective-distorted building-number images. The experiments use team-wide SVHN and campus splits, a fixed OCR protocol, and an oracle only available for synthetic SVHN perspective data.
+This folder compares classical, AI-based, UVDoc, and oracle methods for restoring perspective-distorted building-number images. Experiments use team-wide SVHN and campus splits, a fixed OCR protocol, and development-selected configurations.
 
 Rectification methods are implemented in `code/perspective.py`. Shared dataset, split, OCR, metrics, and strong-perspective generation utilities are in `code/ece253_common.py`.
 
@@ -14,7 +14,6 @@ Rectification methods are implemented in `code/perspective.py`. Shared dataset, 
 - `notebooks/`
   - `00_setup_and_generate.ipynb`: setup and generation of strong-perspective SVHN variants.
   - `01_perspective.ipynb`: experimental development, configuration selection, and evaluation.
-  - `02_combined.ipynb`: combined-analysis notebook.
 - `csv/`
   - Team-wide train/dev/eval splits and experiment manifests.
   - `svhn_split.csv`, `campus_split.csv`
@@ -60,9 +59,9 @@ Run the notebooks in this order:
 
 Mount Google Drive under `/content/drive` before running either notebook.
 
-The fixed OCR protocol is Tesseract 5.3.4 with Protocol D: OEM 1, PSM 7, a digit whitelist, grayscale conversion, height 128, resize-appropriate interpolation, no border, and whitespace-only normalization. Corpus CER is total edit distance divided by total ground-truth characters. OCR failures after one retry are counted as incorrect empty predictions; no samples are excluded.
+The fixed OCR protocol is Tesseract 5.3.4 with Protocol D: OEM 1, PSM 7, a digit whitelist, grayscale conversion, height 128, resize-appropriate interpolation, no border, and whitespace-only normalization.
 
-SVHN and campus dev/eval splits are fixed by seed 253. Methods are selected using dev accuracy only, with smaller stretch and simpler configuration used to break ties. The chosen configurations are frozen in `results/frozen_config.json`, and evaluation is run once with `FORCE_EVAL` guards.
+SVHN and campus dev/eval splits are fixed by seed 253. Methods are selected using dev accuracy only, with smaller stretch and simpler configuration used to break ties. The selected configurations are frozen before final evaluation.
 
 ## Methods
 
