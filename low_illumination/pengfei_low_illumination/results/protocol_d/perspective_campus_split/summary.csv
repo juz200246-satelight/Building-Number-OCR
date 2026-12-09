@@ -1,0 +1,13 @@
+dataset,subset,method,n,correct,acc_pct,wilson_lo,wilson_hi,cer_pct,blank,fixed_vs_raw,broke_vs_raw
+svhn,dev,raw,100,24,24.00,16.69,33.23,62.50,45,,
+svhn,dev,clahe,100,16,16.00,10.10,24.42,73.15,61,4,12
+svhn,dev,zerodce,100,18,18.00,11.70,26.67,74.07,63,11,17
+svhn,eval,raw,399,83,20.80,17.11,25.05,70.38,237,,
+svhn,eval,clahe,399,69,17.29,13.90,21.31,76.46,261,23,37
+svhn,eval,zerodce,399,64,16.04,12.77,19.96,77.61,271,22,41
+campus,dev,raw,20,14,70.00,48.10,85.45,23.08,4,,
+campus,dev,clahe,20,11,55.00,34.21,74.18,34.62,6,0,3
+campus,dev,zerodce,20,14,70.00,48.10,85.45,14.10,1,1,1
+campus,eval,raw,41,29,70.73,55.52,82.39,22.44,6,,
+campus,eval,clahe,41,24,58.54,43.37,72.24,33.33,10,1,6
+campus,eval,zerodce,41,28,68.29,53.02,80.44,21.79,5,1,2

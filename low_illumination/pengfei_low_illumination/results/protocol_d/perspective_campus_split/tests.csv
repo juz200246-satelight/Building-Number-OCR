@@ -1,0 +1,13 @@
+dataset,subset,A,B,A_wrong_B_right,A_right_B_wrong,mcnemar_exact_p
+svhn,dev,raw,clahe,4,12,0.0768
+svhn,dev,raw,zerodce,11,17,0.3449
+svhn,dev,clahe,zerodce,12,10,0.8318
+svhn,eval,raw,clahe,23,37,0.0925
+svhn,eval,raw,zerodce,22,41,0.0226
+svhn,eval,clahe,zerodce,33,38,0.6353
+campus,dev,raw,clahe,0,3,0.2500
+campus,dev,raw,zerodce,1,1,1.0000
+campus,dev,clahe,zerodce,4,1,0.3750
+campus,eval,raw,clahe,1,6,0.1250
+campus,eval,raw,zerodce,1,2,1.0000
+campus,eval,clahe,zerodce,7,3,0.3438

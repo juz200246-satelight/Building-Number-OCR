@@ -1,0 +1,4 @@
+condition,n,correct,acc_pct,cer_pct,blank,fixed_vs_raw,broke_vs_raw,mcnemar_exact_p_vs_raw
+raw_low_light,399,83,20.80,70.38,237,,,
+gamma_only_no_noise,399,114,28.57,60.85,192,48,17,0.00015
+exact_inverse_gamma,399,80,20.05,74.17,248,26,29,0.78771
